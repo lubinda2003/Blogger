@@ -446,25 +446,41 @@
         ],
         "word_count": 1482
       }
+    },
+    {
+      "topic_id": "2-5-essentials-of-google-workspace-workplace-software-and-skills-opensta",
+      "topic_title": "2.5 Essentials of Google Workspace - Workplace Software and Skills | OpenStax",
+      "fingerprint": "8b45b3397861690f",
+      "post_id": "7542209962475581715",
+      "post_url": "https://digitaltoolkitguide.blogspot.com/",
+      "mode": "draft",
+      "status": "COMPLETED",
+      "timestamp": "2026-11-29T08:27:24.521105+00:00",
+      "metadata": {
+        "labels": [
+          "Office Software And Everyday Productivity"
+        ],
+        "word_count": 1462
+      }
     }
   ],
-  "last_updated": "2026-11-28T16:56:18.919564+00:00",
-  "total_runs": 26,
+  "last_updated": "2026-11-29T08:27:24.521127+00:00",
+  "total_runs": 27,
   "failed_attempts": {
-    "10-best-payment-processing-solutions-for-small-business-2026": 2,
-    "evaluate-online-sources": 1,
     "claude-code-web-prototyping": 1,
-    "weekly-work-plan": 2,
-    "freelance-portfolio": 1,
-    "best-free-invoicing-tools-freelancers": 2,
-    "25-productivity-tools-for-freelancers-and-small-businesses": 1,
-    "20-of-the-best-online-tools-for-freelancers-jimdo": 3,
-    "10-ai-workflow-automation-tools-worth-evaluating-in-2026": 1,
-    "organize-digital-files": 3,
-    "digital-study-notes": 3,
     "15-ai-tips-and-workflows-i-wish-i-knew-sooner-from-400-pms-and-founders": 1,
+    "digital-study-notes": 3,
+    "freelance-portfolio": 1,
+    "20-of-the-best-online-tools-for-freelancers-jimdo": 3,
+    "25-productivity-tools-for-freelancers-and-small-businesses": 1,
+    "best-e-commerce-software-for-small-business-novo": 1,
+    "10-best-payment-processing-solutions-for-small-business-2026": 2,
+    "organize-digital-files": 3,
     "25-payment-tools-for-small-businesses-freelancers-and-startups": 4,
+    "weekly-work-plan": 2,
     "canva-brand-kit-design-walkthrough": 2,
-    "best-e-commerce-software-for-small-business-novo": 1
+    "evaluate-online-sources": 1,
+    "10-ai-workflow-automation-tools-worth-evaluating-in-2026": 1,
+    "best-free-invoicing-tools-freelancers": 2
   }
 }
