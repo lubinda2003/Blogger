@@ -332,6 +332,38 @@ class ArticleWriter:
         )
         return dict(parsed, sources_used=keep, html_content=body)
 
+    @staticmethod
+    def _supply_verified_sources_when_missing(
+        parsed: Dict[str, Any], brief: ResearchBrief
+    ) -> Dict[str, Any]:
+        """Attach retrieved, verified references when the model omits its optional source list.
+
+        This is deterministic provenance, not fabricated evidence: only URLs that the
+        research collector successfully retrieved are added. It does not claim that every
+        sentence in the article has been independently verified.
+        """
+        existing = parsed.get("sources_used")
+        if isinstance(existing, list) and existing:
+            return parsed
+
+        verified = brief.verified_sources()
+        if not verified:
+            return parsed
+
+        sources = [
+            {"title": source.title, "url": source.url}
+            for source in verified
+            if source.title and source.url
+        ]
+        if not sources:
+            return parsed
+
+        logger.info(
+            "Article omitted its optional source list; attaching %s retrieved verified reference(s).",
+            len(sources),
+        )
+        return dict(parsed, sources_used=sources)
+
     def _voice_guide(self) -> str:
         return self._read_guide(self.voice_guide_path)
 
@@ -1163,6 +1195,7 @@ against primary documentation."</code>
             # gate measures readability and rejects genuinely difficult copy.
             parsed = self._expand_if_short(parsed, brief)
             parsed = self._drop_unverified_sources(parsed, brief)
+            parsed = self._supply_verified_sources_when_missing(parsed, brief)
 
             is_fixture = False
             provider_used = self.actual_provider or "unknown"
