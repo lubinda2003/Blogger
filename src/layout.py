@@ -34,6 +34,26 @@ def sanitize_html(body: str) -> str:
     out = _EVENT_ATTRS.sub("", out)
     return _JS_URLS.sub(lambda m: f"{m.group(1)}={m.group(2)}#{m.group(2)}", out)
 
+    # Protect every link that opens a new tab, preserving existing rel tokens.
+    def secure_blank_link(match: re.Match[str]) -> str:
+        tag = match.group(0)
+        if not re.search(r"""\btarget\s*=\s*(["'])_blank\1""", tag, re.I):
+            return tag
+        rel_match = re.search(r"""\brel\s*=\s*(["'])(.*?)\1""", tag, re.I | re.S)
+        tokens = rel_match.group(2).split() if rel_match else []
+        normalized = {token.lower() for token in tokens}
+        for required in ("noopener", "noreferrer"):
+            if required not in normalized:
+                tokens.append(required)
+                normalized.add(required)
+        rel_value = " ".join(tokens)
+        if rel_match:
+            return tag[:rel_match.start()] + 'rel="' + rel_value + '"' + tag[rel_match.end():]
+        return tag[:-1] + ' rel="' + rel_value + '">'
+
+    out = re.sub(r"<a\b[^>]*>", secure_blank_link, out, flags=re.I)
+    return out
+
 
 
 _REFERENCE_HEADING = re.compile(r"<h([23])\b[^>]*>(.*?)</h\1\s*>", re.I | re.S)
