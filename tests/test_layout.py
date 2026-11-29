@@ -148,6 +148,23 @@ class TestSanitize(unittest.TestCase):
             self.assertNotIn(bad, clean)
         self.assertIn("<p>ok</p>", clean)
 
+    def test_new_tab_links_gain_both_security_rel_tokens(self):
+        dirty = '<a href="https://example.com" target="_blank">External</a>'
+        clean = sanitize_html(dirty)
+        self.assertIn('target="_blank"', clean)
+        self.assertIn('rel="noopener noreferrer"', clean)
+
+    def test_existing_rel_tokens_are_preserved_and_completed(self):
+        dirty = '<a href="https://example.com" target="_blank" rel="nofollow">External</a>'
+        clean = sanitize_html(dirty)
+        self.assertIn('rel="nofollow noopener noreferrer"', clean)
+
+    def test_existing_new_tab_security_tokens_are_not_duplicated(self):
+        dirty = '<a href="https://example.com" target="_blank" rel="noreferrer noopener">External</a>'
+        clean = sanitize_html(dirty)
+        self.assertEqual(clean.count("noopener"), 1)
+        self.assertEqual(clean.count("noreferrer"), 1)
+
     def test_normal_markup_survives(self):
         body = '<p>See <a href="https://example.com/doc">the docs</a>.</p><pre style="padding:8px;"><code>x = 1</code></pre><img src="https://cdn.example/a.jpg" alt="a">'
         self.assertEqual(sanitize_html(body), body)
