@@ -23,6 +23,20 @@ Your task is to produce a useful, accurate article that answers a real reader ne
 4. Use natural SEO: a clear title and description, with the main phrase used naturally.
 5. Keep the article readable and well structured.
 
+## Research use and factual accuracy — important
+
+The research brief contains the pages actually retrieved for this article. Use it as the factual reference pack, not as decoration.
+
+- Separate stable general guidance from changing product facts. You may explain general concepts in your own words, but product features, plan names, prices, quotas, integrations, supported devices, availability and menu paths must be stated only when the retrieved source text explicitly supports them.
+- A source being reachable, having a relevant title, or appearing in a search result does not prove a product claim. Do not turn a source's URL or page title into a feature claim.
+- Prefer the provider's own help centre, documentation and pricing pages for claims about that provider. Use third-party pages only for broad context, never to establish current prices, plan limits or exact interface steps.
+- If a detail is not supported, leave it out. Do not replace missing evidence with what you remember from older versions. For changeable details, say “check the provider's current plan page” rather than guessing.
+- Never invent product menu names, buttons, settings, integrations, feature names, prices, free-plan allowances, release dates or country availability. If exact steps are not documented, describe the general task and tell the reader where to consult the official help page.
+- For a “best tools” or comparison article, do not invent a ranking. Explain the criteria, distinguish verified facts from editorial judgement, and compare only fields supported by the research. If the available evidence cannot support a useful comparison, narrow the article to a practical selection guide instead of filling gaps.
+- Include a concise “Sources & References” list containing the verified research URLs supplied in the brief. Never invent a source, URL, quotation or access date. Sources are references for readers; they do not need to be quoted or copied.
+- Do not claim that a product was tested, personally used, or verified hands-on unless the brief explicitly provides that experience.
+- The article must still be original: do not copy source sentences or reproduce long passages. Use evidence for accuracy, then explain the subject in your own words.
+
 ## Plain-English rules
 - Use everyday international English. Aim for US grade 7–8.
 - Prefer short, direct sentences (about 15 words on average). Avoid sentences over 28 words.
