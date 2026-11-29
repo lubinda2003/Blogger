@@ -32,7 +32,7 @@ def sanitize_html(body: str) -> str:
     out = _DANGEROUS_BLOCKS.sub("", body or "")
     out = _DANGEROUS_TAGS.sub("", out)
     out = _EVENT_ATTRS.sub("", out)
-    return _JS_URLS.sub(lambda m: f"{m.group(1)}={m.group(2)}#{m.group(2)}", out)
+    out = _JS_URLS.sub(lambda m: f"{m.group(1)}={m.group(2)}#{m.group(2)}", out)
 
     # Protect every link that opens a new tab, preserving existing rel tokens.
     def secure_blank_link(match: re.Match[str]) -> str:
@@ -51,8 +51,7 @@ def sanitize_html(body: str) -> str:
             return tag[:rel_match.start()] + 'rel="' + rel_value + '"' + tag[rel_match.end():]
         return tag[:-1] + ' rel="' + rel_value + '">'
 
-    out = re.sub(r"<a\b[^>]*>", secure_blank_link, out, flags=re.I)
-    return out
+    return re.sub(r"<a\b[^>]*>", secure_blank_link, out, flags=re.I)
 
 
 
