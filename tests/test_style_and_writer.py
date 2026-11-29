@@ -43,6 +43,46 @@ class TestStyleAndWriter(unittest.TestCase):
             ],
         )
 
+    def test_missing_model_source_list_is_filled_from_verified_research(self):
+        parsed = {
+            "title": "A Practical API Guide",
+            "html_content": "<p>Original explanatory text.</p>",
+            "sources_used": [],
+        }
+
+        completed = self.writer._supply_verified_sources_when_missing(parsed, self.brief)
+
+        self.assertEqual(
+            completed["sources_used"],
+            [
+                {"title": "Official API guide", "url": "https://example.com/api-guide"},
+                {"title": "Official API reference", "url": "https://example.org/api-reference"},
+            ],
+        )
+        self.assertEqual(parsed["sources_used"], [])
+
+    def test_existing_model_sources_are_not_overwritten(self):
+        parsed = {
+            "sources_used": [{"title": "Selected source", "url": "https://example.net/source"}]
+        }
+
+        completed = self.writer._supply_verified_sources_when_missing(parsed, self.brief)
+
+        self.assertEqual(completed["sources_used"], parsed["sources_used"])
+
+    def test_no_verified_research_does_not_create_fake_sources(self):
+        brief = ResearchBrief(
+            topic_id="no-evidence",
+            topic_title="An original writing topic",
+            target_url="",
+            sources=[],
+        )
+        parsed = {"sources_used": []}
+
+        completed = self.writer._supply_verified_sources_when_missing(parsed, brief)
+
+        self.assertEqual(completed["sources_used"], [])
+
     def test_malformed_gemini_json_fails_closed_in_live_mode(self):
         """In live mode, if Gemini returns invalid JSON and repair fails, it must fail closed and NOT use fallback."""
         with patch.object(self.writer, "_call_gemini_rest") as mock_call:
