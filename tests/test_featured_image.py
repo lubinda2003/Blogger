@@ -79,7 +79,7 @@ class TestBuildHtml(unittest.TestCase):
 
     def test_article_specific_visual_concepts_use_distinct_artwork(self):
         cases = (
-            ("How to Choose an AI Assistant for Everyday Work", "AI and AI Tools", 'cx="810" cy="302"'),
+            ("How to Choose an AI Assistant for Everyday Work", "AI and AI Tools", "YOUR PROMPT"),
             ("Simple Ways to Make Your Online Accounts Safer", "Digital Foundations", "M845 170"),
             ("Build a Clear Freelance Portfolio", "Freelancing", "M750 390"),
             ("Spreadsheet Skills: Everyday Formulas", "Spreadsheets", "M715 490"),
@@ -93,6 +93,13 @@ class TestBuildHtml(unittest.TestCase):
     def test_layouts_vary_and_cover_title_can_be_controlled_by_brief(self):
         pages = [build_html("A useful guide", "Tutorial", f"layout-{i}") for i in range(20)]
         self.assertGreaterEqual(len(set(pages)), 4)
+        for page in pages:
+            self.assertIn('<div class="title">A useful guide</div>', page)
+
+        long_title = "AI for Work: Generative AI, Prompting and Everyday Productivity"
+        long_page = build_html(long_title, "AI and AI Tools", "long-title-cover")
+        self.assertIn(f'<div class="title">{long_title}</div>', long_page)
+
         hidden = build_html("A useful guide", "Tutorial", "no-title", brief={"show_title": False})
         self.assertNotIn('<div class="title">', hidden)
         custom = build_html("A long article title", "Tutorial", "custom", brief={"cover_title": "Work Smarter"})
@@ -121,7 +128,7 @@ class TestGenerator(unittest.TestCase):
         self.assertTrue(img.success)
         self.assertEqual(img.file_path.suffix, ".jpg")
         self.assertEqual(len(img.sha256), 64)
-        self.assertEqual(img.alt_text, "Editorial cover graphic for: Notion Setup Guide")
+        self.assertEqual(img.alt_text, "Editorial cover illustration for: Notion Setup Guide")
 
     def test_invalid_image_data_is_rejected(self):
         def bad(self, page_html, out_path):

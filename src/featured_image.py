@@ -1,6 +1,5 @@
 """Offline topic-aware editorial cover images rendered with local HTML, CSS, SVG and Playwright."""
 
-import base64
 import hashlib
 import html
 import logging
@@ -80,7 +79,7 @@ def _visual_concept(title: str, family: str) -> str:
 def _artwork(concept: str, accent: str, pop: str, ink: str, pale: str) -> str:
     """Purpose-drawn SVG scenes; each concept has a different silhouette and visual story."""
     scenes = {
-        "ai": '<rect x="700" y="130" width="410" height="390" rx="34" fill="#101d35" stroke="#6ccdf5" stroke-width="3"/><rect x="735" y="165" width="340" height="52" rx="16" fill="#233d5b"/><circle cx="765" cy="191" r="8" fill="#f7c85b"/><circle cx="792" cy="191" r="8" fill="#76e0cf"/><rect x="755" y="260" width="110" height="120" rx="24" fill="#173f56" stroke="#6ccdf5" stroke-width="3"/><circle cx="810" cy="302" r="23" fill="#6ccdf5"/><circle cx="802" cy="299" r="4" fill="#102033"/><circle cx="818" cy="299" r="4" fill="#102033"/><path d="M795 320q15 13 30 0" fill="none" stroke="#102033" stroke-width="4" stroke-linecap="round"/><rect x="900" y="255" width="165" height="55" rx="14" fill="#293b61"/><path d="M925 282h112" stroke="#b8d8f5" stroke-width="8" stroke-linecap="round"/><rect x="900" y="335" width="165" height="55" rx="14" fill="#224c4d"/><path d="M925 362h82" stroke="#9de7cb" stroke-width="8" stroke-linecap="round"/><path d="M810 410v42m0 0h145" stroke="#6ccdf5" stroke-width="5" stroke-linecap="round"/><circle cx="970" cy="452" r="18" fill="#f7c85b"/>',
+        "ai": '<rect x="665" y="145" width="270" height="360" rx="24" fill="#172b49" stroke="#7dd3fc" stroke-width="4"/><rect x="690" y="175" width="220" height="42" rx="12" fill="#29486a"/><circle cx="713" cy="196" r="6" fill="#fbbf24"/><circle cx="735" cy="196" r="6" fill="#86efac"/><text x="695" y="252" fill="#dbeafe" font-size="18" font-weight="700">YOUR PROMPT</text><rect x="690" y="270" width="220" height="82" rx="12" fill="#203c5b"/><path d="M710 295h160m-160 22h132m-132 22h94" stroke="#8bc9e8" stroke-width="8" stroke-linecap="round"/><path d="M805 370v38m-15-14 15 14 15-14" fill="none" stroke="#fbbf24" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><rect x="950" y="190" width="205" height="285" rx="20" fill="#f8fafc" stroke="#7dd3fc" stroke-width="4"/><rect x="975" y="220" width="155" height="74" rx="12" fill="#dbeafe"/><circle cx="1005" cy="257" r="16" fill="#38bdf8"/><path d="M1033 248h78m-78 18h58" stroke="#2563eb" stroke-width="7" stroke-linecap="round"/><path d="M980 330h140m-140 32h115m-115 32h128" stroke="#94a3b8" stroke-width="8" stroke-linecap="round"/><rect x="980" y="420" width="18" height="18" rx="4" fill="#16a36a"/><path d="M984 429l5 5 8-10" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/><path d="M1008 429h105" stroke="#64748b" stroke-width="7" stroke-linecap="round"/><path d="M935 320h12" stroke="#fbbf24" stroke-width="8" stroke-linecap="round"/>',
         "security": '<rect x="680" y="170" width="470" height="300" rx="28" fill="#102b48" stroke="#4aa9e8" stroke-width="4"/><rect x="710" y="200" width="410" height="230" rx="12" fill="#153d61"/><path d="M845 170v-48q0-90 75-90t75 90v48" transform="translate(0 130)" fill="none" stroke="#7bd8ff" stroke-width="28" stroke-linecap="round"/><rect x="850" y="245" width="145" height="150" rx="24" fill="#2c8cc7"/><path d="M922 280v38m-22 18q22 26 44 0" stroke="#fff" stroke-width="12" stroke-linecap="round" fill="none"/><circle cx="922" cy="340" r="12" fill="#fff"/><path d="M720 480h390" stroke="#4aa9e8" stroke-width="12" stroke-linecap="round"/><circle cx="760" cy="520" r="12" fill="#f4c95d"/><path d="M1040 110l42 18v48q0 48-42 72-42-24-42-72v-48z" fill="#123f59" stroke="#79e0d0" stroke-width="6"/><path d="M1020 168l15 15 29-34" fill="none" stroke="#79e0d0" stroke-width="8" stroke-linecap="round"/>',
         "freelance": '<rect x="690" y="145" width="440" height="345" rx="24" fill="#14243d" stroke="#c6a6ff" stroke-width="3"/><rect x="715" y="175" width="390" height="46" rx="12" fill="#3b3158"/><circle cx="742" cy="198" r="7" fill="#ffb77a"/><circle cx="765" cy="198" r="7" fill="#c6a6ff"/><rect x="730" y="250" width="155" height="185" rx="14" fill="#31506b"/><rect x="905" y="250" width="185" height="78" rx="14" fill="#594273"/><rect x="905" y="345" width="185" height="90" rx="14" fill="#24545b"/><path d="M750 390l40-65 45 45 28-35" fill="none" stroke="#f6c56c" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M930 286h130m-130 20h82M930 380h120m-120 20h88" stroke="#f1eaff" stroke-width="7" stroke-linecap="round"/><path d="M820 520h180" stroke="#c6a6ff" stroke-width="12" stroke-linecap="round"/>',
         "spreadsheet": '<rect x="675" y="120" width="470" height="420" rx="24" fill="#f4fbf7" stroke="#62c69a" stroke-width="5"/><rect x="675" y="120" width="470" height="64" rx="22" fill="#16734f"/><path d="M675 184h470M770 184v356M865 184v356M960 184v356M1055 184v356M675 270h470M675 356h470M675 442h470" stroke="#b9d9c9" stroke-width="3"/><rect x="772" y="272" width="91" height="82" fill="#b8ebd0"/><rect x="867" y="358" width="91" height="82" fill="#8edbb4"/><path d="M715 490l70-65 70 24 90-105 75-35" fill="none" stroke="#14885d" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/><path d="M1000 306h32v32" fill="none" stroke="#14885d" stroke-width="10" stroke-linecap="round"/>',
@@ -105,29 +104,30 @@ def build_html(title: str, kicker: str, seed: str, brief: Optional[dict] = None)
     # Four composition families. The title can move, shrink or disappear when the visual carries the story.
     layout = digest[0] % 4
     title_text = (brief or {}).get("cover_title") or title.strip()
+    # Covers must identify the article at a glance. Only an explicit brief may suppress the headline.
     show_title = (brief or {}).get("show_title")
     if show_title is None:
-        show_title = len(title_text) < 76 and layout != 2
+        show_title = True
     title_html = html.escape(str(title_text))
     kicker_html = html.escape((kicker or "Guide").strip().upper())
     if layout == 0:
         copy_css = "left:64px;top:64px;bottom:52px;width:520px;justify-content:space-between;text-align:left"
-        title_css = "font-size:clamp(48px,5.4vw,70px);max-width:520px"
+        title_css = f"font-size:{_title_size(len(title_text))}px;max-width:520px"
         scene_transform = "translate(0 0)"
         panel = '<rect x="0" y="0" width="590" height="675" fill="#081321" opacity=".82"/>'
     elif layout == 1:
         copy_css = "left:70px;right:70px;top:48px;bottom:42px;width:auto;justify-content:space-between;text-align:left"
-        title_css = "font-size:58px;max-width:690px"
+        title_css = f"font-size:{min(62, _title_size(len(title_text)))}px;max-width:690px"
         scene_transform = "translate(0 0) scale(.86) translate(100 55)"
         panel = '<rect x="0" y="0" width="1200" height="675" fill="#071522" opacity=".20"/>'
     elif layout == 2:
         copy_css = "left:70px;right:70px;top:485px;bottom:34px;width:auto;justify-content:flex-end;text-align:left"
-        title_css = "font-size:48px;max-width:1050px"
+        title_css = f"font-size:{min(54, _title_size(len(title_text)))}px;max-width:1050px"
         scene_transform = "translate(0 -30) scale(1.04)"
         panel = '<rect x="0" y="445" width="1200" height="230" fill="#071522" opacity=".88"/>'
     else:
         copy_css = "left:70px;top:58px;bottom:50px;width:410px;justify-content:space-between;text-align:left"
-        title_css = "font-size:56px;max-width:410px"
+        title_css = f"font-size:{min(54, _title_size(len(title_text)))}px;max-width:410px"
         scene_transform = "translate(80 0) scale(.92)"
         panel = '<path d="M0 0h560v675H0z" fill="#071522" opacity=".86"/>'
     if not show_title:
@@ -173,7 +173,6 @@ class FeaturedImage:
     alt_text: str = ""
     public_url: Optional[str] = None
     error_message: str = ""
-    source_credit: str = ""
 
 
 def _clean_cover_title(title: str, brief: Optional[dict] = None) -> str:
@@ -183,65 +182,6 @@ def _clean_cover_title(title: str, brief: Optional[dict] = None) -> str:
     candidate = re.sub(r"^\s*\d{1,3}(?:\s*[.)\-:]\s*|\s+)", "", candidate)
     candidate = re.sub(r"\s+", " ", candidate).strip(" -|")
     return candidate or "Practical Digital Skills"
-
-
-def _build_photo_cover_html(title: str, kicker: str, seed: str, brief: Optional[dict], photo_path: Path) -> str:
-    """Compose a stock photo with browser-based negative-space-aware typography."""
-    data = photo_path.read_bytes()
-    suffix = photo_path.suffix.lower()
-    mime = {".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".png": "image/png", ".webp": "image/webp"}.get(suffix)
-    if not mime:
-        raise ValueError("Unsupported stock cover photo format.")
-    photo_uri = f"data:{mime};base64,{base64.b64encode(data).decode('ascii')}"
-    title_html = html.escape(_clean_cover_title(title, brief))
-    kicker_html = html.escape((kicker or "Guide").strip().upper())
-    return f'''<!doctype html><html><head><meta charset="utf-8"><style>
-*{{box-sizing:border-box}}html,body{{margin:0;width:1200px;height:675px;overflow:hidden}}
-body{{font-family:Inter,-apple-system,"Segoe UI",Arial,sans-serif;color:#fff;background:#101820;position:relative}}
-.photo{{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}}
-.copy{{position:absolute;left:64px;top:64px;width:470px;max-width:calc(100% - 128px);padding:24px 28px 26px;border-radius:16px;background:linear-gradient(135deg,rgba(5,16,29,.84),rgba(5,16,29,.64));box-shadow:0 12px 36px rgba(0,0,0,.16);display:flex;flex-direction:column;gap:15px}}
-.kicker{{font-size:13px;line-height:1.35;letter-spacing:.13em;font-weight:800;text-transform:uppercase;color:#d9f2ff;text-shadow:0 1px 8px rgba(0,0,0,.45)}}
-.title{{font-size:56px;font-weight:820;line-height:1.04;letter-spacing:-.04em;text-wrap:balance;text-shadow:0 2px 12px rgba(0,0,0,.38);max-width:100%;overflow-wrap:break-word}}
-.brand{{position:absolute;right:34px;bottom:28px;padding:10px 14px;border-radius:999px;background:rgba(5,16,29,.68);font-size:13px;font-weight:750;letter-spacing:.025em;color:#fff}}
-</style></head><body>
-<img class="photo" id="cover-photo" src="{photo_uri}" alt="">
-<div class="copy" id="cover-copy"><div class="kicker">{kicker_html}</div><div class="title">{title_html}</div></div>
-<div class="brand">The Digital Toolkit</div>
-<script>
-window.__coverLayoutReady=(async function(){{
- const photo=document.getElementById('cover-photo'),copy=document.getElementById('cover-copy');
- try {{
-  await photo.decode();
-  const canvas=document.createElement('canvas');canvas.width=120;canvas.height=68;
-  const ctx=canvas.getContext('2d',{{willReadFrequently:true}});
-  ctx.drawImage(photo,0,0,120,68);
-  const pixels=ctx.getImageData(0,0,120,68).data;
-  const gray=i=>.2126*pixels[i]+.7152*pixels[i+1]+.0722*pixels[i+2];
-  const candidates=[
-   {{name:'left',x:0,y:0,w:.40,h:1,left:52,top:58,width:470}},
-   {{name:'right',x:.60,y:0,w:.40,h:1,left:678,top:58,width:470}},
-   {{name:'top',x:0,y:0,w:1,h:.32,left:54,top:34,width:850}},
-   {{name:'bottom',x:0,y:.68,w:1,h:.32,left:54,top:426,width:850}}
-  ];
-  function score(r){{
-   let edge=0,light=0,n=0;
-   for(let y=Math.max(1,Math.floor(r.y*68));y<Math.min(67,Math.floor((r.y+r.h)*68));y+=2)
-    for(let x=Math.max(1,Math.floor(r.x*120));x<Math.min(119,Math.floor((r.x+r.w)*120));x+=2){{
-     const i=(y*120+x)*4,g=gray(i);
-     edge+=Math.abs(g-gray(i-4))+Math.abs(g-gray(i-480));light+=g;n++;
-    }}
-   return edge/Math.max(n,1)*.8+Math.abs(light/Math.max(n,1)-105)*.08;
-  }}
-  candidates.sort((a,b)=>score(a)-score(b));
-  const chosen=candidates[0];
-  copy.style.left=chosen.left+'px';copy.style.top=chosen.top+'px';copy.style.width=chosen.width+'px';
-  const heading=copy.querySelector('.title');let size=56;
-  heading.style.fontSize=size+'px';
-  while((heading.scrollHeight>300||heading.scrollWidth>copy.clientWidth-56)&&size>34){{size-=2;heading.style.fontSize=size+'px';}}
-  if(heading.scrollHeight>330)heading.style.fontSize='34px';
- }} catch(e) {{ /* Keep the readable default composition if image analysis is unavailable. */ }}
-}})();
-</script></body></html>'''
 
 
 class FeaturedImageGenerator:
@@ -266,23 +206,19 @@ class FeaturedImageGenerator:
             finally:
                 browser.close()
 
-    def generate(self, title: str, kicker: str, slug: str, brief: Optional[dict] = None, photo_path: Optional[Path] = None, source_credit: str = "") -> FeaturedImage:
+    def generate(self, title: str, kicker: str, slug: str, brief: Optional[dict] = None) -> FeaturedImage:
         try:
             safe = re.sub(r"[^a-z0-9\\-]+", "-", slug.lower()).strip("-") or "article"
             self.output_dir.mkdir(parents=True, exist_ok=True)
             path = self.output_dir / f"{safe}.jpg"
-            # A downloaded stock photograph is composed locally; SVG remains the safe fallback.
-            page_html = (_build_photo_cover_html(title, kicker, safe, brief, Path(photo_path))
-                         if photo_path and Path(photo_path).is_file()
-                         else build_html(title, kicker, seed=safe, brief=brief))
+            page_html = build_html(title, kicker, seed=safe, brief=brief)
             self._render_png(page_html, path)
             data = path.read_bytes()
             if not data.startswith(JPEG_MAGIC) or len(data) < 2000:
                 raise ValueError("rendered file is not a valid JPEG")
             return FeaturedImage(
                 success=True, file_path=path, sha256=hashlib.sha256(data).hexdigest(),
-                alt_text=(brief or {}).get("alt_text") or (f"Cover photograph illustrating: {title.strip()}" if photo_path and Path(photo_path).is_file() else f"Editorial cover graphic for: {title.strip()}"),
-                source_credit=source_credit,
+                alt_text=(brief or {}).get("alt_text") or f"Editorial cover illustration for: {title.strip()}",
             )
         except Exception as e:
             logger.warning("Featured image not generated: %s", e)
@@ -299,8 +235,6 @@ def prepare_featured_image(
     generator: Optional[FeaturedImageGenerator] = None,
     publisher: Optional[Callable[[Path, str, str], Optional[str]]] = None,
     brief: Optional[dict] = None,
-    photo_path: Optional[Path] = None,
-    source_credit: str = "",
 ) -> Optional[FeaturedImage]:
     """Render the header image and, in live runs only, publish it. Returns None when disabled.
 
@@ -310,7 +244,7 @@ def prepare_featured_image(
     if not enabled:
         return None
     image = (generator or FeaturedImageGenerator(output_dir)).generate(
-        title, kicker, slug, brief=brief, photo_path=photo_path, source_credit=source_credit
+        title, kicker, slug, brief=brief
     )
     if image.success and not dry_run:
         if publisher is None:
