@@ -121,7 +121,7 @@ class TestGenerator(unittest.TestCase):
         self.assertTrue(img.success)
         self.assertEqual(img.file_path.suffix, ".jpg")
         self.assertEqual(len(img.sha256), 64)
-        self.assertEqual(img.alt_text, "Editorial cover graphic for: Notion Setup Guide")
+        self.assertEqual(img.alt_text, "Editorial cover illustration for: Notion Setup Guide")
 
     def test_invalid_image_data_is_rejected(self):
         def bad(self, page_html, out_path):
