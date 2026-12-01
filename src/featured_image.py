@@ -104,29 +104,30 @@ def build_html(title: str, kicker: str, seed: str, brief: Optional[dict] = None)
     # Four composition families. The title can move, shrink or disappear when the visual carries the story.
     layout = digest[0] % 4
     title_text = (brief or {}).get("cover_title") or title.strip()
+    # Covers must identify the article at a glance. Only an explicit brief may suppress the headline.
     show_title = (brief or {}).get("show_title")
     if show_title is None:
-        show_title = len(title_text) < 76 and layout != 2
+        show_title = True
     title_html = html.escape(str(title_text))
     kicker_html = html.escape((kicker or "Guide").strip().upper())
     if layout == 0:
         copy_css = "left:64px;top:64px;bottom:52px;width:520px;justify-content:space-between;text-align:left"
-        title_css = "font-size:clamp(48px,5.4vw,70px);max-width:520px"
+        title_css = f"font-size:{_title_size(len(title_text))}px;max-width:520px"
         scene_transform = "translate(0 0)"
         panel = '<rect x="0" y="0" width="590" height="675" fill="#081321" opacity=".82"/>'
     elif layout == 1:
         copy_css = "left:70px;right:70px;top:48px;bottom:42px;width:auto;justify-content:space-between;text-align:left"
-        title_css = "font-size:58px;max-width:690px"
+        title_css = f"font-size:{min(62, _title_size(len(title_text)))}px;max-width:690px"
         scene_transform = "translate(0 0) scale(.86) translate(100 55)"
         panel = '<rect x="0" y="0" width="1200" height="675" fill="#071522" opacity=".20"/>'
     elif layout == 2:
         copy_css = "left:70px;right:70px;top:485px;bottom:34px;width:auto;justify-content:flex-end;text-align:left"
-        title_css = "font-size:48px;max-width:1050px"
+        title_css = f"font-size:{min(54, _title_size(len(title_text)))}px;max-width:1050px"
         scene_transform = "translate(0 -30) scale(1.04)"
         panel = '<rect x="0" y="445" width="1200" height="230" fill="#071522" opacity=".88"/>'
     else:
         copy_css = "left:70px;top:58px;bottom:50px;width:410px;justify-content:space-between;text-align:left"
-        title_css = "font-size:56px;max-width:410px"
+        title_css = f"font-size:{min(54, _title_size(len(title_text)))}px;max-width:410px"
         scene_transform = "translate(80 0) scale(.92)"
         panel = '<path d="M0 0h560v675H0z" fill="#071522" opacity=".86"/>'
     if not show_title:
