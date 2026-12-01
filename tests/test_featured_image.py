@@ -93,6 +93,13 @@ class TestBuildHtml(unittest.TestCase):
     def test_layouts_vary_and_cover_title_can_be_controlled_by_brief(self):
         pages = [build_html("A useful guide", "Tutorial", f"layout-{i}") for i in range(20)]
         self.assertGreaterEqual(len(set(pages)), 4)
+        for page in pages:
+            self.assertIn('<div class="title">A useful guide</div>', page)
+
+        long_title = "AI for Work: Generative AI, Prompting and Everyday Productivity"
+        long_page = build_html(long_title, "AI and AI Tools", "long-title-cover")
+        self.assertIn(f'<div class="title">{long_title}</div>', long_page)
+
         hidden = build_html("A useful guide", "Tutorial", "no-title", brief={"show_title": False})
         self.assertNotIn('<div class="title">', hidden)
         custom = build_html("A long article title", "Tutorial", "custom", brief={"cover_title": "Work Smarter"})
