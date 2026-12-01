@@ -1,6 +1,5 @@
 """Offline topic-aware editorial cover images rendered with local HTML, CSS, SVG and Playwright."""
 
-import base64
 import hashlib
 import html
 import logging
@@ -173,7 +172,6 @@ class FeaturedImage:
     alt_text: str = ""
     public_url: Optional[str] = None
     error_message: str = ""
-    source_credit: str = ""
 
 
 def _clean_cover_title(title: str, brief: Optional[dict] = None) -> str:
@@ -183,65 +181,6 @@ def _clean_cover_title(title: str, brief: Optional[dict] = None) -> str:
     candidate = re.sub(r"^\s*\d{1,3}(?:\s*[.)\-:]\s*|\s+)", "", candidate)
     candidate = re.sub(r"\s+", " ", candidate).strip(" -|")
     return candidate or "Practical Digital Skills"
-
-
-def _build_photo_cover_html(title: str, kicker: str, seed: str, brief: Optional[dict], photo_path: Path) -> str:
-    """Compose a stock photo with browser-based negative-space-aware typography."""
-    data = photo_path.read_bytes()
-    suffix = photo_path.suffix.lower()
-    mime = {".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".png": "image/png", ".webp": "image/webp"}.get(suffix)
-    if not mime:
-        raise ValueError("Unsupported stock cover photo format.")
-    photo_uri = f"data:{mime};base64,{base64.b64encode(data).decode('ascii')}"
-    title_html = html.escape(_clean_cover_title(title, brief))
-    kicker_html = html.escape((kicker or "Guide").strip().upper())
-    return f'''<!doctype html><html><head><meta charset="utf-8"><style>
-*{{box-sizing:border-box}}html,body{{margin:0;width:1200px;height:675px;overflow:hidden}}
-body{{font-family:Inter,-apple-system,"Segoe UI",Arial,sans-serif;color:#fff;background:#101820;position:relative}}
-.photo{{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}}
-.copy{{position:absolute;left:64px;top:64px;width:470px;max-width:calc(100% - 128px);padding:24px 28px 26px;border-radius:16px;background:linear-gradient(135deg,rgba(5,16,29,.84),rgba(5,16,29,.64));box-shadow:0 12px 36px rgba(0,0,0,.16);display:flex;flex-direction:column;gap:15px}}
-.kicker{{font-size:13px;line-height:1.35;letter-spacing:.13em;font-weight:800;text-transform:uppercase;color:#d9f2ff;text-shadow:0 1px 8px rgba(0,0,0,.45)}}
-.title{{font-size:56px;font-weight:820;line-height:1.04;letter-spacing:-.04em;text-wrap:balance;text-shadow:0 2px 12px rgba(0,0,0,.38);max-width:100%;overflow-wrap:break-word}}
-.brand{{position:absolute;right:34px;bottom:28px;padding:10px 14px;border-radius:999px;background:rgba(5,16,29,.68);font-size:13px;font-weight:750;letter-spacing:.025em;color:#fff}}
-</style></head><body>
-<img class="photo" id="cover-photo" src="{photo_uri}" alt="">
-<div class="copy" id="cover-copy"><div class="kicker">{kicker_html}</div><div class="title">{title_html}</div></div>
-<div class="brand">The Digital Toolkit</div>
-<script>
-window.__coverLayoutReady=(async function(){{
- const photo=document.getElementById('cover-photo'),copy=document.getElementById('cover-copy');
- try {{
-  await photo.decode();
-  const canvas=document.createElement('canvas');canvas.width=120;canvas.height=68;
-  const ctx=canvas.getContext('2d',{{willReadFrequently:true}});
-  ctx.drawImage(photo,0,0,120,68);
-  const pixels=ctx.getImageData(0,0,120,68).data;
-  const gray=i=>.2126*pixels[i]+.7152*pixels[i+1]+.0722*pixels[i+2];
-  const candidates=[
-   {{name:'left',x:0,y:0,w:.40,h:1,left:52,top:58,width:470}},
-   {{name:'right',x:.60,y:0,w:.40,h:1,left:678,top:58,width:470}},
-   {{name:'top',x:0,y:0,w:1,h:.32,left:54,top:34,width:850}},
-   {{name:'bottom',x:0,y:.68,w:1,h:.32,left:54,top:426,width:850}}
-  ];
-  function score(r){{
-   let edge=0,light=0,n=0;
-   for(let y=Math.max(1,Math.floor(r.y*68));y<Math.min(67,Math.floor((r.y+r.h)*68));y+=2)
-    for(let x=Math.max(1,Math.floor(r.x*120));x<Math.min(119,Math.floor((r.x+r.w)*120));x+=2){{
-     const i=(y*120+x)*4,g=gray(i);
-     edge+=Math.abs(g-gray(i-4))+Math.abs(g-gray(i-480));light+=g;n++;
-    }}
-   return edge/Math.max(n,1)*.8+Math.abs(light/Math.max(n,1)-105)*.08;
-  }}
-  candidates.sort((a,b)=>score(a)-score(b));
-  const chosen=candidates[0];
-  copy.style.left=chosen.left+'px';copy.style.top=chosen.top+'px';copy.style.width=chosen.width+'px';
-  const heading=copy.querySelector('.title');let size=56;
-  heading.style.fontSize=size+'px';
-  while((heading.scrollHeight>300||heading.scrollWidth>copy.clientWidth-56)&&size>34){{size-=2;heading.style.fontSize=size+'px';}}
-  if(heading.scrollHeight>330)heading.style.fontSize='34px';
- }} catch(e) {{ /* Keep the readable default composition if image analysis is unavailable. */ }}
-}})();
-</script></body></html>'''
 
 
 class FeaturedImageGenerator:
@@ -266,23 +205,19 @@ class FeaturedImageGenerator:
             finally:
                 browser.close()
 
-    def generate(self, title: str, kicker: str, slug: str, brief: Optional[dict] = None, photo_path: Optional[Path] = None, source_credit: str = "") -> FeaturedImage:
+    def generate(self, title: str, kicker: str, slug: str, brief: Optional[dict] = None) -> FeaturedImage:
         try:
             safe = re.sub(r"[^a-z0-9\\-]+", "-", slug.lower()).strip("-") or "article"
             self.output_dir.mkdir(parents=True, exist_ok=True)
             path = self.output_dir / f"{safe}.jpg"
-            # A downloaded stock photograph is composed locally; SVG remains the safe fallback.
-            page_html = (_build_photo_cover_html(title, kicker, safe, brief, Path(photo_path))
-                         if photo_path and Path(photo_path).is_file()
-                         else build_html(title, kicker, seed=safe, brief=brief))
+            page_html = build_html(title, kicker, seed=safe, brief=brief)
             self._render_png(page_html, path)
             data = path.read_bytes()
             if not data.startswith(JPEG_MAGIC) or len(data) < 2000:
                 raise ValueError("rendered file is not a valid JPEG")
             return FeaturedImage(
                 success=True, file_path=path, sha256=hashlib.sha256(data).hexdigest(),
-                alt_text=(brief or {}).get("alt_text") or (f"Cover photograph illustrating: {title.strip()}" if photo_path and Path(photo_path).is_file() else f"Editorial cover graphic for: {title.strip()}"),
-                source_credit=source_credit,
+                alt_text=(brief or {}).get("alt_text") or f"Editorial cover illustration for: {title.strip()}",
             )
         except Exception as e:
             logger.warning("Featured image not generated: %s", e)
@@ -299,8 +234,6 @@ def prepare_featured_image(
     generator: Optional[FeaturedImageGenerator] = None,
     publisher: Optional[Callable[[Path, str, str], Optional[str]]] = None,
     brief: Optional[dict] = None,
-    photo_path: Optional[Path] = None,
-    source_credit: str = "",
 ) -> Optional[FeaturedImage]:
     """Render the header image and, in live runs only, publish it. Returns None when disabled.
 
@@ -310,7 +243,7 @@ def prepare_featured_image(
     if not enabled:
         return None
     image = (generator or FeaturedImageGenerator(output_dir)).generate(
-        title, kicker, slug, brief=brief, photo_path=photo_path, source_credit=source_credit
+        title, kicker, slug, brief=brief
     )
     if image.success and not dry_run:
         if publisher is None:
