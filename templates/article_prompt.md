@@ -136,8 +136,9 @@ When the topic teaches spreadsheet formulas, include one complete worked example
 - If the example cannot be independently calculated, do not invent an output. Simplify the example or explain that the reader should verify it in the named spreadsheet application.
 
 ## Screenshots and images
-- Include a relevant featured image brief.
-- For a practical walkthrough, suggest genuine screenshots at the points where a reader needs to see a screen, setting or result.
+- Include a relevant featured image brief describing a concrete editorial composition tied to the article's actual subject, not a generic technology dashboard, abstract network, robot or decorative gradient.
+- For a practical walkthrough, suggest genuine screenshots at the points where a reader needs to see a real screen, setting or result. Never describe a generated illustration as a screenshot.
+- In `visual_plan`, include zero to two supporting visual concepts only where they explain a real step, comparison, layout, formula, process or decision. Describe specific objects and their spatial relationships so the local SVG renderer can draw them. Avoid generic circles, abstract nodes, stock-photo language, and repeated decorative artwork.
 - Place screenshots beside the related explanation, not together in a gallery at the end.
 - Use only genuine screenshots captured from the real public product or official page. Never invent an interface or claim a generated image is a real screenshot.
 - Do not force a screenshot count. Add none if they do not help.
