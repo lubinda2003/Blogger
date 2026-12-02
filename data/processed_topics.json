@@ -510,25 +510,41 @@
         ],
         "word_count": 1233
       }
+    },
+    {
+      "topic_id": "15-essential-google-sheets-formulas-for-personal-finance",
+      "topic_title": "15 Essential Google Sheets Formulas for Personal Finance",
+      "fingerprint": "404a835ebc690b08",
+      "post_id": "3595731498925728301",
+      "post_url": "https://digitaltoolkitguide.blogspot.com/",
+      "mode": "draft",
+      "status": "COMPLETED",
+      "timestamp": "2026-12-02T05:51:57.426557+00:00",
+      "metadata": {
+        "labels": [
+          "Spreadsheets, Data And Reporting"
+        ],
+        "word_count": 1381
+      }
     }
   ],
-  "last_updated": "2026-12-01T13:58:05.749502+00:00",
-  "total_runs": 30,
+  "last_updated": "2026-12-02T05:51:57.426577+00:00",
+  "total_runs": 31,
   "failed_attempts": {
+    "organize-digital-files": 3,
     "best-e-commerce-software-for-small-business-novo": 1,
     "10-ai-workflow-automation-tools-worth-evaluating-in-2026": 1,
-    "25-productivity-tools-for-freelancers-and-small-businesses": 1,
-    "10-best-payment-processing-solutions-for-small-business-2026": 2,
-    "25-payment-tools-for-small-businesses-freelancers-and-startups": 4,
     "evaluate-online-sources": 1,
-    "canva-brand-kit-design-walkthrough": 2,
-    "organize-digital-files": 3,
     "15-ai-tips-and-workflows-i-wish-i-knew-sooner-from-400-pms-and-founders": 1,
     "weekly-work-plan": 2,
+    "25-payment-tools-for-small-businesses-freelancers-and-startups": 4,
+    "canva-brand-kit-design-walkthrough": 2,
+    "10-best-payment-processing-solutions-for-small-business-2026": 2,
+    "20-of-the-best-online-tools-for-freelancers-jimdo": 3,
+    "claude-code-web-prototyping": 1,
+    "25-productivity-tools-for-freelancers-and-small-businesses": 1,
     "digital-study-notes": 3,
     "freelance-portfolio": 1,
-    "20-of-the-best-online-tools-for-freelancers-jimdo": 3,
-    "best-free-invoicing-tools-freelancers": 2,
-    "claude-code-web-prototyping": 1
+    "best-free-invoicing-tools-freelancers": 2
   }
 }
