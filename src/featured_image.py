@@ -12,46 +12,36 @@ from typing import Callable, Optional
 logger = logging.getLogger(__name__)
 
 WIDTH, HEIGHT = 1200, 675
-BRAND = "The Digital Toolkit"
-TAGLINE = "Discover smarter tools. Work better. Do more."
+BRAND = "Behind the Ordinary"
+TAGLINE = "There's more to the ordinary than meets the eye."
 JPEG_MAGIC = b"\xff\xd8\xff"
 
-# Topic families deliberately use different art direction; no fixed brand palette.
+# A restrained navy editorial system; accents distinguish the six publication desks.
 PALETTES = {
-    "ai": ("#11152b", "#7dd3fc", "#fbbf24", "#f8fafc"),
-    "software": ("#102b3f", "#67e8f9", "#fb923c", "#ecfeff"),
-    "business": ("#251b16", "#fbbf24", "#fb7185", "#fff7ed"),
-    "design": ("#2a1642", "#f0abfc", "#a3e635", "#fdf4ff"),
-    "spreadsheets": ("#102d27", "#86efac", "#facc15", "#f0fdf4"),
-    "productivity": ("#14251f", "#a7f3d0", "#fbbf24", "#ecfdf5"),
-    "student": ("#101b36", "#6ee7f9", "#f59e0b", "#dbeafe"),
-    "freelancing": ("#251638", "#c4b5fd", "#fb7185", "#f5f3ff"),
-    "digital_skills": ("#202b38", "#fcd34d", "#38bdf8", "#f8fafc"),
-    "default": ("#172033", "#93c5fd", "#f0abfc", "#f8fafc"),
+    "everyday_things": ("#101d35", "#8fb6d9", "#e2b86b", "#f5f7fb"),
+    "science": ("#12233d", "#7fc4d0", "#e5bd72", "#f5f8fb"),
+    "nature": ("#142b32", "#9bc7a1", "#e4c27a", "#f4f7f2"),
+    "earth": ("#1a293b", "#c5a77c", "#83b8c2", "#f7f5f0"),
+    "space": ("#101a32", "#a9a9df", "#e5bd72", "#f5f5fb"),
+    "technology": ("#10233d", "#83b9d4", "#d8b779", "#f3f7fb"),
+    "default": ("#101d35", "#8fb6d9", "#e2b86b", "#f5f7fb"),
 }
 
 def _topic_family(title: str, kicker: str = "") -> str:
     text = f"{title} {kicker}".lower()
-    if any(w in text for w in ("artificial intelligence", " ai ", "ai assistant", "chatgpt", "gemini", "claude", "copilot")):
-        return "ai"
-    if any(w in text for w in ("spreadsheet", "excel", "google sheets", "formula", "data reporting")):
-        return "spreadsheets"
-    if any(w in text for w in ("graphic design", "canva", "video editing", "content creation", "brand kit")):
-        return "design"
-    if any(w in text for w in ("digital business", "e-commerce", "ecommerce", "marketing", "payment processing", "online store")):
-        return "business"
-    if any(w in text for w in ("software", "notion", "obsidian", "browser extension", "app comparison")):
-        return "software"
-    if any(w in text for w in ("student", "study", "exam", "academic", "research", "learning", "notes")):
-        return "student"
-    if any(w in text for w in ("freelanc", "client", "proposal", "portfolio", "invoice", "independent worker")):
-        return "freelancing"
-    if any(w in text for w in ("productivity", "work plan", "time management", "focus", "task planning", "workflow", "organize")):
-        return "productivity"
-    if any(w in text for w in ("digital skills", "spreadsheet", "online safety", "email", "computer basics", "cloud files", "internet skills")):
-        return "digital_skills"
+    if "how everyday things work" in text or any(w in text for w in ("appliance", "washing machine", "refrigerator", "elevator", "automatic door", "thermos")):
+        return "everyday_things"
+    if "nature explained" in text or any(w in text for w in ("bird migration", "firefl", "pollination", "plant", "animal", "insect", "leaf")):
+        return "nature"
+    if "earth and our world" in text or any(w in text for w in ("ocean", "tide", "mountain", "volcano", "earthquake", "weather", "river", "water cycle")):
+        return "earth"
+    if "space and the universe" in text or any(w in text for w in ("moon", "planet", "star", "galaxy", "solar system", "eclipse", "asteroid")):
+        return "space"
+    if "technology explained" in text or any(w in text for w in ("wi-fi", "wifi", "touchscreen", "gps", "qr code", "computer", "internet", "chip", "digital")):
+        return "technology"
+    if "everyday science" in text or any(w in text for w in ("rainbow", "static electricity", "echo", "shadow", "temperature", "heat", "sound", "light", "ice")):
+        return "science"
     return "default"
-
 
 def _title_size(length: int) -> int:
     for limit, size in ((30, 82), (45, 70), (60, 62), (80, 54)):
@@ -153,7 +143,7 @@ body{font-family:Inter,-apple-system,"Segoe UI",Arial,sans-serif;background:__BG
 </style></head><body>
 <svg class="art" viewBox="0 0 1200 675" aria-hidden="true">__SCENE__</svg>
 <div class="copy"><div><div class="kicker">__KICKER__</div><div class="rule"></div></div>__TITLE_BLOCK__
-<div class="brand"><span class="mark"></span><span>The Digital Toolkit</span></div></div></body></html>"""
+<div class="brand"><span class="mark"></span><span>Behind the Ordinary</span></div></div></body></html>"""
     values = {
         "__BG__": bg, "__ACCENT__": accent, "__POP__": pop, "__COPY__": copy_css,
         "__TITLE__": title_css,
