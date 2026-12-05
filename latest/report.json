@@ -1,0 +1,210 @@
+{
+  "run_id": "run-20261205-171541-6362e6",
+  "overall_status": "SUCCESS",
+  "timestamp": "2026-12-05T17:18:06.559459+00:00",
+  "total_duration_seconds": 144.96,
+  "dry_run": false,
+  "publish_mode": "draft",
+  "selected_topic_id": "easily-create-expert-videos-canva-design-school",
+  "selected_topic": "Easily create expert videos - Canva Design School",
+  "qa": {
+    "passed": true,
+    "failures": [],
+    "warnings": [
+      "Research evidence warning: the article contains current product features, limits, pricing or integrations, but no individual claims were matched to source evidence. Recheck these details against official provider pages before publication.",
+      "SEO title advisory: title is 88 characters; aim for a concise, descriptive title around 30\u201365 characters."
+    ],
+    "metrics": {
+      "word_count": 1323,
+      "sources_count": 2,
+      "labels_count": 1,
+      "seo_title_characters": 88,
+      "seo_description_characters": 150,
+      "screenshot_captured": false,
+      "has_public_screenshot": false,
+      "content_type": "Step-by-step tutorial",
+      "content_type_list_items": 40,
+      "content_type_table_rows": 0
+    }
+  },
+  "metrics": {
+    "source_count": 6,
+    "screenshot_captured": false,
+    "visual_assets": {
+      "genuine_screenshots": "0 captured/hosted; 0 attempted",
+      "mermaid_diagrams": "0 hosted; 0 rendered",
+      "supporting_illustrations": "0 hosted; 0 generated",
+      "featured_image": "hosted",
+      "responsive_previews": "captured"
+    }
+  },
+  "accessibility": {
+    "available": true,
+    "target": "article-body fragment in an isolated browser document; Blogger theme/page-shell checks are excluded",
+    "violations": [],
+    "passes": 23,
+    "incomplete": 0,
+    "error": null,
+    "excluded_rules": [
+      "document-title",
+      "html-has-lang",
+      "landmark-one-main",
+      "page-has-heading-one",
+      "region"
+    ]
+  },
+  "research_sources": [
+    {
+      "title": "Easily create expert videos - Canva Design School",
+      "url": "https://www.canva.com/design-school/resources/easily-create-expert-videos",
+      "retrieval_date": "December 05, 2026",
+      "verified": true,
+      "content_extraction_success": true,
+      "http_status": 403,
+      "evidence_excerpt": "8m\n\nCut, animate, and share videos your audience will want to watch \u2013 no editing background or fancy gear needed.\n\n- How to trim, animate, and structure a video\n- When to use pre-set templates for short-form content\n- Ways to add captions, transition",
+      "cleaned_text": "Easily create expert videos - Canva Design School 8m Cut, animate, and share videos your audience will want to watch \u2013 no editing background or fancy gear needed. - How to trim, animate, and structure a video - When to use pre-set templates for short-form content - Ways to add captions, transitions, and brand elements - How Canva simplifies editing for non-designers Key skills Featured in these lessons Share Last updated 18 Nov, 2026 Video Planning your presentation Planning your presentation Planning your presentation 4m Beginner How to combine text and images How to combine text and images Beginner How to combine text and images 5m Craft your personal brand Craft your personal brand Beginner Craft your personal brand 2m Stand out with your own logo Stand out with your own logo 2m Beginner Stand out with your own logo Promote your self and brand Promote your self and brand 2m Beginner Promote your self and brand Perfect your pitch Perfect your pitch 2m Beginner Perfect your pitch Connect with your audience Connect with your audience 2m Beginner Connect with your audience Start your personal branding journey Start your personal branding journey 2m Beginner Start your personal branding journey",
+      "verified_claims": [],
+      "unverified_claims": [],
+      "failure_reason": null
+    },
+    {
+      "title": "Easily create expert videos - Canva Design School",
+      "url": "https://www.canva.com/design-school/lessons/easily-create-expert-videos",
+      "retrieval_date": "December 05, 2026",
+      "verified": true,
+      "content_extraction_success": true,
+      "http_status": 403,
+      "evidence_excerpt": "Cut, animate, and share videos your audience will want to watch \u2013 no editing background or fancy gear needed.\n\n10m\n\n- How to trim, animate, and structure a video\n- When to use pre-set templates for short-form content\n- Ways to add captions, transitio",
+      "cleaned_text": "Easily create expert videos - Canva Design School Cut, animate, and share videos your audience will want to watch \u2013 no editing background or fancy gear needed. 10m - How to trim, animate, and structure a video - When to use pre-set templates for short-form content - Ways to add captions, transitions, and brand elements - How Canva simplifies editing for non-designers Key skills Featured in these courses Share Last updated 03 Sep, 2026 Lesson Navigating Canva's homepage Navigating Canva's homepage Navigating Canva's homepage 5m Beginner Using search Using search 10m Beginner Using search Uploading and editing photos Uploading and editing photos 10m Beginner Uploading and editing photos Exploring the Element Library Exploring the Element Library Beginner Exploring the Element Library 15m Text and the Font Library Text and the Font Library 10m Beginner Text and the Font Library Exploring the Visual Suite Exploring the Visual Suite Beginner Exploring the Visual Suite 9m Sharing, collaborating and downloading Sharing, collaborating and downloading 5m Beginner Sharing, collaborating and downloading Navigating your Canva Education homepage Navigating your Canva Education homepage Beginner Navigating your Canva Education homepage 4m",
+      "verified_claims": [],
+      "unverified_claims": [],
+      "failure_reason": null
+    },
+    {
+      "title": "Design School Definition - Canva Explained",
+      "url": "https://www.tella.com/definition/design-school",
+      "retrieval_date": "December 05, 2026",
+      "verified": true,
+      "content_extraction_success": true,
+      "http_status": 200,
+      "evidence_excerpt": "Canva",
+      "cleaned_text": "Design School Definition - Canva Explained Canva # Design School Canva's educational platform for learning design. ## What is the Design School in Canva? The Design School in Canva is an educational platform that offers a variety of resources to help users improve their design skills. It provides a range of tutorials, articles, and videos that cover various aspects of design, from basic principles to advanced techniques. The Design School is designed to be accessible to everyone, regardless of their level of design experience. The courses offered by Canva's Design School are self-paced, allowing users to learn at their own speed and convenience. They cover a wide range of topics, including graphic design, branding, and social media marketing. The Design School also provides practical tips and advice on how to use Canva's tools and features effectively. This makes it a valuable resource for anyone looking to enhance their design skills or learn more about digital design. ## How much does Design School in Canva cost? Canva offers a free online design school that provides a variety of courses, tutorials, and resources. These resources are designed to help users improve their design skills and better utilize the Canva platform. The courses cover a range of topics from basic design principles to more advanced techniques and strategies. However, Canva also offers a premium subscription called Canva Pro, which costs $12.95 per month when billed annually or $15.95 per month when billed monthly. While the design school itself is free, Canva Pro provides users with additional features and resources not available in the free version. These include access to premium templates, images, and fonts, as well as advanced design tools. ## How to enroll in Design School in Canva? Enrolling in Canva's Design School is a straightforward process. First, you need to visit the Canva website and navigate to the Design School section. There, you will find a variety of courses and tutorials available. These courses range from beginner to advanced levels, allowing you to choose the one that best suits your skill level and learning objectives. To enroll, simply click on the course you're interested in and follow the prompts to sign up. You may need to create a Canva account if you don't already have one. Once you've signed up, you can start your course immediately or save it for later. The courses are self-paced, so you can learn at your own speed and convenience. ## What courses are offered in Design School in Canva? Canva Design School offers a variety of courses aimed at enhancing the design skills of its users. The courses are categorized into different sections such as Graphic Design Basics, Social Media Mastery, Branding Your Business, and Presentation to Impress. Each of these categories contains several modules that cover various aspects of design. For instance, the Graphic Design Basics course covers topics like font pairing, color theory, and image [cropping](https:",
+      "verified_claims": [],
+      "unverified_claims": [],
+      "failure_reason": null
+    },
+    {
+      "title": "Canva for Education (2026) \u2014 All You Need to Know",
+      "url": "https://www.stylefactoryproductions.com/blog/canva-for-education",
+      "retrieval_date": "December 05, 2026",
+      "verified": true,
+      "content_extraction_success": true,
+      "http_status": 200,
+      "evidence_excerpt": "In this guide to Canva for Education, we spell out the benefits of using Canva for educational purposes \u2014\u00a0plus the eligibility requirements.",
+      "cleaned_text": "Canva for Education (2026) \u2014 All You Need to Know In this guide to Canva for Education, we spell out the benefits of using Canva for educational purposes \u2014 plus the eligibility requirements. We have an honest review policy, but this page contains affiliate links. If you buy through these, we may earn a commission. This helps fund our research at no cost to you. ![Canva for Education \u2014 an image of the Canva logo plus a graduate's hat.](https://www.stylefactoryproductions.com/wp-content/uploads/2023/01/canva-for-education-1024x576.png) *In this guide to Canva Education, you\u2019ll learn about the benefits of using this popular visual communication and learning platform in your classroom, what the eligibility criteria are, and how to get started with it.* ## What is Canva Education? Canva Education is the classroom version of Canva\u2019s easy-to-use web-based graphic design tool. Like the main version of Canva, the classroom version can be used to create **presentations**, **slides**, **posters**, **simple videos**, [**drawings**](https://www.stylefactoryproductions.com/blog/how-to-draw-in-canva), [**art**](https://www.stylefactoryproductions.com/blog/how-to-make-digital-art-in-canva) and a wide range of other **visual assets** \u2014 and it includes a large number of **customizable templates for classroom settings**. ![Canva Education home page](https://www.stylefactoryproductions.com/wp-content/uploads/2026/01/canva-education.jpg) Teachers can use the design tools and thousands of educational templates in the tool to easily design visually attractive **lesson plans**, **class resources** and **classroom decorations**. Canva Education integrates with popular learning management systems and education platforms too, including **Google Classroom, Schoology, Canvas, ClassLink and PowerSchool**. This lets teachers incorporate Canva activities into their existing classroom workflows. Teachers can add Canva-based assignments to their students from within their LMS, and students can complete work and receive feedback on Canva tasks \u2014 all without leaving their regular LMS learning environment. ![Some of the LMS integrations available for Canva Education.](https://www.stylefactoryproductions.com/wp-content/uploads/2024/05/canva-education-lms-systems.jpg) And Canva Education increasingly incorporates **AI-powered teaching tools**. These can be used to generate classroom activities and presentations, create and adapt educational materials and help teachers plan lessons. For schools, Canva also provides controls over how students can access its AI features. Generative AI features are disabled for students by default and can be enabled by school administrators, with Canva also providing additional moderation, sharing and account-management controls for educational organizations. Canva has also introduced **Learn Grid**, a learning hub containing more than 50,000 curriculum-mapped resources. Verified teachers can use this to find teaching materials, generate activities with A",
+      "verified_claims": [],
+      "unverified_claims": [],
+      "failure_reason": null
+    },
+    {
+      "title": "Meet Canva's Visual Suite - Canva Design School",
+      "url": "https://www.canva.com/design-school/courses/meet-the-visual-suite",
+      "retrieval_date": "December 05, 2026",
+      "verified": true,
+      "content_extraction_success": true,
+      "http_status": 403,
+      "evidence_excerpt": "From docs to decks, whiteboards to websites \u2014 this course walks you through the full Visual Suite, with practical tips for using each tool to create, collaborate, and get things done beautifully. Whether you're planning a project, building your brand",
+      "cleaned_text": "Meet Canva's Visual Suite - Canva Design School From docs to decks, whiteboards to websites \u2014 this course walks you through the full Visual Suite, with practical tips for using each tool to create, collaborate, and get things done beautifully. Whether you're planning a project, building your brand, or designing at scale, this course helps you turn ideas into impact \u2014 all in Canva. 1h 12 lessons Get a big-picture intro to Canva\u2019s Visual Suite \u2014 your all-in-one toolkit for creating anything from presentations and websites to whiteboards and videos. Test Take this 20-question test and earn a certification - perfect for your CV and LinkedIn. Earn a certificate The Course covers every essential component of Canva for educators. It provides easy-to-follow videos and hands-on activities, enabling educators to feel more confident using Canva for their own projects and, more importantly, with their students. Alyssa, Instructional Design Coach",
+      "verified_claims": [],
+      "unverified_claims": [],
+      "failure_reason": null
+    },
+    {
+      "title": "Learn Canva with Design School",
+      "url": "https://www.canva.com/design-school",
+      "retrieval_date": "December 05, 2026",
+      "verified": true,
+      "content_extraction_success": true,
+      "http_status": 403,
+      "evidence_excerpt": "with Design School\n\nLearn fast\n\nwith Design School\n\nGraphic Design\n\nWriting AI prompts\n\nContent creation\n\nSocial media marketing\n\nDigital marketing\n\nGraphics, photos and videos\n\nStudent learning\n\n\u200b\n\nLearn to turn your ideas into real creations with a",
+      "cleaned_text": "Learn Canva with Design School with Design School Learn fast with Design School Graphic Design Writing AI prompts Content creation Social media marketing Digital marketing Graphics, photos and videos Student learning \u200b Learn to turn your ideas into real creations with a free, one-hour Canva AI certification. Get more out of Canva with integrations, connectors and tools Guide 6 tips for great TV ads, published straight from Canva 6 tips for great TV ads, published straight from Canva 6 tips for great TV ads, published straight from Canva 11m Beginner Pick a font that matches your brand's personality Pick a font that matches your brand's personality Beginner Pick a font that matches your brand's personality 5m Video How to Develop a Meta Catalog Product Video in Canva How to Develop a Meta Catalog Product Video in Canva How to Develop a Meta Catalog Product Video in Canva Beginner 3m Get paid straight from your Canva designs Get paid straight from your Canva designs Beginner Get paid straight from your Canva designs Create and launch TV ads straight from Canva Create and launch TV ads straight from Canva Beginner Create and launch TV ads straight from Canva 6m How to Create, Launch, and Learn from LinkedIn Ads with Canva Grow How to Create, Launch, and Learn from LinkedIn Ads with Canva Grow How to Create, Launch, and Learn from LinkedIn Ads with Canva Grow 3m Beginner Course AI skills for students AI skills for students AI skills for students 1h 30m Shareable certificate Work smarter with AI Work smarter with AI Beginner Shareable certificate Work smarter with AI 1h Lesson Scale content with AI Scale content with AI Scale content with AI 13m Cheatsheet Canva Tips: Presentations Canva Tips: Presentations 5m Beginner Canva Tips: Presentations Meet Canva's Visual Suite Meet Canva's Visual Suite 1h Shareable certificate Meet Canva's Visual Suite Activity Meet your video editor Meet your video editor 5m Beginner Meet your video editor",
+      "verified_claims": [],
+      "unverified_claims": [],
+      "failure_reason": null
+    }
+  ],
+  "blogger": {
+    "post_id": "5033329440499053861",
+    "post_url": "https://digitaltoolkitguide.blogspot.com/",
+    "is_draft": true
+  },
+  "next_action": "Inspect generated Blogger draft in Blogger Dashboard before approving for live publication.",
+  "stages": [
+    {
+      "stage": "Validation",
+      "status": "SUCCESS",
+      "duration_seconds": 0.0,
+      "details": "Environment and configuration validated successfully."
+    },
+    {
+      "stage": "Topic Discovery",
+      "status": "SUCCESS",
+      "duration_seconds": 17.01,
+      "details": "Selected 'Easily create expert videos - Canva Design School' from live search opportunities. Tavily searched 8 editorial categories and found 24 unseen topic candidates. Ranking uses Tavily result relevance, not verified search volume."
+    },
+    {
+      "stage": "Topic Selection",
+      "status": "SUCCESS",
+      "duration_seconds": 17.01,
+      "details": "Selected topic 'Easily create expert videos - Canva Design School' (Priority 2) [Repository state active]. Tavily searched 8 editorial categories and found 24 unseen topic candidates. Ranking uses Tavily result relevance, not verified search volume."
+    },
+    {
+      "stage": "Research",
+      "status": "SUCCESS",
+      "duration_seconds": 3.15,
+      "details": "[LIVE HTTP VERIFICATION] Verified 6 sources."
+    },
+    {
+      "stage": "Article Generation",
+      "status": "SUCCESS",
+      "duration_seconds": 115.92,
+      "details": "Generated draft 'How to Create Professional\u2011Looking Videos in Canva Design School (Step\u2011by\u2011Step Tutorial)' (1323 words, Live gemini (gemini-3.8-flash))."
+    },
+    {
+      "stage": "Screenshot Capture",
+      "status": "SKIPPED",
+      "duration_seconds": 0.0,
+      "details": "No trusted screenshot target is configured; no synthetic interface image will be embedded."
+    },
+    {
+      "stage": "Quality Gate",
+      "status": "SUCCESS",
+      "duration_seconds": 0.01,
+      "details": "Passed all 10 quality criteria (Plain English & Safety verified)."
+    },
+    {
+      "stage": "Featured Image",
+      "status": "SUCCESS",
+      "duration_seconds": 2.44,
+      "details": "Generated and hosted: https://cdn.jsdelivr.net/gh/lubinda2003/Blogger@main/assets/covers/easily-create-expert-videos-canva-design-school-97b28318c2.webp"
+    },
+    {
+      "stage": "Final HTML Validation",
+      "status": "SUCCESS",
+      "duration_seconds": 0.0,
+      "details": "Completed Blogger HTML passed structure, image, link, and safety checks."
+    },
+    {
+      "stage": "Blogger Publication",
+      "status": "SUCCESS",
+      "duration_seconds": 5.47,
+      "details": "Created Blogger Draft post (ID: 5033329440499053861)"
+    },
+    {
+      "stage": "State Persistence",
+      "status": "SUCCESS",
+      "duration_seconds": 0.0,
+      "details": "Topic 'easily-create-expert-videos-canva-design-school' recorded in data/processed_topics.json for repository persistence."
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+17:15:41 [INFO] pipeline: =================================================================
+17:15:41 [INFO] pipeline: Starting Blogger Content Automation Pipeline
+17:15:41 [INFO] pipeline: Execution Mode: LIVE PRODUCTION
+17:15:41 [INFO] pipeline: Publish Target: DRAFT (Draft default enforced)
+17:15:41 [INFO] pipeline: =================================================================
+17:15:41 [INFO] src.report: [STAGE Validation] Status: SUCCESS (0.00s) - Environment and configuration validated successfully.
+17:15:41 [WARNING] src.topic_discovery: Skipping topic 'organize-digital-files' ('How to Organize Digital Files So You Can Find Them Quickly') due to max failure limit (>=3 attempts).
+17:15:41 [WARNING] src.topic_discovery: Skipping topic 'digital-study-notes' ('How to Take Better Digital Notes for Study') due to max failure limit (>=3 attempts).
+17:15:41 [INFO] src.topic_discovery: No eligible unprocessed topics found in queue.
+17:15:58 [INFO] pipeline: Autonomous discovery selected 'Easily create expert videos - Canva Design School' from 24 candidates.
+17:15:58 [INFO] src.report: [STAGE Topic Discovery] Status: SUCCESS (17.01s) - Selected 'Easily create expert videos - Canva Design School' from live search opportunities. Tavily searched 8 editorial categories and found 24 unseen topic candidates. Ranking uses Tavily result relevance, not verified search volume.
+17:15:58 [INFO] src.report: [STAGE Topic Selection] Status: SUCCESS (17.01s) - Selected topic 'Easily create expert videos - Canva Design School' (Priority 2) [Repository state active]. Tavily searched 8 editorial categories and found 24 unseen topic candidates. Ranking uses Tavily result relevance, not verified search volume.
+17:15:58 [INFO] src.blogger_client: Refreshing OAuth2 access token for client ID 5406....com...
+17:15:58 [INFO] src.blogger_client: Successfully refreshed short-lived Blogger access token.
+17:15:59 [INFO] src.research: Executing Tavily web research discovery for query: '"Easily create expert videos - Canva Design School" official documentation relia...'
+17:16:02 [INFO] src.research: Tavily search discovered 8 candidate sources.
+17:16:02 [INFO] src.research: Research query returned 8 candidate sources.
+17:16:02 [INFO] src.research: URL 'https://www.facebook.com/canva/videos/our-5-new-design-school-courses-are-here-and-this-one-will-get-you-working-smart/683390504231236' blocked: domain 'facebook.com' matches blocklist entry 'facebook.com'.
+17:16:02 [INFO] src.research: Skipping Tavily candidate URL blocked by domain policy: https://www.facebook.com/canva/videos/our-5-new-design-school-courses-are-here-and-this-one-will-get-you-working-smart/683390504231236
+17:16:02 [INFO] src.research: URL 'https://www.youtube.com/watch?v=Ryv4Q1qmxHs' blocked: domain 'youtube.com' matches blocklist entry 'youtube.com'.
+17:16:02 [INFO] src.research: Skipping Tavily candidate URL blocked by domain policy: https://www.youtube.com/watch?v=Ryv4Q1qmxHs
+17:16:02 [INFO] src.research: Verifying live source: https://www.canva.com/design-school/resources/easily-create-expert-videos
+17:16:02 [INFO] src.research: Verifying live source: https://www.canva.com/design-school/lessons/easily-create-expert-videos
+17:16:02 [INFO] src.research: Verifying live source: https://www.tella.com/definition/design-school
+17:16:02 [INFO] src.research: Verifying live source: https://www.stylefactoryproductions.com/blog/canva-for-education
+17:16:02 [INFO] src.research: Verifying live source: https://www.canva.com/design-school/courses/meet-the-visual-suite
+17:16:02 [INFO] src.research: Verifying live source: https://www.canva.com/design-school
+17:16:02 [INFO] src.report: [STAGE Research] Status: SUCCESS (3.15s) - [LIVE HTTP VERIFICATION] Verified 6 sources.
+17:16:02 [INFO] src.article_writer: Generating article via primary Groq provider (openai/gpt-oss-120b)...
+17:16:02 [WARNING] src.article_writer: Reducing Groq fallback prompt from 47098 to 32000 characters to respect provider token limits.
+17:16:02 [INFO] src.article_writer: Calling Groq API (openai/gpt-oss-120b), attempt 1/5 (tokens=6000)...
+17:16:06 [INFO] src.article_writer: Article produced by provider='groq', model='openai/gpt-oss-120b'.
+17:16:06 [WARNING] src.article_writer: Groq omitted required Blogger metadata; safely reconstructed meta_description, labels from the topic/article. Article body, sources, and evidence were not modified.
+17:16:06 [WARNING] src.article_writer: Draft has 783 words (minimum 800). Running one expansion pass...
+17:16:06 [INFO] src.article_writer: Generating article via primary Groq provider (openai/gpt-oss-120b)...
+17:16:06 [INFO] src.article_writer: Calling Groq API (openai/gpt-oss-120b), attempt 1/5 (tokens=6000)...
+17:16:06 [WARNING] src.article_writer: Groq API HTTP 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kkvj8przenqbvn272eeys55y` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7635, Requested 5591. Please try again in 39.195s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+
+17:16:06 [INFO] src.article_writer: Retrying Groq call in 2.52s (status 429)...
+17:16:09 [INFO] src.article_writer: Calling Groq API (openai/gpt-oss-120b), attempt 2/5 (tokens=6000)...
+17:16:09 [WARNING] src.article_writer: Groq API HTTP 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kkvj8przenqbvn272eeys55y` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7292, Requested 5603. Please try again in 36.7125s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+
+17:16:09 [INFO] src.article_writer: Retrying Groq call in 4.27s (status 429)...
+17:16:13 [INFO] src.article_writer: Calling Groq API (openai/gpt-oss-120b), attempt 3/5 (tokens=6000)...
+17:16:13 [WARNING] src.article_writer: Groq API HTTP 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kkvj8przenqbvn272eeys55y` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6717, Requested 5603. Please try again in 32.4s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+
+17:16:13 [INFO] src.article_writer: Retrying Groq call in 8.48s (status 429)...
+17:16:21 [INFO] src.article_writer: Calling Groq API (openai/gpt-oss-120b), attempt 4/5 (tokens=6000)...
+17:16:22 [WARNING] src.article_writer: Groq API HTTP 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kkvj8przenqbvn272eeys55y` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5580, Requested 5603. Please try again in 23.8725s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+
+17:16:22 [INFO] src.article_writer: Retrying Groq call in 16.95s (status 429)...
+17:16:38 [INFO] src.article_writer: Calling Groq API (openai/gpt-oss-120b), attempt 5/5 (tokens=6000)...
+17:16:39 [WARNING] src.article_writer: Groq API HTTP 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kkvj8przenqbvn272eeys55y` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 3313, Requested 5581. Please try again in 6.705s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+
+17:16:39 [WARNING] src.article_writer: Primary Groq provider failed: Groq API request failed with status 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kkvj8przenqbvn272eeys55y` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 3313, Requested 5581. Please try again in 6.705s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+
+17:16:39 [WARNING] src.article_writer: Switching to Gemini fallback chain.
+17:16:39 [INFO] src.article_writer: Calling Gemini (gemini-3.8-flash), attempt 1/3 (tokens=8192)...
+17:17:58 [INFO] src.article_writer: Article produced by provider='gemini', model='gemini-3.8-flash'.
+17:17:58 [INFO] src.article_writer: Expansion pass succeeded: 783 -> 1323 words.
+17:17:58 [INFO] pipeline: Shortened SEO description from 159 to 150 characters to meet the editorial maximum.
+17:17:58 [INFO] src.report: [STAGE Article Generation] Status: SUCCESS (115.92s) - Generated draft 'How to Create Professional‑Looking Videos in Canva Design School (Step‑by‑Step Tutorial)' (1323 words, Live gemini (gemini-3.8-flash)).
+17:17:58 [INFO] src.report: [STAGE Screenshot Capture] Status: SKIPPED (0.00s) - No trusted screenshot target is configured; no synthetic interface image will be embedded.
+17:17:58 [INFO] src.report: [STAGE Quality Gate] Status: SUCCESS (0.01s) - Passed all 10 quality criteria (Plain English & Safety verified).
+17:18:01 [INFO] src.screenshot_capture: Screenshot committed to repository and served via CDN: https://cdn.jsdelivr.net/gh/lubinda2003/Blogger@main/assets/covers/easily-create-expert-videos-canva-design-school-97b28318c2.webp
+17:18:01 [INFO] src.report: [STAGE Featured Image] Status: SUCCESS (2.44s) - Generated and hosted: https://cdn.jsdelivr.net/gh/lubinda2003/Blogger@main/assets/covers/easily-create-expert-videos-canva-design-school-97b28318c2.webp
+17:18:01 [INFO] pipeline: Article accessibility scan: 0 violation(s), 23 passed rule(s).
+17:18:04 [INFO] pipeline: Saved responsive article previews: output/visual-previews/article-mobile.png, output/visual-previews/article-desktop.png
+17:18:04 [INFO] src.report: [STAGE Final HTML Validation] Status: SUCCESS (0.00s) - Completed Blogger HTML passed structure, image, link, and safety checks.
+17:18:05 [INFO] src.blogger_client: Submitting post to Blogger API (Blog ID: ***, isDraft=true)...
+17:18:06 [INFO] src.blogger_client: Blogger post successfully created! ID: 5033329440499053861, URL: https://digitaltoolkitguide.blogspot.com/
+17:18:06 [INFO] src.report: [STAGE Blogger Publication] Status: SUCCESS (5.47s) - Created Blogger Draft post (ID: 5033329440499053861)
+17:18:06 [INFO] src.state_store: Recorded completed topic 'easily-create-expert-videos-canva-design-school' in persistent state (data/processed_topics.json).
+17:18:06 [INFO] src.report: [STAGE State Persistence] Status: SUCCESS (0.00s) - Topic 'easily-create-expert-videos-canva-design-school' recorded in data/processed_topics.json for repository persistence.
+17:18:06 [INFO] pipeline: Pipeline completed successfully!
