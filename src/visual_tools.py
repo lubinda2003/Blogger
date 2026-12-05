@@ -365,10 +365,11 @@ def _render_editorial_svg(plan: dict, output_path: Path, index: int) -> Path:
     heading = re.sub(r"\s+", " ", str(plan.get("section_heading", "A closer look"))).strip()
     prompt = re.sub(r"\s+", " ", str(plan.get("prompt", ""))).strip()
     concept = (heading + " " + prompt).lower()
+    # Supporting artwork shares the restrained navy editorial identity.
     palettes = (
-        ("#14251f", "#a7f3d0", "#fbbf24", "#ecfdf5"),
-        ("#101b36", "#6ee7f9", "#f59e0b", "#dbeafe"),
-        ("#251638", "#c4b5fd", "#fb7185", "#f5f3ff"),
+        ("#101d35", "#8fb6d9", "#e2b86b", "#f5f7fb"),
+        ("#12233d", "#7fc4d0", "#e5bd72", "#f5f8fb"),
+        ("#142b32", "#9bc7a1", "#e4c27a", "#f4f7f2"),
     )
     bg, accent, pop, ink = palettes[(index - 1) % len(palettes)]
     if any(word in concept for word in ("step", "process", "workflow", "sequence", "automate")):
@@ -443,13 +444,13 @@ def _render_editorial_svg(plan: dict, output_path: Path, index: int) -> Path:
         '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="',
         html.escape(heading or "Editorial illustration"), '">',
         '<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">',
-        '<stop offset="0" stop-color="', bg, '"/><stop offset="1" stop-color="#0b1220"/></linearGradient></defs>',
+        '<stop offset="0" stop-color="', bg, '"/><stop offset="1" stop-color="#101d35"/></linearGradient></defs>',
         '<rect width="1200" height="675" rx="28" fill="url(#bg)"/>',
         '<path d="M0 520Q300 450 600 545T1200 500V675H0Z" fill="', accent, '" opacity=".06"/>',
-        '<text x="78" y="82" fill="', accent, '" font-family="Arial,sans-serif" font-size="20" font-weight="700" letter-spacing="5">THE DIGITAL TOOLKIT  /  FIELD GUIDE</text>',
+        '<text x="78" y="82" fill="', accent, '" font-family="Arial,sans-serif" font-size="20" font-weight="700" letter-spacing="5">BEHIND THE ORDINARY</text>',
         motif,
         '<text x="78" y="585" fill="', ink, '" font-family="Arial,sans-serif" font-size="35" font-weight="700">', safe_heading, '</text>',
-        '<text x="78" y="625" fill="', accent, '" font-family="Arial,sans-serif" font-size="16" letter-spacing="2">EXPLANATORY ILLUSTRATION</text></svg>',
+        '<text x="78" y="625" fill="', accent, '" font-family="Arial,sans-serif" font-size="16" letter-spacing="2">THERE IS MORE TO THE ORDINARY THAN MEETS THE EYE</text></svg>',
     ])
     output_path = Path(output_path)
     output_path.parent.mkdir(parents=True, exist_ok=True)

@@ -50,25 +50,27 @@ class TestBuildHtml(unittest.TestCase):
 
     def test_brand_is_present_and_there_are_no_external_assets(self):
         page = build_html("Notion Setup Guide", "Tutorial", "seed")
-        self.assertIn("The Digital Toolkit", page)
+        self.assertIn("Behind the Ordinary", page)
+        self.assertNotIn("The Digital Toolkit", page)
         self.assertNotIn("https://", page)
         for external in ("http://", "https://", "url(", "@import"):
             self.assertNotIn(external, page)
 
     def test_topic_families_have_distinct_visual_palettes(self):
-        self.assertEqual(_topic_family("How to plan your week", "Productivity"), "productivity")
-        self.assertEqual(_topic_family("How to take better notes", "Student Success"), "student")
-        self.assertEqual(_topic_family("Write a freelance proposal", "Freelancing"), "freelancing")
-        self.assertEqual(_topic_family("Spreadsheet skills for daily tasks", "Digital Skills"), "spreadsheets")
-        self.assertEqual(_topic_family("How to Choose an AI Assistant for Everyday Work", "AI and AI Tools"), "ai")
-        self.assertEqual(_topic_family("Canva Brand Kit Design Walkthrough", "Graphic Design"), "design")
-        self.assertEqual(len(set(PALETTES.values())), len(PALETTES))
+        self.assertEqual(_topic_family("How does a refrigerator cool food?", "How Everyday Things Work"), "everyday_things")
+        self.assertEqual(_topic_family("Why do rainbows appear?", "Everyday Science"), "science")
+        self.assertEqual(_topic_family("Why do birds migrate?", "Nature Explained"), "nature")
+        self.assertEqual(_topic_family("How do ocean tides work?", "Earth and Our World"), "earth")
+        self.assertEqual(_topic_family("What causes the phases of the Moon?", "Space and the Universe"), "space")
+        self.assertEqual(_topic_family("How does Wi-Fi work?", "Technology Explained"), "technology")
+        self.assertEqual(set(PALETTES) - {"default"}, {"everyday_things", "science", "nature", "earth", "space", "technology"})
+        self.assertEqual(len(set(PALETTES.values())), len(PALETTES) - 1)  # default intentionally reuses the core navy palette
 
     def test_thumbnail_contains_topic_palette_and_no_remote_assets(self):
-        productivity = build_html("Plan your week", "Productivity", "productivity")
-        student = build_html("Better digital notes", "Student Success", "student")
-        self.assertIn(PALETTES["productivity"][1], productivity)
-        self.assertIn(PALETTES["student"][1], student)
+        productivity = build_html("How does a refrigerator cool food?", "How Everyday Things Work", "productivity")
+        student = build_html("Why do rainbows appear?", "Everyday Science", "student")
+        self.assertIn(PALETTES["everyday_things"][1], productivity)
+        self.assertIn(PALETTES["science"][1], student)
         self.assertNotEqual(productivity, student)
         for page in (productivity, student):
             self.assertNotIn("http://", page)
