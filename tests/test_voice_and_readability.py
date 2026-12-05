@@ -153,7 +153,7 @@ class TestHonestAuthor(unittest.TestCase):
         self.assertEqual(data["author"], {
             "@type": "Organization",
             "name": "Behind the Ordinary",
-            "url": "https://digitaltoolkitguide.blogspot.com/p/about-behind-the-ordinary.html",
+            "url": "https://digitaltoolkitguide.blogspot.com/",
         })
 
     def test_a_real_configured_author_is_used_as_a_person(self):
