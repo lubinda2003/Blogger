@@ -111,7 +111,7 @@ class TestWriterVoiceAndSimplify(unittest.TestCase):
     def test_voice_guide_is_added_to_the_prompt(self):
         prompt = self.writer._render_prompt(self.topic, self.brief)
         self.assertIn("Voice Guide: Behind the Ordinary", prompt)
-        self.assertIn("Never invent personal experience", prompt)
+        self.assertIn("Do not invent personal experience", prompt)
 
     def test_missing_voice_guide_is_harmless(self):
         w = ArticleWriter(api_key="k", voice_guide_path="does/not/exist.md")
