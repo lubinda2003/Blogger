@@ -121,6 +121,8 @@ class TestVisualHelpers(unittest.TestCase):
              patch("src.visual_tools.generate_gemini_image") as generate:
             def publish(path, slug, digest):
                 self.assertTrue(path.read_text(encoding="utf-8").startswith("<svg"))
+                self.assertIn("BEHIND THE ORDINARY", path.read_text(encoding="utf-8"))
+                self.assertNotIn("THE DIGITAL TOOLKIT", path.read_text(encoding="utf-8"))
                 self.assertEqual(path.suffix, ".svg")
                 self.assertEqual(len(digest), 64)
                 return "https://cdn.example/" + slug + ".svg"
