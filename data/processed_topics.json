@@ -558,25 +558,41 @@
         ],
         "word_count": 1047
       }
+    },
+    {
+      "topic_id": "easily-create-expert-videos-canva-design-school",
+      "topic_title": "How to Create Professional‑Looking Videos in Canva Design School (Step‑by‑Step Tutorial)",
+      "fingerprint": "13ae90b012ec2161",
+      "post_id": "5033329440499053861",
+      "post_url": "https://digitaltoolkitguide.blogspot.com/",
+      "mode": "draft",
+      "status": "COMPLETED",
+      "timestamp": "2026-12-05T17:18:06.558458+00:00",
+      "metadata": {
+        "labels": [
+          "Graphic Design, Video And Content Creation"
+        ],
+        "word_count": 1323
+      }
     }
   ],
-  "last_updated": "2026-12-04T17:04:28.342014+00:00",
-  "total_runs": 33,
+  "last_updated": "2026-12-05T17:18:06.558478+00:00",
+  "total_runs": 34,
   "failed_attempts": {
-    "claude-code-web-prototyping": 1,
-    "20-of-the-best-online-tools-for-freelancers-jimdo": 3,
-    "25-payment-tools-for-small-businesses-freelancers-and-startups": 4,
-    "10-ai-workflow-automation-tools-worth-evaluating-in-2026": 1,
-    "weekly-work-plan": 2,
-    "canva-brand-kit-design-walkthrough": 2,
-    "evaluate-online-sources": 1,
+    "10-best-payment-processing-solutions-for-small-business-2026": 2,
     "25-productivity-tools-for-freelancers-and-small-businesses": 1,
-    "freelance-portfolio": 1,
+    "10-ai-workflow-automation-tools-worth-evaluating-in-2026": 1,
+    "claude-code-web-prototyping": 1,
     "digital-study-notes": 3,
-    "organize-digital-files": 3,
+    "evaluate-online-sources": 1,
+    "freelance-portfolio": 1,
     "best-free-invoicing-tools-freelancers": 2,
+    "weekly-work-plan": 2,
+    "25-payment-tools-for-small-businesses-freelancers-and-startups": 4,
     "best-e-commerce-software-for-small-business-novo": 1,
-    "15-ai-tips-and-workflows-i-wish-i-knew-sooner-from-400-pms-and-founders": 1,
-    "10-best-payment-processing-solutions-for-small-business-2026": 2
+    "20-of-the-best-online-tools-for-freelancers-jimdo": 3,
+    "organize-digital-files": 3,
+    "canva-brand-kit-design-walkthrough": 2,
+    "15-ai-tips-and-workflows-i-wish-i-knew-sooner-from-400-pms-and-founders": 1
   }
 }
