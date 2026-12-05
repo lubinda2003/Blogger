@@ -1,12 +1,31 @@
 id,topic,category,primary_intent,priority,requires_screenshot,target_url,target_audience,screenshot_targets
-weekly-work-plan,How to Build a Weekly Work Plan You Can Actually Follow,Office Software and Everyday Productivity,How-to,1,false,,Students and everyday internet users,
-organize-digital-files,How to Organize Digital Files So You Can Find Them Quickly,Office Software and Everyday Productivity,Guide,1,false,,Students and everyday internet users,
-digital-study-notes,How to Take Better Digital Notes for Study,"Digital Learning, Research and Study Skills",How-to,1,false,,Students and lifelong learners,
-evaluate-online-sources,How to Research Online and Check Whether a Source Is Reliable,"Digital Learning, Research and Study Skills",Guide,1,false,,Students and everyday internet users,
-freelance-portfolio,How to Create a Clear Freelance Portfolio Without Building a Website,Freelancing and Remote Work,Guide,2,false,,New freelancers and independent workers,
-freelance-proposal,How to Write a Professional Freelance Proposal,Freelancing and Remote Work,How-to,2,false,,Freelancers and independent workers,
-spreadsheet-basics,Spreadsheet Skills: Formulas That Help With Everyday Tasks,"Spreadsheets, Data and Reporting",Tutorial,2,false,,Students and everyday internet users,
-online-account-safety,Simple Ways to Make Your Online Accounts Safer,"Digital Foundations, Online Safety and Troubleshooting",How-to,2,false,,Students and everyday internet users,
-ai-assistant-basics,How to Choose an AI Assistant for Everyday Work,AI and AI Tools,Guide,2,false,,Students freelancers and everyday internet users,
-canva-brand-kit,How to Create a Simple Brand Kit in Canva,"Graphic Design, Video and Content Creation",Tutorial,3,false,https://www.canva.com/,Creators and small business owners,
-digital-product-store,How to Prepare Your First Digital Product for Online Sale,"Digital Business, Marketing and E-commerce",Practical project,3,false,,Creators and aspiring online business owners,
+"refrigerator-cooling","How a Refrigerator Keeps Food Cold","How Everyday Things Work","Explanation","1","false","","Curious general readers",""
+"elevator-floor-selection","How an Elevator Knows Which Floor to Stop At","How Everyday Things Work","How-it-works explainer","1","false","","Curious general readers",""
+"washing-machine-cycle","What Happens Inside a Washing Machine During a Cycle","How Everyday Things Work","How-it-works explainer","1","false","","Curious general readers",""
+"automatic-door-sensors","How Automatic Doors Know When to Open","How Everyday Things Work","Everyday explainer","1","false","","Curious general readers",""
+"microwave-heating","How a Microwave Oven Heats Food","How Everyday Things Work","How-it-works explainer","1","false","","Curious general readers",""
+"thermos-heat-retention","How a Thermos Keeps Drinks Hot or Cold","How Everyday Things Work","Everyday explainer","1","false","","Curious general readers",""
+"metal-wood-temperature","Why Metal Feels Colder Than Wood","Everyday Science","Everyday explainer","1","false","","Curious general readers",""
+"rainbow-formation","How Rainbows Form","Everyday Science","Natural phenomenon explainer","1","false","","Curious general readers",""
+"static-electricity","Why Static Electricity Makes Small Shocks","Everyday Science","Everyday explainer","1","false","","Curious general readers",""
+"ice-floating","Why Ice Floats on Water","Everyday Science","Everyday explainer","1","false","","Curious general readers",""
+"sound-echoes","How Echoes Happen","Everyday Science","Everyday explainer","1","false","","Curious general readers",""
+"shadow-length","Why Shadows Change Length During the Day","Everyday Science","Natural phenomenon explainer","1","false","","Curious general readers",""
+"leaf-colour","Why Leaves Change Colour","Nature Explained","Natural phenomenon explainer","1","false","","Curious general readers",""
+"bird-migration","How Birds Find Their Way During Migration","Nature Explained","Concept guide","1","false","","Curious general readers",""
+"fireflies-light","How Fireflies Produce Light","Nature Explained","How-it-works explainer","1","false","","Curious general readers",""
+"plant-growth-light","How Plants Grow Toward Light","Nature Explained","Natural phenomenon explainer","1","false","","Curious general readers",""
+"bee-pollination","How Bees Help Pollinate Flowers","Nature Explained","Everyday explainer","1","false","","Curious general readers",""
+"octopus-camouflage","How an Octopus Changes Its Colour","Nature Explained","How-it-works explainer","1","false","","Curious general readers",""
+"ocean-tides","Why Ocean Tides Rise and Fall","Earth and Our World","Natural phenomenon explainer","1","false","","Curious general readers",""
+"mountain-formation","How Mountains Form","Earth and Our World","How-it-works explainer","1","false","","Curious general readers",""
+"water-cycle","How Water Moves Through the Water Cycle","Earth and Our World","Concept guide","1","false","","Curious general readers",""
+"thunder-lightning","Why We See Lightning Before Hearing Thunder","Earth and Our World","Natural phenomenon explainer","1","false","","Curious general readers",""
+"volcano-eruption","What Happens Inside a Volcano Before an Eruption","Earth and Our World","How-it-works explainer","1","false","","Curious general readers",""
+"river-meanders","Why Rivers Develop Curves","Earth and Our World","Natural phenomenon explainer","1","false","","Curious general readers",""
+"moon-phases","Why the Moon Appears to Change Shape","Space and the Universe","Everyday explainer","1","false","","Curious general readers",""
+"shooting-stars","What Shooting Stars Really Are","Space and the Universe","Concept guide","1","false","","Curious general readers",""
+"star-life-cycle","What Happens When a Star Runs Out of Fuel","Space and the Universe","How-it-works explainer","1","false","","Curious general readers",""
+"solar-eclipse","How a Solar Eclipse Happens","Space and the Universe","Natural phenomenon explainer","1","false","","Curious general readers",""
+"wifi-data","How Wi-Fi Sends Information Without Cables","Technology Explained","How-it-works explainer","1","false","","Curious general readers",""
+"touchscreen-fingers","How Touchscreens Detect Your Fingers","Technology Explained","How-it-works explainer","1","false","","Curious general readers",""
