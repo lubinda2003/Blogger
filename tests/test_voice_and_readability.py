@@ -110,8 +110,8 @@ class TestWriterVoiceAndSimplify(unittest.TestCase):
 
     def test_voice_guide_is_added_to_the_prompt(self):
         prompt = self.writer._render_prompt(self.topic, self.brief)
-        self.assertIn("Voice Guide: The Digital Toolkit", prompt)
-        self.assertIn("Never say you or we tested", prompt)
+        self.assertIn("Voice Guide: Behind the Ordinary", prompt)
+        self.assertIn("Do not invent personal experience", prompt)
 
     def test_missing_voice_guide_is_harmless(self):
         w = ArticleWriter(api_key="k", voice_guide_path="does/not/exist.md")
@@ -152,8 +152,8 @@ class TestHonestAuthor(unittest.TestCase):
         data = json.loads(SEOMetadata.generate_schema_jsonld("T", "D").split("\n", 1)[1].rsplit("\n</script>", 1)[0])
         self.assertEqual(data["author"], {
             "@type": "Organization",
-            "name": "The Digital Toolkit",
-            "url": "https://digitaltoolkitguide.blogspot.com/p/about-digital-toolkit.html",
+            "name": "Behind the Ordinary",
+            "url": "https://digitaltoolkitguide.blogspot.com/",
         })
 
     def test_a_real_configured_author_is_used_as_a_person(self):

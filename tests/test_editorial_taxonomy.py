@@ -1,4 +1,4 @@
-"""Regression tests for The Digital Toolkit's approved editorial taxonomy."""
+"""Regression tests for Behind the Ordinary's approved editorial taxonomy."""
 
 import csv
 import json
@@ -9,6 +9,14 @@ from src.autonomous_topic_discovery import EDITORIAL_SEARCHES
 
 
 ROOT = Path(__file__).resolve().parents[1]
+EXPECTED_CATEGORIES = [
+    "How Everyday Things Work",
+    "Everyday Science",
+    "Nature Explained",
+    "Earth and Our World",
+    "Space and the Universe",
+    "Technology Explained",
+]
 
 
 class TestEditorialTaxonomy(unittest.TestCase):
@@ -19,21 +27,10 @@ class TestEditorialTaxonomy(unittest.TestCase):
         )
         cls.categories = [item["name"] for item in cls.taxonomy["categories"]]
 
-    def test_exactly_eight_approved_categories_are_defined(self):
-        self.assertEqual(len(self.categories), 8)
-        self.assertEqual(
-            self.categories,
-            [
-                "AI and AI Tools",
-                "Office Software and Everyday Productivity",
-                "Spreadsheets, Data and Reporting",
-                "Graphic Design, Video and Content Creation",
-                "Freelancing and Remote Work",
-                "Digital Business, Marketing and E-commerce",
-                "Digital Learning, Research and Study Skills",
-                "Digital Foundations, Online Safety and Troubleshooting",
-            ],
-        )
+    def test_exactly_six_approved_categories_are_defined(self):
+        self.assertEqual(self.taxonomy["publication"], "Behind the Ordinary")
+        self.assertEqual(self.taxonomy["tagline"], "There's more to the ordinary than meets the eye.")
+        self.assertEqual(self.categories, EXPECTED_CATEGORIES)
 
     def test_each_category_has_topic_clusters_and_accuracy_guidance(self):
         guidance = self.taxonomy["category_accuracy_rules"]
@@ -42,26 +39,29 @@ class TestEditorialTaxonomy(unittest.TestCase):
             self.assertGreaterEqual(len(category["clusters"]), 5, category["name"])
             self.assertTrue(guidance[category["name"]], category["name"])
 
-    def test_topic_queue_uses_only_approved_categories_and_covers_all_eight(self):
+    def test_topic_queue_has_thirty_unique_topics_evenly_covering_six_categories(self):
         with (ROOT / "data" / "topics.csv").open(encoding="utf-8", newline="") as handle:
             rows = list(csv.DictReader(handle))
-        self.assertTrue(rows)
-        queue_categories = {row["category"] for row in rows}
-        self.assertEqual(queue_categories, set(self.categories))
+        self.assertEqual(len(rows), 30)
+        self.assertEqual({row["category"] for row in rows}, set(self.categories))
+        self.assertTrue(all(row["requires_screenshot"].lower() == "false" for row in rows))
         topic_ids = [row["id"] for row in rows]
         self.assertEqual(len(topic_ids), len(set(topic_ids)), "Topic IDs must be unique.")
+        expected_counts = [6, 6, 5, 5, 4, 4]
+        for category, expected in zip(self.categories, expected_counts):
+            self.assertEqual(sum(row["category"] == category for row in rows), expected)
 
-    def test_autonomous_discovery_searches_all_eight_categories(self):
+    def test_autonomous_discovery_searches_all_six_categories(self):
         discovered_categories = [item[0] for item in EDITORIAL_SEARCHES]
         self.assertEqual(discovered_categories, self.categories)
-        self.assertEqual(len(discovered_categories), 8)
+        self.assertEqual(len(discovered_categories), 6)
 
-    def test_content_type_library_covers_practical_and_explanatory_formats(self):
+    def test_content_type_library_matches_article_first_explainers(self):
         content_types = {item["name"] for item in self.taxonomy["content_types"]}
-        self.assertIn("Step-by-step tutorial", content_types)
-        self.assertIn("Practical project", content_types)
-        self.assertIn("Formula or calculation tutorial", content_types)
-        self.assertIn("Troubleshooting guide", content_types)
+        self.assertIn("Everyday explainer", content_types)
+        self.assertIn("How-it-works explainer", content_types)
+        self.assertIn("Natural phenomenon explainer", content_types)
+        self.assertIn("Illustrated guide", content_types)
         self.assertIn("Comparison", content_types)
 
 

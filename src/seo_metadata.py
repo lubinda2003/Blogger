@@ -96,13 +96,13 @@ class SEOMetadata:
                 if author_name
                 else {
                     "@type": "Organization",
-                    "name": "The Digital Toolkit",
-                    "url": "https://digitaltoolkitguide.blogspot.com/p/about-digital-toolkit.html",
+                    "name": "Behind the Ordinary",
+                    "url": "https://digitaltoolkitguide.blogspot.com/",
                 }
             ),
             "publisher": {
                 "@type": "Organization",
-                "name": "The Digital Toolkit",
+                "name": "Behind the Ordinary",
                 "url": "https://digitaltoolkitguide.blogspot.com/",
             },
             "inLanguage": "en",
