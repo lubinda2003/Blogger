@@ -122,7 +122,7 @@ class TestBloggerPayload(unittest.TestCase):
         self.assertEqual(schema["@type"], "BlogPosting")
         self.assertEqual(schema["inLanguage"], "en")
         self.assertEqual(schema["author"]["@type"], "Organization")
-        self.assertEqual(schema["author"]["url"], "https://digitaltoolkitguide.blogspot.com/p/about-digital-toolkit.html")
+        self.assertEqual(schema["author"]["url"], "https://digitaltoolkitguide.blogspot.com/")
         self.assertEqual(schema["publisher"]["url"], "https://digitaltoolkitguide.blogspot.com/")
 
     def test_article_schema_accepts_only_explicit_page_url_and_publication_date(self):
