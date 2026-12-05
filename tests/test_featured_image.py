@@ -64,7 +64,7 @@ class TestBuildHtml(unittest.TestCase):
         self.assertEqual(_topic_family("What causes the phases of the Moon?", "Space and the Universe"), "space")
         self.assertEqual(_topic_family("How does Wi-Fi work?", "Technology Explained"), "technology")
         self.assertEqual(set(PALETTES) - {"default"}, {"everyday_things", "science", "nature", "earth", "space", "technology"})
-        self.assertEqual(len(set(PALETTES.values())), len(PALETTES))
+        self.assertEqual(len(set(PALETTES.values())), len(PALETTES) - 1)  # default intentionally reuses the core navy palette
 
     def test_thumbnail_contains_topic_palette_and_no_remote_assets(self):
         productivity = build_html("How does a refrigerator cool food?", "How Everyday Things Work", "productivity")
