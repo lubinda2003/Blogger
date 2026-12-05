@@ -1,7 +1,7 @@
-"""Autonomous editorial topic discovery from live Tavily search results.
+"""Autonomous topic discovery for Behind the Ordinary.
 
-The static CSV remains the prepared queue; autonomous discovery searches all eight
-approved editorial categories only after that queue has no eligible topics.
+The prepared topic queue is used first. Tavily discovery searches the six approved
+editorial categories only after the queue has no eligible topics.
 """
 import json
 import logging
@@ -16,16 +16,13 @@ from src.state_store import normalize_fingerprint
 
 logger = logging.getLogger(__name__)
 
-
 EDITORIAL_SEARCHES = (
-    ("AI and AI Tools", "practical AI tools tutorials AI assistants prompting AI workflows for work students freelancers", "How-to"),
-    ("Office Software and Everyday Productivity", "Microsoft Office Google Workspace email documents presentations cloud storage productivity tutorials", "Tutorial"),
-    ("Spreadsheets, Data and Reporting", "Excel Google Sheets formulas spreadsheet examples budgets data analysis dashboards reporting tutorials", "Tutorial"),
-    ("Graphic Design, Video and Content Creation", "Canva graphic design video editing short form video content creation tutorials", "How-to"),
-    ("Freelancing and Remote Work", "freelancing portfolio proposals client communication remote work tools practical guides", "Guide"),
-    ("Digital Business, Marketing and E-commerce", "digital products ecommerce affiliate marketing blogging SEO email marketing small business tools", "How-to"),
-    ("Digital Learning, Research and Study Skills", "digital note taking study skills online research information literacy learning tools", "Guide"),
-    ("Digital Foundations, Online Safety and Troubleshooting", "computer basics online safety phishing account security cloud storage troubleshooting practical guides", "Tutorial"),
+    ("How Everyday Things Work", "how everyday objects household appliances machines mechanisms work explained", "How-it-works explainer"),
+    ("Everyday Science", "everyday science physics chemistry why common natural phenomena happen explained", "Everyday explainer"),
+    ("Nature Explained", "plants animals behaviour ecosystems migration pollination nature explained", "Natural phenomenon explainer"),
+    ("Earth and Our World", "Earth weather oceans tides geology mountains rivers natural processes explained", "Natural phenomenon explainer"),
+    ("Space and the Universe", "astronomy Moon planets stars galaxies space science explained for general readers", "Concept guide"),
+    ("Technology Explained", "how Wi-Fi internet computers touchscreens sensors digital technology works explained", "How-it-works explainer"),
 )
 
 _BLOCKED_DOMAINS = (
@@ -41,19 +38,17 @@ def _slug(value: str) -> str:
 
 def _intent(title: str, content: str) -> str:
     text = f"{title} {content}".lower()
-    if any(term in text for term in (" vs ", " versus ", " compared", "comparison", "alternative")):
+    if any(term in text for term in (" vs ", " versus ", " compared", "comparison")):
         return "Comparison"
-    if any(term in text for term in ("troubleshoot", "fix ", "error", "not working", "problem")):
-        return "Troubleshooting"
-    if any(term in text for term in ("how to", "step-by-step", "step by step", "tutorial", "setup", "guide")):
-        return "Tutorial"
-    if any(term in text for term in ("best ", "top ", "alternatives", "tools for")):
-        return "Listicle"
-    return "How-to"
+    if any(term in text for term in ("why ", "why does", "why do", "why is", "what causes")):
+        return "Natural phenomenon explainer"
+    if any(term in text for term in ("how ", "how does", "how do", "how is", "how are")):
+        return "How-it-works explainer"
+    return "Everyday explainer"
 
 
 class AutonomousTopicDiscoverer:
-    """Find fresh article candidates by searching Tavily across all eight editorial categories."""
+    """Find unseen article candidates across the six approved editorial categories."""
 
     ENDPOINT = "https://api.tavily.com/search"
 
@@ -78,7 +73,7 @@ class AutonomousTopicDiscoverer:
         request = urllib.request.Request(
             self.ENDPOINT,
             data=json.dumps(payload).encode("utf-8"),
-            headers={"Content-Type": "application/json", "User-Agent": "DigitalToolkitContentEngine/1.0"},
+            headers={"Content-Type": "application/json", "User-Agent": "BehindTheOrdinary/1.0"},
             method="POST",
         )
         try:
@@ -119,22 +114,15 @@ class AutonomousTopicDiscoverer:
             self.last_search_count += 1
             category_items = []
             for result in results:
-                title = re.sub(r"\s+", " ", str(result.get("title") or "")).strip()
+                title = re.sub(r"\\s+", " ", str(result.get("title") or "")).strip()
                 url = str(result.get("url") or "").strip()
                 content = str(result.get("content") or result.get("snippet") or "").strip()
-                if len(title) < 24 or len(title) > 150 or not self._allowed_url(url):
-                    continue
-                if len(content) < 40:
+                if len(title) < 24 or len(title) > 150 or not self._allowed_url(url) or len(content) < 40:
                     continue
                 topic_id = _slug(title)
                 fingerprint = normalize_fingerprint(title)
-                if (
-                    not topic_id
-                    or not fingerprint
-                    or topic_id in seen_ids
-                    or fingerprint in seen_fingerprints
-                    or state_store.is_duplicate(topic_id, title)
-                ):
+                if (not topic_id or not fingerprint or topic_id in seen_ids
+                        or fingerprint in seen_fingerprints or state_store.is_duplicate(topic_id, title)):
                     continue
                 if state_store.is_max_failed(topic_id, max_failures=3):
                     continue
@@ -142,7 +130,6 @@ class AutonomousTopicDiscoverer:
                     relevance = float(result.get("score", 0.0) or 0.0)
                 except (TypeError, ValueError):
                     relevance = 0.0
-                # Tavily relevance is a result-ordering signal, not search volume or demand.
                 item = TopicItem(
                     id=topic_id,
                     topic=title,
@@ -151,7 +138,7 @@ class AutonomousTopicDiscoverer:
                     priority=max(1, min(5, 5 - int(relevance * 4))),
                     requires_screenshot=False,
                     target_url="",
-                    target_audience="International students, freelancers, entrepreneurs, creators and everyday internet users",
+                    target_audience="Curious general readers",
                     screenshot_targets=[],
                 )
                 category_items.append((relevance, item))
