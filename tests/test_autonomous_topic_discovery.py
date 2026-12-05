@@ -23,19 +23,19 @@ class AutonomousTopicDiscoveryTests(unittest.TestCase):
         self.assertIn("TAVILY_API_KEY", discoverer.last_note)
 
     @patch.object(AutonomousTopicDiscoverer, "_search")
-    def test_discovers_candidates_across_eight_editorial_categories(self, search):
+    def test_discovers_candidates_across_six_editorial_categories(self, search):
         search.return_value = [{
-            "title": "How to automate client onboarding for freelance businesses",
-            "content": "A practical guide explaining onboarding forms, client communication, project setup and repeatable workflows.",
-            "url": "https://example.com/onboarding",
+            "title": "How a refrigerator keeps food cold through a cooling cycle",
+            "content": "An explanation of the compressor, refrigerant, condenser and evaporator in a household refrigerator.",
+            "url": "https://example.com/refrigerator",
             "score": 0.92,
         }]
         discoverer = AutonomousTopicDiscoverer("test-key")
         found = discoverer.discover(FakeState())
-        self.assertEqual(search.call_count, 8)
+        self.assertEqual(search.call_count, 6)
         self.assertEqual(len(found), 1)
-        self.assertEqual(found[0].category, "AI and AI Tools")
-        self.assertEqual(found[0].primary_intent, "Tutorial")
+        self.assertEqual(found[0].category, "How Everyday Things Work")
+        self.assertEqual(found[0].primary_intent, "How-it-works explainer")
         self.assertFalse(found[0].requires_screenshot)
         self.assertEqual(found[0].target_url, "")
 
@@ -43,43 +43,43 @@ class AutonomousTopicDiscoveryTests(unittest.TestCase):
     def test_filters_processed_and_social_results(self, search):
         search.return_value = [
             {
-                "title": "How to build a better productivity workflow for remote teams",
-                "content": "A detailed explanation of task planning, team communication and workflow management.",
+                "title": "How a refrigerator keeps food cold through a cooling cycle",
+                "content": "An explanation of the compressor, refrigerant, condenser and evaporator in a household refrigerator.",
                 "url": "https://reddit.com/example",
                 "score": 0.99,
             },
             {
-                "title": "How to build a better productivity workflow for remote teams",
-                "content": "A detailed explanation of task planning, team communication and workflow management.",
-                "url": "https://example.com/workflow",
+                "title": "How a refrigerator keeps food cold through a cooling cycle",
+                "content": "An explanation of the compressor, refrigerant, condenser and evaporator in a household refrigerator.",
+                "url": "https://example.com/refrigerator",
                 "score": 0.95,
             },
         ]
-        title_id = "how-to-build-a-better-productivity-workflow-for-remote-teams"
+        title_id = "how-a-refrigerator-keeps-food-cold-through-a-cooling-cycle"
         found = AutonomousTopicDiscoverer("test-key").discover(FakeState(duplicates={title_id}))
         self.assertEqual(found, [])
 
     @patch.object(AutonomousTopicDiscoverer, "_search")
     def test_normalized_duplicate_titles_are_kept_only_once_across_categories(self, search):
         first = {
-            "title": "How to Build a Better Productivity Workflow for Remote Teams",
-            "content": "A detailed guide to planning tasks, communication and team workflows.",
+            "title": "How a refrigerator keeps food cold through a cooling cycle",
+            "content": "An explanation of the compressor, refrigerant, condenser and evaporator in a household refrigerator.",
             "url": "https://example.com/first",
             "score": 0.91,
         }
         duplicate = {
-            "title": "Better Productivity Workflow for Remote Teams: Build",
-            "content": "A detailed guide to planning tasks, communication and team workflows.",
+            "title": "How a refrigerator keeps food cold through its cooling cycle",
+            "content": "An explanation of the compressor, refrigerant, condenser and evaporator in a household refrigerator.",
             "url": "https://another.example/second",
             "score": 0.95,
         }
-        search.side_effect = [[first], [duplicate], [], [], [], [], [], []]
+        search.side_effect = [[first], [duplicate], [], [], [], []]
 
         found = AutonomousTopicDiscoverer("test-key").discover(FakeState())
 
         self.assertEqual(len(found), 1)
         self.assertEqual(found[0].topic, first["title"])
-        self.assertEqual(found[0].category, "AI and AI Tools")
+        self.assertEqual(found[0].category, "How Everyday Things Work")
 
     @patch.object(AutonomousTopicDiscoverer, "_search", return_value=[])
     def test_empty_search_is_not_reported_as_successful_discovery(self, _search):
