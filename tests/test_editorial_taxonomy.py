@@ -48,7 +48,7 @@ class TestEditorialTaxonomy(unittest.TestCase):
         topic_ids = [row["id"] for row in rows]
         self.assertEqual(len(topic_ids), len(set(topic_ids)), "Topic IDs must be unique.")
         for category in self.categories:
-            self.assertEqual(sum(row["category"] == category for row in rows), 5)
+            expected_counts = [6, 6, 5, 5, 4, 4]\n        for category, expected in zip(self.categories, expected_counts):\n            self.assertEqual(sum(row["category"] == category for row in rows), expected)
 
     def test_autonomous_discovery_searches_all_six_categories(self):
         discovered_categories = [item[0] for item in EDITORIAL_SEARCHES]
