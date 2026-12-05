@@ -68,7 +68,7 @@ class AutonomousTopicDiscoveryTests(unittest.TestCase):
             "score": 0.91,
         }
         duplicate = {
-            "title": "How a refrigerator keeps food cold through its cooling cycle",
+            "title": "How a refrigerator keeps food cold through a cooling cycle!",
             "content": "An explanation of the compressor, refrigerant, condenser and evaporator in a household refrigerator.",
             "url": "https://another.example/second",
             "score": 0.95,
