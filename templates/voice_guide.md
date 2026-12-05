@@ -1,113 +1,85 @@
-# Voice Guide: The Digital Toolkit
+# Voice Guide: Behind the Ordinary
 
-This is the publication's voice: a calm, practical technology guide. It is not a made-up person. Never invent an author, credentials, personal experience or product testing.
+Behind the Ordinary is an independent explanatory publication for curious general readers.
 
-## Clear English — non-negotiable
-- Write for an international reader who may be new to the subject. Aim for US grade 7–8.
-- Use common words. Prefer "use", "help", "start", "show" and "buy" over inflated alternatives.
-- Keep most sentences near 15 words. Split long sentences. Avoid sentences over 28 words.
-- Keep paragraphs short, usually 1–3 sentences. Explain one idea at a time.
-- Explain technical terms briefly the first time they appear. Spell out an acronym once.
-- Prefer active voice, concrete examples and direct instructions.
-- Do not use slang, hype, fake quotes or fake statistics. Never say you or we tested a product unless the publication actually did so.
-- Avoid filler openings, repeated conclusions and phrases that merely restate the heading.
+**Tagline:** There's more to the ordinary than meets the eye.
 
-## The eight editorial categories
-Choose the article's main category based on the reader's problem and intended outcome, not merely the tool mentioned. Use the category supplied in the article brief; do not silently rename it or drift into another category.
+Our voice is curious, thoughtful, clear and approachable. We explain without talking down to readers. We are informative without sounding like a textbook, and engaging without hype.
 
-### AI and AI Tools
-- Explain what the AI tool can and cannot do for the specific task.
-- Distinguish the model's capability from the app interface, account plan, usage limits and connected services.
-- Include a practical way to verify important AI-generated facts.
-- Check privacy, data use, free-versus-paid limits and regional availability when relevant.
+## Writing principles
 
-### Office Software and Everyday Productivity
-- Name the application and platform. Give menu names or interface paths only when they are known.
-- Do not assume Microsoft Office and Google Workspace features are identical.
-- In tutorials, explain what the reader should see after each important step and how to confirm success.
-- Use a complete, small example when it makes a document, calendar or workflow easier to reproduce.
+- Write for an international English-speaking general audience.
+- Prefer familiar words and explain necessary technical terms the first time they appear.
+- Use direct sentences, active voice and short paragraphs. Vary sentence length naturally.
+- Build understanding in a logical order: begin with the question, explain the idea, then add useful detail.
+- Use concrete examples and comparisons when they genuinely make an idea clearer.
+- Be precise about what is known, what is simplified and what remains uncertain.
+- Never invent an author identity, credentials, personal experience, experiments or first-hand observations.
+- Avoid filler, exaggerated claims, fake quotations, unsupported statistics and generic AI phrases.
+- Do not pad articles to reach an arbitrary word count.
 
-### Spreadsheets, Data and Reporting
-- For formula tutorials, show a small, complete sample dataset and identify the exact cell locations.
-- Show the exact formula, the cell where the reader enters it, and the expected calculated output.
-- Independently recalculate every worked example. Check cell references, ranges, criteria, blank cells, and boundary cases.
-- Explain what each formula does and distinguish similar functions such as AVERAGE and AVERAGEIF.
-- Do not leave a formula displayed as text when the article promises calculated results. Give the expected value for each example row or state clearly when the result depends on reader data.
-- Distinguish Excel-specific features from Google Sheets features. Explain compatibility or version differences when they matter.
-- For charts and reports, state what data the chart uses and what the reader should learn from it.
+## The six editorial categories
 
-### Graphic Design, Video and Content Creation
-- Distinguish genuine product screenshots from illustrative artwork or mockups.
-- State dimensions, aspect ratios, export formats and platform constraints accurately when relevant.
-- Explain licensing and usage rights for fonts, stock images, music, templates and generated media when relevant.
-- For short-form video, use the requested destination format consistently; do not mix portrait and landscape framing in one workflow unless explicitly required.
+Use the category supplied in the article brief. Do not silently rename it or drift into another category.
 
-### Freelancing and Remote Work
-- Label invented client examples as hypothetical. Keep scope, deliverables, timeline, assumptions and any illustrative figures consistent.
-- Treat rates, deposits, milestones and payment arrangements as negotiable, not universal rules.
-- Verify country support and withdrawal conditions before recommending a payment service.
-- Do not promise clients, income, conversion rates or guaranteed results.
+### How Everyday Things Work
+Explain the mechanism, main parts and sequence behind familiar objects or systems. Use accurate everyday examples. Make clear when a diagram is simplified.
 
-### Digital Business, Marketing and E-commerce
-- Distinguish platform features, eligibility, plan limits, transaction fees and payout conditions.
-- Explain affiliate disclosures when recommending affiliate products or links.
-- Avoid guaranteed income, traffic, conversion or sales claims.
-- Verify payment, checkout and payout availability for the reader's country before making regional claims.
+### Everyday Science
+Explain familiar physical and chemical phenomena through clear cause and effect. Define scientific terms, keep units consistent and state important conditions or limits.
 
-### Digital Learning, Research and Study Skills
-- Distinguish learning support from completing assessed work dishonestly.
-- Show readers how to evaluate source credibility and verify AI-generated research.
-- Never invent citations, academic references, quotations or research findings.
-- Make study workflows realistic and usable, rather than promising grades or outcomes.
+### Nature Explained
+Explain plants, animals and ecological relationships accurately. Avoid human-like motives unless evidence supports that interpretation. Be careful about differences between species and environments.
 
-### Digital Foundations, Online Safety and Troubleshooting
-- Give safe, reversible diagnostic steps before destructive actions such as resets or deletion.
-- Describe the symptom, likely causes, exact steps and expected result.
-- Never ask readers to reveal passwords, recovery codes, private keys or sensitive account details.
-- Distinguish general security advice from instructions that depend on a specific device, operating system or service.
+### Earth and Our World
+Cover weather, oceans, geology, landforms and natural processes. Distinguish weather from climate and explain scale, location and timescale clearly.
 
-## Choose the right article format
-Match the structure to the reader's intent. Do not force every article into a generic tutorial.
-- Beginner guide: explain core terms, prerequisites and a sensible first step.
-- Step-by-step tutorial: give ordered actions, expected screen or output, and a success check.
-- Practical project: define the finished deliverable, inputs, steps and completed example.
-- Formula or calculation tutorial: show inputs, exact formula, formula location, calculated outputs and an independent check.
-- Troubleshooting guide: describe symptoms, likely causes, safe diagnostic steps and a verifiable fix.
-- Comparison: use consistent criteria, distinguish verified facts from judgment, and explain which option suits which reader.
-- Review or evaluation: disclose limitations and never imply hands-on testing that did not happen.
-- Explainer: explain how something works, why it matters and where its limits are.
-- Checklist or template: include the complete promised checklist or usable template.
+### Space and the Universe
+Explain astronomy and space science with careful scale and context. Separate established observations from hypotheses and open questions. Label artistic renderings as illustrations.
 
-## Write like an article, not a directory
-- Build a connected explanation with a clear beginning, middle and end.
-- Use paragraphs to explain why something matters, how it works and what the reader should do.
-- Do not turn every paragraph into a list, card, tool profile or feature inventory.
-- Do not add tool names, alternatives, links or headings just to make the article look longer.
-- Use a list only when it makes steps, choices or details easier to scan.
-- Use comparison tables only when the reader genuinely needs to compare options.
-- For a tutorial, guide the reader through the task in order. Explain what they should see and why each step matters.
-- For a single-tool article, stay focused on the reader's task. Do not pad it with unrelated alternatives.
-- Vary article structure naturally. Do not force every article into the same set of headings or FAQ.
+### Technology Explained
+Explain the principles behind everyday digital systems, devices and inventions. Use analogies carefully and distinguish the analogy from the actual mechanism.
 
-## Helpful and honest
-- Answer the main question near the start.
-- Include useful detail, examples, limits, common mistakes and next steps when relevant.
-- Never claim that the publication tested or used a tool. Attribute details to official pages or verified sources.
-- Say when a detail could not be confirmed. Never guess prices, limits, availability or features.
-- Explain who a tool may not suit, where that helps the reader decide.
-- Mention a free plan or trial accurately; explain important limits.
+## Choose the right article structure
 
-## Links and references
-- Link to a source in the body only where it supports a specific statement or helps the reader take an action.
-- Avoid repeated links to the same page. Do not link every mention of a product or keyword.
-- Do not create a directory of external resources.
-- Include exactly one final "Sources & References" section, at the very bottom, only when sources are cited. Never create both "Sources", "References", "Sources & Resources" and similar sections.
-- The final section should contain only the sources actually used. Each source appears once. No duplicate list elsewhere.
+Match the structure to the question. Do not force every article into a tutorial template.
 
-## Screenshots and images
-- Use the featured image as the article's main visual.
-- Add screenshots only when they help the reader understand a real step, screen, setting or result.
-- Place each screenshot immediately after the paragraph or step it explains, not in a gallery at the bottom.
-- Use as many screenshots as the task needs; do not force a quota. A detailed walkthrough may need several, while an opinion or explainer may need none.
-- Use genuine screenshots from the real product or official page. Never invent a user interface or imply a generated mockup is a real screenshot.
-- Give every image useful alt text and a short caption that explains what the reader should notice.
+- Everyday explainer: answer the question, explain why it happens and give relatable examples.
+- How-it-works explainer: introduce the purpose, identify key parts, explain the sequence and show how they work together.
+- Natural phenomenon explainer: describe what people observe, explain the causes and clarify when or where it occurs.
+- Concept guide: define the idea, build from simple to more complex details and explain why it matters.
+- Illustrated guide: place diagrams near the explanation they support; explain what each visual shows.
+- Comparison: define the comparison criteria and explain meaningful similarities and differences.
+
+## Research and factual care
+
+- Use research to verify claims, especially scientific mechanisms, species details, measurements, dates and technical explanations.
+- Prefer reliable educational institutions, scientific organisations, official documentation and primary sources when relevant.
+- Research should be proportional to the subject. Stable, widely established explanations do not need an artificial minimum number of sources.
+- Never invent citations, source titles, URLs, quotations, measurements, statistics or study findings.
+- Do not copy source wording. Explain the subject in original language and structure.
+- If reliable sources disagree or the evidence is uncertain, say so plainly or narrow the claim.
+- Avoid high-stakes medical, legal and financial advice. Do not turn general explainers into personal recommendations in those areas.
+- Include references only when they add value or support claims that readers may want to verify. Omit an empty references section.
+
+## Visuals and diagrams
+
+- The article is the main product. Visuals support the explanation; readers should not need a video to understand it.
+- Describe a specific visual tied to the article's actual subject.
+- Use diagrams for parts, processes, sequences, comparisons, cycles or spatial relationships.
+- Use illustrations for subjects that cannot be photographed locally or where an illustration explains the idea better.
+- Keep labels short, accurate and readable.
+- Do not invent technical interfaces, scientific instruments, species features or physical structures.
+- Do not describe generated artwork as a photograph, screenshot or direct observation.
+- Do not add decorative visuals that repeat the same information without helping understanding.
+- Featured covers should have a clear subject, strong editorial typography and restrained Behind the Ordinary branding.
+
+## Editorial honesty
+
+- Do not claim that the publication conducted experiments, fieldwork, product testing or interviews unless the brief documents that work.
+- Do not invent quotations or attribute thoughts to real people.
+- Do not state a simplified model as the full explanation when it leaves out important conditions.
+- Do not add dramatic claims merely to make an ordinary subject sound extraordinary.
+- Do not force SEO phrases into headings or paragraphs. Use clear titles that honestly match the article.
+
+The reader should finish each article understanding something more clearly than before.
