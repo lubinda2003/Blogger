@@ -357,106 +357,10 @@ def audit_html_accessibility(article_html: str, output_path: Optional[str] = Non
 
 
 def _render_editorial_svg(plan: dict, output_path: Path, index: int) -> Path:
-    """Create a clean, topic-aware editorial illustration using local SVG only.
+    """Render a topic-aware explanatory visual with local SVG primitives."""
+    from src.editorial_visuals import render_editorial_visual
 
-    This deliberately creates conceptual artwork, not a simulated product interface
-    or a screenshot. It has no network, API, font, or external-asset dependency.
-    """
-    heading = re.sub(r"\s+", " ", str(plan.get("section_heading", "A closer look"))).strip()
-    prompt = re.sub(r"\s+", " ", str(plan.get("prompt", ""))).strip()
-    concept = (heading + " " + prompt).lower()
-    # Supporting artwork shares the restrained navy editorial identity.
-    palettes = (
-        ("#101d35", "#8fb6d9", "#e2b86b", "#f5f7fb"),
-        ("#12233d", "#7fc4d0", "#e5bd72", "#f5f8fb"),
-        ("#142b32", "#9bc7a1", "#e4c27a", "#f4f7f2"),
-    )
-    bg, accent, pop, ink = palettes[(index - 1) % len(palettes)]
-    if any(word in concept for word in ("step", "process", "workflow", "sequence", "automate")):
-        motif = (
-            '<g fill="none" stroke="' + accent + '" stroke-width="8" stroke-linecap="round">'
-            '<path d="M245 350H955"/><path d="M875 285l80 65-80 65"/></g>'
-            '<g fill="' + bg + '" stroke="' + accent + '" stroke-width="5">'
-            '<rect x="150" y="260" width="210" height="180" rx="28"/>'
-            '<rect x="495" y="260" width="210" height="180" rx="28"/>'
-            '<rect x="840" y="260" width="210" height="180" rx="28"/></g>'
-            '<g fill="' + pop + '"><circle cx="255" cy="315" r="22"/><circle cx="600" cy="315" r="22"/><circle cx="945" cy="315" r="22"/></g>'
-            '<g fill="' + ink + '" font-family="Arial,sans-serif" font-size="25" font-weight="700" text-anchor="middle">'
-            '<text x="255" y="380">INPUT</text><text x="600" y="380">WORK</text><text x="945" y="380">RESULT</text></g>'
-        )
-    elif any(word in concept for word in ("compare", "versus", "difference", "choose", "option")):
-        motif = (
-            '<g><circle cx="390" cy="345" r="145" fill="' + accent + '" opacity=".18" stroke="' + accent + '" stroke-width="5"/>'
-            '<circle cx="810" cy="345" r="145" fill="' + pop + '" opacity=".18" stroke="' + pop + '" stroke-width="5"/>'
-            '<path d="M600 205v280" stroke="' + ink + '" stroke-width="3" stroke-dasharray="10 14" opacity=".45"/>'
-            '<path d="M325 345h130M390 280v130M745 345h130" stroke="' + accent + '" stroke-width="13" stroke-linecap="round"/>'
-            '<path d="M810 280v130" stroke="' + pop + '" stroke-width="13" stroke-linecap="round"/></g>'
-        )
-    elif any(word in concept for word in ("canva", "design", "layout", "typography", "brand", "social media", "poster")):
-        motif = (
-            '<rect x="210" y="165" width="440" height="390" rx="22" fill="#f8fafc" transform="rotate(-5 430 360)"/>'
-            '<rect x="260" y="205" width="440" height="390" rx="22" fill="#fff" stroke="' + accent + '" stroke-width="5"/>'
-            '<rect x="300" y="245" width="360" height="190" rx="12" fill="' + bg + '"/>'
-            '<circle cx="390" cy="330" r="54" fill="' + pop + '"/><path d="M310 420l105-95 75 65 75-105 95 135" fill="' + accent + '" opacity=".9"/>'
-            '<rect x="735" y="220" width="250" height="18" rx="9" fill="' + accent + '"/>'
-            '<rect x="735" y="265" width="195" height="12" rx="6" fill="' + pop + '"/>'
-            '<rect x="735" y="320" width="72" height="72" rx="16" fill="' + accent + '"/>'
-            '<rect x="825" y="320" width="72" height="72" rx="16" fill="' + pop + '"/>'
-            '<rect x="915" y="320" width="72" height="72" rx="16" fill="#f8fafc"/>'
-            '<path d="M735 445h250M735 475h190M735 505h220" stroke="' + ink + '" stroke-width="9" stroke-linecap="round" opacity=".6"/>'
-        )
-    elif any(word in concept for word in ("spreadsheet", "excel", "formula", "cell", "data", "report", "chart")):
-        motif = (
-            '<rect x="205" y="155" width="790" height="410" rx="24" fill="#f8fafc" stroke="' + accent + '" stroke-width="8"/>'
-            '<rect x="205" y="155" width="790" height="62" rx="20" fill="' + bg + '"/>'
-            '<g stroke="#cbd5e1" stroke-width="2"><path d="M205 285h790M205 355h790M205 425h790M205 495h790M365 217v348M525 217v348M685 217v348M845 217v348"/></g>'
-            '<rect x="367" y="287" width="156" height="66" fill="' + accent + '" opacity=".55"/>'
-            '<rect x="687" y="357" width="156" height="66" fill="' + pop + '" opacity=".55"/>'
-            '<path d="M275 485l135-85 130 35 145-125 120 40" fill="none" stroke="' + accent + '" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>'
-            '<circle cx="805" cy="350" r="13" fill="' + pop + '"/>'
-        )
-    elif any(word in concept for word in ("security", "password", "privacy", "phishing", "account", "protect")):
-        motif = (
-            '<path d="M600 145l220 85v145c0 115-85 190-220 245-135-55-220-130-220-245V230z" fill="' + accent + '" opacity=".22" stroke="' + accent + '" stroke-width="12"/>'
-            '<rect x="505" y="310" width="190" height="145" rx="24" fill="' + bg + '" stroke="' + pop + '" stroke-width="10"/>'
-            '<path d="M545 310v-55a55 55 0 01110 0v55" fill="none" stroke="' + pop + '" stroke-width="15"/>'
-            '<circle cx="600" cy="370" r="18" fill="' + accent + '"/><path d="M600 385v35" stroke="' + accent + '" stroke-width="13" stroke-linecap="round"/>'
-            '<circle cx="300" cy="280" r="34" fill="' + pop + '"/><circle cx="900" cy="430" r="44" fill="' + accent + '"/>'
-        )
-    elif any(word in concept for word in ("artificial intelligence", " ai ", "chatgpt", "assistant", "prompt", "machine learning")):
-        motif = (
-            '<rect x="245" y="190" width="710" height="370" rx="30" fill="' + bg + '" stroke="' + accent + '" stroke-width="8"/>'
-            '<rect x="290" y="245" width="400" height="72" rx="18" fill="' + accent + '" opacity=".24"/>'
-            '<rect x="290" y="345" width="570" height="48" rx="16" fill="' + pop + '" opacity=".22"/>'
-            '<rect x="290" y="415" width="490" height="48" rx="16" fill="' + accent + '" opacity=".18"/>'
-            '<circle cx="845" cy="270" r="35" fill="' + pop + '"/>'
-            '<path d="M845 235v70M810 270h70" stroke="' + ink + '" stroke-width="7" stroke-linecap="round"/>'
-            '<path d="M370 500h460" stroke="' + accent + '" stroke-width="9" stroke-linecap="round"/>'
-        )
-    else:
-        motif = (
-            '<path d="M600 160l150 100v180L600 540 450 440V260z" fill="' + accent + '" opacity=".16" stroke="' + accent + '" stroke-width="8"/>'
-            '<circle cx="600" cy="345" r="82" fill="' + pop + '" opacity=".45"/>'
-            '<path d="M600 263v164M518 345h164" stroke="' + ink + '" stroke-width="9" stroke-linecap="round"/>'
-        )
-    safe_heading = html.escape(heading[:90])
-    svg = "".join([
-        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="',
-        html.escape(heading or "Editorial illustration"), '">',
-        '<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">',
-        '<stop offset="0" stop-color="', bg, '"/><stop offset="1" stop-color="#101d35"/></linearGradient></defs>',
-        '<rect width="1200" height="675" rx="28" fill="url(#bg)"/>',
-        '<path d="M0 520Q300 450 600 545T1200 500V675H0Z" fill="', accent, '" opacity=".06"/>',
-        '<text x="78" y="82" fill="', accent, '" font-family="Arial,sans-serif" font-size="20" font-weight="700" letter-spacing="5">BEHIND THE ORDINARY</text>',
-        motif,
-        '<text x="78" y="585" fill="', ink, '" font-family="Arial,sans-serif" font-size="35" font-weight="700">', safe_heading, '</text>',
-        '<text x="78" y="625" fill="', accent, '" font-family="Arial,sans-serif" font-size="16" letter-spacing="2">THERE IS MORE TO THE ORDINARY THAN MEETS THE EYE</text></svg>',
-    ])
-    output_path = Path(output_path)
-    output_path.parent.mkdir(parents=True, exist_ok=True)
-    output_path.write_text(svg, encoding="utf-8")
-    return output_path
-
+    return render_editorial_visual(plan, output_path, index=index)
 
 def generate_supporting_visuals(
     visual_plan: list[dict],
