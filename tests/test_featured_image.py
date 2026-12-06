@@ -97,6 +97,8 @@ class TestBuildHtml(unittest.TestCase):
         self.assertGreaterEqual(len(set(pages)), 4)
         for page in pages:
             self.assertIn('<div class="title">A useful guide</div>', page)
+            self.assertIn('overflow-wrap:break-word', page)
+            self.assertIn('left:96px', page)
 
         long_title = "AI for Work: Generative AI, Prompting and Everyday Productivity"
         long_page = build_html(long_title, "AI and AI Tools", "long-title-cover")

@@ -194,7 +194,7 @@ class SEOMetadata:
             blocks.append(
                 f'<figure class="article-cover" style="margin:0 0 24px 0;">\n'
                 f'  <img src="{html.escape(public_featured_image_url)}" alt="{html.escape(featured_image_alt or title)}" '
-                f'width="1200" height="630" loading="eager" style="width:100%; max-width:100%; height:auto; border-radius:8px;" />\n'
+                f'width="1200" height="675" loading="eager" style="display:block;width:100%;max-width:100%;height:auto;object-fit:contain;border-radius:8px;" />\n'
                 f'</figure>'
             )
 
