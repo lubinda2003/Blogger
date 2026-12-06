@@ -59,7 +59,9 @@ class TestInjection(unittest.TestCase):
 
     def test_cover_has_dimensions_alt_and_comes_before_the_body(self):
         out = self._inject(featured_image_url=self.URL, featured_image_alt='Cover "one" <b>')
-        self.assertIn('width="1200" height="630"', out)
+        self.assertIn('width="1200" height="675"', out)
+        self.assertIn('object-fit:contain', out)
+        self.assertIn('height:auto', out)
         self.assertIn("Cover &quot;one&quot; &lt;b&gt;", out)
         self.assertLess(out.index("article-cover"), out.index("<p>Body</p>"))
 
