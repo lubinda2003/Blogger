@@ -101,23 +101,23 @@ def build_html(title: str, kicker: str, seed: str, brief: Optional[dict] = None)
     title_html = html.escape(str(title_text))
     kicker_html = html.escape((kicker or "Guide").strip().upper())
     if layout == 0:
-        copy_css = "left:64px;top:64px;bottom:52px;width:520px;justify-content:space-between;text-align:left"
-        title_css = f"font-size:{_title_size(len(title_text))}px;max-width:520px"
+        copy_css = "left:96px;top:72px;bottom:56px;width:480px;justify-content:space-between;text-align:left"
+        title_css = f"font-size:{_title_size(len(title_text))}px;max-width:480px"
         scene_transform = "translate(0 0)"
         panel = '<rect x="0" y="0" width="590" height="675" fill="#081321" opacity=".82"/>'
     elif layout == 1:
-        copy_css = "left:70px;right:70px;top:48px;bottom:42px;width:auto;justify-content:space-between;text-align:left"
+        copy_css = "left:96px;right:96px;top:64px;bottom:56px;width:auto;justify-content:space-between;text-align:left"
         title_css = f"font-size:{min(62, _title_size(len(title_text)))}px;max-width:690px"
         scene_transform = "translate(0 0) scale(.86) translate(100 55)"
         panel = '<rect x="0" y="0" width="1200" height="675" fill="#071522" opacity=".20"/>'
     elif layout == 2:
-        copy_css = "left:70px;right:70px;top:485px;bottom:34px;width:auto;justify-content:flex-end;text-align:left"
+        copy_css = "left:96px;right:96px;top:485px;bottom:42px;width:auto;justify-content:flex-end;text-align:left"
         title_css = f"font-size:{min(54, _title_size(len(title_text)))}px;max-width:1050px"
         scene_transform = "translate(0 -30) scale(1.04)"
         panel = '<rect x="0" y="445" width="1200" height="230" fill="#071522" opacity=".88"/>'
     else:
-        copy_css = "left:70px;top:58px;bottom:50px;width:410px;justify-content:space-between;text-align:left"
-        title_css = f"font-size:{min(54, _title_size(len(title_text)))}px;max-width:410px"
+        copy_css = "left:96px;top:68px;bottom:56px;width:390px;justify-content:space-between;text-align:left"
+        title_css = f"font-size:{min(54, _title_size(len(title_text)))}px;max-width:390px"
         scene_transform = "translate(80 0) scale(.92)"
         panel = '<path d="M0 0h560v675H0z" fill="#071522" opacity=".86"/>'
     if not show_title:
@@ -136,7 +136,7 @@ body{font-family:Inter,-apple-system,"Segoe UI",Arial,sans-serif;background:__BG
 .art{position:absolute;inset:0;width:1200px;height:675px}
 .copy{position:absolute;__COPY__}
 .kicker{font-size:15px;letter-spacing:.16em;font-weight:800;color:__ACCENT__;text-transform:uppercase;text-shadow:0 2px 12px #000}
-.title{font-weight:850;line-height:1.02;letter-spacing:-.045em;text-shadow:0 3px 18px rgba(0,0,0,.55);__TITLE__}
+.title{font-weight:850;line-height:1.02;letter-spacing:-.045em;text-shadow:0 3px 18px rgba(0,0,0,.55);overflow-wrap:break-word;hyphens:auto;__TITLE__}
 .rule{width:76px;height:6px;border-radius:9px;background:__POP__;margin-top:16px}
 .brand{display:flex;align-items:center;gap:10px;color:#fff;font-size:15px;font-weight:750;letter-spacing:.01em;text-shadow:0 2px 10px #000}
 .mark{width:13px;height:13px;border:3px solid __ACCENT__;border-radius:4px;transform:rotate(45deg)}
