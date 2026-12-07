@@ -202,9 +202,23 @@ class FeaturedImageGenerator:
                         new Promise((resolve) => setTimeout(resolve, 3000))
                     ]);
                 }""")
-                page.screenshot(path=str(out_path), type="jpeg", quality=91, animations="disabled", timeout=15000)
+                page.screenshot(path=str(out_path), type="jpeg", quality=92, animations="disabled", timeout=15000)
             finally:
                 browser.close()
+        # Pillow performs a deterministic local optimisation pass; no remote service is used.
+        try:
+            from PIL import Image
+
+            optimised = out_path.with_name(out_path.stem + ".optimised.jpg")
+            with Image.open(out_path) as image:
+                if image.size != (WIDTH, HEIGHT):
+                    raise ValueError(f"cover dimensions must be {WIDTH}x{HEIGHT}, got {image.size}")
+                image.convert("RGB").save(
+                    optimised, format="JPEG", quality=91, optimize=True, progressive=True
+                )
+            optimised.replace(out_path)
+        except ImportError:
+            logger.info("Pillow unavailable; keeping the Playwright-rendered JPEG")
 
     def generate(self, title: str, kicker: str, slug: str, brief: Optional[dict] = None) -> FeaturedImage:
         try:
