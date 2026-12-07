@@ -7,6 +7,9 @@ urllib3==2.2.1
 # Headless browser automation for genuine screenshot capture
 playwright==1.42.0
 
+# Local image optimisation and pixel-level cover validation
+Pillow==11.3.0
+
 # Testing Framework & Mocks
 pytest==8.1.1
 pytest-mock==3.12.0
