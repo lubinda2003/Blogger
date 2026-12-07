@@ -50,8 +50,13 @@ def _title_size(length: int) -> int:
     return 46
 
 
-def _visual_concept(title: str, family: str) -> str:
-    """Choose a concrete subject motif from the article title, not just its category."""
+def _visual_concept(title: str, family: str, brief: Optional[dict] = None) -> str:
+    """Resolve an article subject before falling back to the broader editorial family."""
+    from src.cover_visual_brief import build_visual_brief
+
+    subject = build_visual_brief(title, family, brief).get("visual_subject", "")
+    if subject != "editorial_concept":
+        return subject
     text = title.lower()
     if any(word in text for word in ("account", "password", "security", "safe", "phishing", "privacy", "passkey")):
         return "security"
@@ -67,7 +72,12 @@ def _visual_concept(title: str, family: str) -> str:
 
 
 def _artwork(concept: str, accent: str, pop: str, ink: str, pale: str) -> str:
-    """Purpose-drawn SVG scenes; each concept has a different silhouette and visual story."""
+    """Purpose-drawn SVG scenes; recognised physical subjects get dedicated artwork."""
+    from src.cover_visual_brief import render_subject_scene
+
+    subject_scene = render_subject_scene(concept, accent, pop)
+    if subject_scene:
+        return subject_scene
     scenes = {
         "ai": '<rect x="665" y="145" width="270" height="360" rx="24" fill="#172b49" stroke="#7dd3fc" stroke-width="4"/><rect x="690" y="175" width="220" height="42" rx="12" fill="#29486a"/><circle cx="713" cy="196" r="6" fill="#fbbf24"/><circle cx="735" cy="196" r="6" fill="#86efac"/><text x="695" y="252" fill="#dbeafe" font-size="18" font-weight="700">YOUR PROMPT</text><rect x="690" y="270" width="220" height="82" rx="12" fill="#203c5b"/><path d="M710 295h160m-160 22h132m-132 22h94" stroke="#8bc9e8" stroke-width="8" stroke-linecap="round"/><path d="M805 370v38m-15-14 15 14 15-14" fill="none" stroke="#fbbf24" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><rect x="950" y="190" width="205" height="285" rx="20" fill="#f8fafc" stroke="#7dd3fc" stroke-width="4"/><rect x="975" y="220" width="155" height="74" rx="12" fill="#dbeafe"/><circle cx="1005" cy="257" r="16" fill="#38bdf8"/><path d="M1033 248h78m-78 18h58" stroke="#2563eb" stroke-width="7" stroke-linecap="round"/><path d="M980 330h140m-140 32h115m-115 32h128" stroke="#94a3b8" stroke-width="8" stroke-linecap="round"/><rect x="980" y="420" width="18" height="18" rx="4" fill="#16a36a"/><path d="M984 429l5 5 8-10" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/><path d="M1008 429h105" stroke="#64748b" stroke-width="7" stroke-linecap="round"/><path d="M935 320h12" stroke="#fbbf24" stroke-width="8" stroke-linecap="round"/>',
         "security": '<rect x="680" y="170" width="470" height="300" rx="28" fill="#102b48" stroke="#4aa9e8" stroke-width="4"/><rect x="710" y="200" width="410" height="230" rx="12" fill="#153d61"/><path d="M845 170v-48q0-90 75-90t75 90v48" transform="translate(0 130)" fill="none" stroke="#7bd8ff" stroke-width="28" stroke-linecap="round"/><rect x="850" y="245" width="145" height="150" rx="24" fill="#2c8cc7"/><path d="M922 280v38m-22 18q22 26 44 0" stroke="#fff" stroke-width="12" stroke-linecap="round" fill="none"/><circle cx="922" cy="340" r="12" fill="#fff"/><path d="M720 480h390" stroke="#4aa9e8" stroke-width="12" stroke-linecap="round"/><circle cx="760" cy="520" r="12" fill="#f4c95d"/><path d="M1040 110l42 18v48q0 48-42 72-42-24-42-72v-48z" fill="#123f59" stroke="#79e0d0" stroke-width="6"/><path d="M1020 168l15 15 29-34" fill="none" stroke="#79e0d0" stroke-width="8" stroke-linecap="round"/>',
@@ -79,7 +89,7 @@ def _artwork(concept: str, accent: str, pop: str, ink: str, pale: str) -> str:
         "student": '<path d="M680 230q120-70 240 0v270q-120-70-240 0z" fill="#234568" stroke="#85d6f0" stroke-width="4"/><path d="M920 230q120-70 240 0v270q-120-70-240 0z" fill="#31577a" stroke="#85d6f0" stroke-width="4"/><path d="M920 230v270" stroke="#f6c56c" stroke-width="5"/><path d="M720 290h145m-145 42h145m-145 42h110m130-84h145m-145 42h145m-145 42h110" stroke="#dceeff" stroke-width="8" stroke-linecap="round"/>',
         "software": '<rect x="680" y="135" width="470" height="370" rx="25" fill="#152e49" stroke="#79d6e6" stroke-width="4"/><rect x="680" y="135" width="470" height="58" rx="22" fill="#244d68"/><circle cx="720" cy="164" r="8" fill="#f6c56c"/><circle cx="747" cy="164" r="8" fill="#85d6c4"/><rect x="720" y="225" width="125" height="235" rx="12" fill="#315a70"/><rect x="870" y="225" width="245" height="95" rx="12" fill="#3b456f"/><rect x="870" y="340" width="112" height="120" rx="12" fill="#286b65"/><rect x="995" y="340" width="120" height="120" rx="12" fill="#775a92"/>',
         "productivity": '<rect x="710" y="135" width="410" height="390" rx="24" fill="#183a3c" stroke="#91dfc3" stroke-width="4"/><rect x="710" y="135" width="410" height="70" rx="20" fill="#285c53"/><path d="M765 115v55m300-55v55" stroke="#f6c56c" stroke-width="12" stroke-linecap="round"/><path d="M755 270h300m-300 75h300m-300 75h300" stroke="#8bcab7" stroke-width="4"/><rect x="755" y="235" width="28" height="28" rx="6" fill="#f6c56c"/><path d="M761 249l7 7 13-17" stroke="#183a3c" stroke-width="4" fill="none"/><rect x="755" y="310" width="28" height="28" rx="6" fill="#f6c56c"/><path d="M761 324l7 7 13-17" stroke="#183a3c" stroke-width="4" fill="none"/>',
-        "default": '<circle cx="900" cy="330" r="190" fill="#24496a" stroke="#85d6f0" stroke-width="4"/><circle cx="900" cy="330" r="120" fill="none" stroke="#f6c56c" stroke-width="8"/><path d="M770 330h260M900 200v260" stroke="#85d6f0" stroke-width="5"/><circle cx="900" cy="330" r="35" fill="#f6c56c"/>',
+        "default": '<path d="M690 500L820 185l95 205 85-145 115 255" fill="none" stroke="#85d6f0" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" opacity=".8"/><path d="M700 535h440M760 575h320" stroke="#f6c56c" stroke-width="8" stroke-linecap="round" opacity=".8"/><path d="M745 150h250" stroke="#85d6f0" stroke-width="5" opacity=".45"/>',
     }
     return scenes.get(concept, scenes["default"])
 
@@ -88,7 +98,7 @@ def build_html(title: str, kicker: str, seed: str, brief: Optional[dict] = None)
     """Build an article-aware cover with varied compositions and subject-specific artwork."""
     digest = hashlib.sha256(seed.encode("utf-8")).digest()
     family = _topic_family(title, kicker)
-    concept = _visual_concept(title, family)
+    concept = _visual_concept(title, family, brief)
     bg, accent, pop, ink = PALETTES[family]
     scene = _artwork(concept, accent, pop, ink, "#f8fafc")
     # Four composition families. The title can move, shrink or disappear when the visual carries the story.
