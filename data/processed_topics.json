@@ -622,25 +622,41 @@
         ],
         "word_count": 879
       }
+    },
+    {
+      "topic_id": "automatic-door-sensors",
+      "topic_title": "How Automatic Doors Detect When to Open",
+      "fingerprint": "3bba8dd88dc1ecc4",
+      "post_id": "8226492312742571420",
+      "post_url": "https://digitaltoolkitguide.blogspot.com/",
+      "mode": "draft",
+      "status": "COMPLETED",
+      "timestamp": "2026-12-07T21:57:03.571610+00:00",
+      "metadata": {
+        "labels": [
+          "How Everyday Things Work"
+        ],
+        "word_count": 1179
+      }
     }
   ],
-  "last_updated": "2026-12-06T19:41:28.974929+00:00",
-  "total_runs": 37,
+  "last_updated": "2026-12-07T21:57:03.571628+00:00",
+  "total_runs": 38,
   "failed_attempts": {
-    "10-best-payment-processing-solutions-for-small-business-2026": 2,
-    "evaluate-online-sources": 1,
-    "20-of-the-best-online-tools-for-freelancers-jimdo": 3,
-    "digital-study-notes": 3,
-    "organize-digital-files": 3,
-    "best-e-commerce-software-for-small-business-novo": 1,
-    "25-payment-tools-for-small-businesses-freelancers-and-startups": 4,
-    "weekly-work-plan": 2,
-    "15-ai-tips-and-workflows-i-wish-i-knew-sooner-from-400-pms-and-founders": 1,
     "10-ai-workflow-automation-tools-worth-evaluating-in-2026": 1,
     "claude-code-web-prototyping": 1,
+    "organize-digital-files": 3,
+    "digital-study-notes": 3,
+    "10-best-payment-processing-solutions-for-small-business-2026": 2,
+    "freelance-portfolio": 1,
+    "20-of-the-best-online-tools-for-freelancers-jimdo": 3,
+    "15-ai-tips-and-workflows-i-wish-i-knew-sooner-from-400-pms-and-founders": 1,
     "25-productivity-tools-for-freelancers-and-small-businesses": 1,
-    "best-free-invoicing-tools-freelancers": 2,
+    "weekly-work-plan": 2,
     "canva-brand-kit-design-walkthrough": 2,
-    "freelance-portfolio": 1
+    "25-payment-tools-for-small-businesses-freelancers-and-startups": 4,
+    "evaluate-online-sources": 1,
+    "best-free-invoicing-tools-freelancers": 2,
+    "best-e-commerce-software-for-small-business-novo": 1
   }
 }
