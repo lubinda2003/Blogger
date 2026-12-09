@@ -654,25 +654,41 @@
         ],
         "word_count": 986
       }
+    },
+    {
+      "topic_id": "thermos-heat-retention",
+      "topic_title": "How a Thermos Keeps Drinks Hot or Cold: The Science Behind Everyday Insulation",
+      "fingerprint": "be2db607b11b93f2",
+      "post_id": "942129057734150569",
+      "post_url": "https://digitaltoolkitguide.blogspot.com/",
+      "mode": "draft",
+      "status": "COMPLETED",
+      "timestamp": "2026-12-09T23:30:00.690557+00:00",
+      "metadata": {
+        "labels": [
+          "How Everyday Things Work"
+        ],
+        "word_count": 1130
+      }
     }
   ],
-  "last_updated": "2026-12-08T20:31:03.162885+00:00",
-  "total_runs": 39,
+  "last_updated": "2026-12-09T23:30:00.690574+00:00",
+  "total_runs": 40,
   "failed_attempts": {
     "digital-study-notes": 3,
-    "organize-digital-files": 3,
-    "best-e-commerce-software-for-small-business-novo": 1,
-    "freelance-portfolio": 1,
-    "canva-brand-kit-design-walkthrough": 2,
-    "best-free-invoicing-tools-freelancers": 2,
-    "15-ai-tips-and-workflows-i-wish-i-knew-sooner-from-400-pms-and-founders": 1,
+    "20-of-the-best-online-tools-for-freelancers-jimdo": 3,
     "weekly-work-plan": 2,
-    "10-best-payment-processing-solutions-for-small-business-2026": 2,
+    "25-productivity-tools-for-freelancers-and-small-businesses": 1,
+    "evaluate-online-sources": 1,
+    "canva-brand-kit-design-walkthrough": 2,
+    "organize-digital-files": 3,
+    "freelance-portfolio": 1,
+    "best-free-invoicing-tools-freelancers": 2,
+    "best-e-commerce-software-for-small-business-novo": 1,
     "25-payment-tools-for-small-businesses-freelancers-and-startups": 4,
     "claude-code-web-prototyping": 1,
-    "25-productivity-tools-for-freelancers-and-small-businesses": 1,
+    "15-ai-tips-and-workflows-i-wish-i-knew-sooner-from-400-pms-and-founders": 1,
     "10-ai-workflow-automation-tools-worth-evaluating-in-2026": 1,
-    "evaluate-online-sources": 1,
-    "20-of-the-best-online-tools-for-freelancers-jimdo": 3
+    "10-best-payment-processing-solutions-for-small-business-2026": 2
   }
 }
