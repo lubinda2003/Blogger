@@ -686,25 +686,41 @@
         ],
         "word_count": 924
       }
+    },
+    {
+      "topic_id": "rainbow-formation",
+      "topic_title": "How Rainbows Form: The Science Behind Nature’s Colorful Arcs",
+      "fingerprint": "7ddfd94f55f8ff7b",
+      "post_id": "1104011894118768531",
+      "post_url": "https://digitaltoolkitguide.blogspot.com/",
+      "mode": "draft",
+      "status": "COMPLETED",
+      "timestamp": "2026-12-12T01:35:39.591142+00:00",
+      "metadata": {
+        "labels": [
+          "Everyday Science"
+        ],
+        "word_count": 1143
+      }
     }
   ],
-  "last_updated": "2026-12-11T01:37:30.937880+00:00",
-  "total_runs": 41,
+  "last_updated": "2026-12-12T01:35:39.591163+00:00",
+  "total_runs": 42,
   "failed_attempts": {
-    "evaluate-online-sources": 1,
-    "best-free-invoicing-tools-freelancers": 2,
-    "10-best-payment-processing-solutions-for-small-business-2026": 2,
-    "20-of-the-best-online-tools-for-freelancers-jimdo": 3,
-    "organize-digital-files": 3,
+    "canva-brand-kit-design-walkthrough": 2,
+    "15-ai-tips-and-workflows-i-wish-i-knew-sooner-from-400-pms-and-founders": 1,
+    "freelance-portfolio": 1,
     "digital-study-notes": 3,
     "claude-code-web-prototyping": 1,
     "best-e-commerce-software-for-small-business-novo": 1,
+    "20-of-the-best-online-tools-for-freelancers-jimdo": 3,
+    "best-free-invoicing-tools-freelancers": 2,
+    "10-ai-workflow-automation-tools-worth-evaluating-in-2026": 1,
+    "25-payment-tools-for-small-businesses-freelancers-and-startups": 4,
+    "organize-digital-files": 3,
+    "evaluate-online-sources": 1,
     "weekly-work-plan": 2,
     "25-productivity-tools-for-freelancers-and-small-businesses": 1,
-    "10-ai-workflow-automation-tools-worth-evaluating-in-2026": 1,
-    "15-ai-tips-and-workflows-i-wish-i-knew-sooner-from-400-pms-and-founders": 1,
-    "25-payment-tools-for-small-businesses-freelancers-and-startups": 4,
-    "canva-brand-kit-design-walkthrough": 2,
-    "freelance-portfolio": 1
+    "10-best-payment-processing-solutions-for-small-business-2026": 2
   }
 }
