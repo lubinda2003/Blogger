@@ -1,0 +1,45 @@
+01:35:15 [INFO] pipeline: =================================================================
+01:35:15 [INFO] pipeline: Starting Blogger Content Automation Pipeline
+01:35:15 [INFO] pipeline: Execution Mode: LIVE PRODUCTION
+01:35:15 [INFO] pipeline: Publish Target: DRAFT (Draft default enforced)
+01:35:15 [INFO] pipeline: =================================================================
+01:35:15 [INFO] src.report: [STAGE Validation] Status: SUCCESS (0.00s) - Environment and configuration validated successfully.
+01:35:15 [INFO] src.topic_discovery: Selected next eligible topic: rainbow-formation ('How Rainbows Form') [Priority 1]
+01:35:15 [INFO] src.report: [STAGE Topic Discovery] Status: SUCCESS (0.00s) - Selected 'How Rainbows Form' from live search opportunities. Selected from the prepared evergreen topic queue. Autonomous discovery is deferred until the queue is exhausted.
+01:35:15 [INFO] src.report: [STAGE Topic Selection] Status: SUCCESS (0.00s) - Selected topic 'How Rainbows Form' (Priority 1) [Repository state active]. Selected from the prepared evergreen topic queue. Autonomous discovery is deferred until the queue is exhausted.
+01:35:15 [INFO] src.blogger_client: Refreshing OAuth2 access token for client ID 5406....com...
+01:35:15 [INFO] src.blogger_client: Successfully refreshed short-lived Blogger access token.
+01:35:16 [INFO] src.research: Executing Tavily web research discovery for query: '"How Rainbows Form" official documentation reliable sources product features pri...'
+01:35:17 [INFO] src.research: Tavily search discovered 8 candidate sources.
+01:35:17 [INFO] src.research: Research query returned 8 candidate sources.
+01:35:17 [INFO] src.research: URL 'https://www.youtube.com/watch?v=sVA8ZAXspcc' blocked: domain 'youtube.com' matches blocklist entry 'youtube.com'.
+01:35:17 [INFO] src.research: Skipping Tavily candidate URL blocked by domain policy: https://www.youtube.com/watch?v=sVA8ZAXspcc
+01:35:17 [INFO] src.research: Verifying live source: https://www.weather.gov/fgz/Rainbow
+01:35:18 [INFO] src.research: Verifying live source: https://global.canon/en/technology/s_labo/light/001/02.html
+01:35:18 [INFO] src.research: Verifying live source: https://scied.ucar.edu/kids/sky-wonders/rainbows
+01:35:19 [INFO] src.research: Verifying live source: https://www.capterra.com/p/180324/Rainbow
+01:35:19 [INFO] src.research: Verifying live source: https://saascrmreview.com/brevo-pricing
+01:35:19 [INFO] src.research: Verifying live source: https://www.nesdis.noaa.gov/about/k-12-education/optical-phenomena/what-causes-rainbow
+01:35:20 [INFO] src.research: Verifying live source: https://liink.is/blog/beacons-vs-linktree
+01:35:21 [INFO] src.report: [STAGE Research] Status: SUCCESS (5.15s) - [LIVE HTTP VERIFICATION] Verified 7 sources.
+01:35:21 [INFO] src.article_writer: Generating article via primary Groq provider (openai/gpt-oss-120b)...
+01:35:21 [WARNING] src.article_writer: Reducing Groq fallback prompt from 41102 to 32000 characters to respect provider token limits.
+01:35:21 [INFO] src.article_writer: Calling Groq API (openai/gpt-oss-120b), attempt 1/5 (tokens=6000)...
+01:35:26 [INFO] src.article_writer: Article produced by provider='groq', model='openai/gpt-oss-120b'.
+01:35:26 [INFO] pipeline: Shortened SEO description from 156 to 152 characters to meet the editorial maximum.
+01:35:26 [INFO] src.report: [STAGE Article Generation] Status: SUCCESS (5.62s) - Generated draft 'How Rainbows Form: The Science Behind Nature’s Colorful Arcs' (1143 words, Live groq (openai/gpt-oss-120b)).
+01:35:26 [INFO] src.report: [STAGE Screenshot Capture] Status: SKIPPED (0.00s) - No trusted screenshot target is configured; no synthetic interface image will be embedded.
+01:35:26 [INFO] src.report: [STAGE Quality Gate] Status: SUCCESS (0.01s) - Passed all 10 quality criteria (Plain English & Safety verified).
+01:35:30 [INFO] src.screenshot_capture: Screenshot committed to repository and served via CDN: https://cdn.jsdelivr.net/gh/lubinda2003/Blogger@main/assets/covers/rainbow-formation-ea1543aa23.webp
+01:35:30 [INFO] src.report: [STAGE Featured Image] Status: SUCCESS (3.25s) - Generated and hosted: https://cdn.jsdelivr.net/gh/lubinda2003/Blogger@main/assets/covers/rainbow-formation-ea1543aa23.webp
+01:35:32 [INFO] src.screenshot_capture: Screenshot committed to repository and served via CDN: https://cdn.jsdelivr.net/gh/lubinda2003/Blogger@main/assets/visuals/supporting-1-da0344854f.svg
+01:35:33 [INFO] src.screenshot_capture: Screenshot committed to repository and served via CDN: https://cdn.jsdelivr.net/gh/lubinda2003/Blogger@main/assets/visuals/supporting-2-9946837152.svg
+01:35:34 [INFO] pipeline: Article accessibility scan: 0 violation(s), 22 passed rule(s).
+01:35:37 [INFO] pipeline: Saved responsive article previews: output/visual-previews/article-mobile.png, output/visual-previews/article-desktop.png
+01:35:37 [INFO] src.report: [STAGE Final HTML Validation] Status: SUCCESS (0.00s) - Completed Blogger HTML passed structure, image, link, and safety checks.
+01:35:38 [INFO] src.blogger_client: Submitting post to Blogger API (Blog ID: ***, isDraft=true)...
+01:35:39 [INFO] src.blogger_client: Blogger post successfully created! ID: 1104011894118768531, URL: https://digitaltoolkitguide.blogspot.com/
+01:35:39 [INFO] src.report: [STAGE Blogger Publication] Status: SUCCESS (9.34s) - Created Blogger Draft post (ID: 1104011894118768531)
+01:35:39 [INFO] src.state_store: Recorded completed topic 'rainbow-formation' in persistent state (data/processed_topics.json).
+01:35:39 [INFO] src.report: [STAGE State Persistence] Status: SUCCESS (0.00s) - Topic 'rainbow-formation' recorded in data/processed_topics.json for repository persistence.
+01:35:39 [INFO] pipeline: Pipeline completed successfully!

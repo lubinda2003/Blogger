@@ -1,0 +1,222 @@
+{
+  "run_id": "run-20261212-013515-e887dd",
+  "overall_status": "SUCCESS",
+  "timestamp": "2026-12-12T01:35:39.592228+00:00",
+  "total_duration_seconds": 24.33,
+  "dry_run": false,
+  "publish_mode": "draft",
+  "selected_topic_id": "rainbow-formation",
+  "selected_topic": "How Rainbows Form",
+  "qa": {
+    "passed": true,
+    "failures": [],
+    "warnings": [
+      "Readability advisory: grade 9.8, 15.3% of sentences over 25 words. Consider simplifying before publication; this score alone does not block a draft."
+    ],
+    "metrics": {
+      "word_count": 1143,
+      "sources_count": 3,
+      "labels_count": 1,
+      "seo_title_characters": 60,
+      "seo_description_characters": 152,
+      "screenshot_captured": false,
+      "has_public_screenshot": false,
+      "content_type": "unspecified",
+      "content_type_list_items": 0,
+      "content_type_table_rows": 0
+    }
+  },
+  "metrics": {
+    "source_count": 7,
+    "screenshot_captured": false,
+    "visual_assets": {
+      "genuine_screenshots": "0 captured/hosted; 0 attempted",
+      "mermaid_diagrams": "0 hosted; 0 rendered",
+      "supporting_illustrations": "2 hosted; 2 generated",
+      "featured_image": "hosted",
+      "responsive_previews": "captured"
+    }
+  },
+  "accessibility": {
+    "available": true,
+    "target": "article-body fragment in an isolated browser document; Blogger theme/page-shell checks are excluded",
+    "violations": [],
+    "passes": 22,
+    "incomplete": 0,
+    "error": null,
+    "excluded_rules": [
+      "document-title",
+      "html-has-lang",
+      "landmark-one-main",
+      "page-has-heading-one",
+      "region"
+    ]
+  },
+  "research_sources": [
+    {
+      "title": "How Do Rainbows Form?",
+      "url": "https://www.weather.gov/fgz/Rainbow",
+      "retrieval_date": "December 12, 2026",
+      "verified": true,
+      "content_extraction_success": true,
+      "http_status": 200,
+      "evidence_excerpt": "Pacific Storms Impacting the Northwest; Heavy Rain and Thunderstorms in the Gulf Coast States",
+      "cleaned_text": "How Do Rainbows Form? Pacific Storms Impacting the Northwest; Heavy Rain and Thunderstorms in the Gulf Coast States A Pacific storm system will bring widespread rain and mountain snow to the West. Heavy rainfall will impact portions of central and southern California. Moderate to heavy snowfall is expected across the Sierra Nevada and portions of the higher terrain of the interior West. Heavy rainfall and thunderstorms will continue a flash flooding threat across eastern Florida through Saturday. Read More > > \"A rainbow in the east will be followed by a fine morrow, in the west by a wet day.\" - Weather Proverb The rainbow is one of the more spectacular light shows observed on earth. The traditional rainbow is sunlight spread out into its spectrum of colors and diverted to the eye of the observer by water droplets. The \"bow\" part of the word refers to the fact that the rainbow is a group of nearly circular arcs of color all having a common center. Typically, we only see a portion of the entire circle, leading to the bow shape. To understand how the bow is formed, we need to consider the path of a ray of sunlight through a single round raindrop. As light enters the raindrop, it is refracted (the path of the light is bent to a different angle), and some of the light is reflected by the internal, curved, mirror-like surface of the raindrop, and finally is refracted back out the raindrop toward the observer. This schematic represents the path of one light ray entering a raindrop at point A. As the light beam enters the surface of the rain drop, it is bent (refracted) a little and instead of continuing to point D, strikes the inside wall of the raindrop at point B, where it is reflected back to point C. As it emerges from the raindrop, it is refracted (bent) again into the direction E. The angle created at point D is 42 degrees. The ray drawn here is significant because it represents the ray that has the smallest angle of deviation of all the rays that can enter the raindrop. This means that much of the sunlight that is refracted and reflected through the raindrop is focused along this path. This is known as the *rainbow ray*. Since the various colors that make up white light all have slightly different wavelengths, each color becomes slightly separated from the others as the light ray is refracted and reflected. So, rays that strike the raindrop at this angle of 42o will tend to form a concentrated, strong beam in which the colors will be widely separated. This creates the color bands in the rainbow, with blue along the inner portion of the bow, and red on the outside edge of the bow. Since the raindrop is circular, the reflection it creates is also circular. We don't see a full circular rainbow however, because the earth gets in the way. The lower the sun is to the horizon, the more of the circle we see. At sunset, we would see a full semi-circle of the rainbow with the top of the arch 42o above the horizon. The higher the sun is in the sky, the sma",
+      "verified_claims": [],
+      "unverified_claims": [],
+      "failure_reason": null
+    },
+    {
+      "title": "Canon : Canon Technology | Canon Science Lab | How Do Rainbows Form?",
+      "url": "https://global.canon/en/technology/s_labo/light/001/02.html",
+      "retrieval_date": "December 12, 2026",
+      "verified": true,
+      "content_extraction_success": true,
+      "http_status": 200,
+      "evidence_excerpt": "An introduction to Canon technology. Provides the \"Mysteries of light, How Do Rainbows Form?\"",
+      "cleaned_text": "Canon : Canon Technology | Canon Science Lab | How Do Rainbows Form? An introduction to Canon technology. Provides the \"Mysteries of light, How Do Rainbows Form?\" Rainbows occur when the light radiated from the sun. comes into contact with water droplets in the atmosphere. So, how dose the light travel through the water droplets and create seven-colored rainbows? Rainbows appear in seven colors because water droplets break sunlight into the seven colors of the spectrum. You get the same result when sunlight passes through a prism. The water droplets in the atmosphere act as prisms, though the traces of light are very complex. When light meets a water droplet, it is refracted at the boundary of air and water, and enters the droplet, where the light is dispersed into the seven colors. The rainbow effect occurs because the light is then reflected inside the droplet and finally refracted out again into the air. A rainbow has seven colors because water droplets in the atmosphere break sunlight into seven colors. A prism similarly divides light into seven colors. When light leaves one medium and enters another, the light changes its propagation direction and bends. This is called refraction. However, because of differences of refractive index, this refraction angle varies for each color or according to the wavelength of the light. This change of the angle of refraction, or refractive index, in accordance with the wavelength of light is called dispersion. In conventional media, the shorter the wavelength (or the bluer the light), the larger the refractive index. The angle of refraction depends on the speed at which light travels through a medium. People have noticed the phenomenon of refraction throughout history. But the first to discover the law of refraction was Willebrord Snell (1580-1626), a Dutch mathematician. The refractive index of water to the orange sodium-vapor light emitted by streetlamps on highways is 1.33. The refractive index of water to violet, which has a short wavelength, is nearly 1.34. To red light, which has a long wavelength, the refractive index of water is almost 1.32. Sunlight hitting a water droplet (sphere) in the atmosphere will be refracted on the surface of the droplet, and enters the droplet. When the refraction process occurs, the light breaks up into seven colors inside the water droplet, and is next reflected at the other surface of the droplet after traveling inside it. Note that in reflection the angle of reflection is the same as the angle of incidence, which means that reflected light travels in a predetermined path while maintaining the difference of angle of refraction. The light is refracted again when it exits the droplet, further emphasizing the dispersion. The primary reflection of a main rainbow and the secondary reflection from a slightly darker auxiliary rainbow disperse the light into the seven colors our eyes see. You can see rainbows when the sun is located right behind you. The main rainbow becomes vi",
+      "verified_claims": [],
+      "unverified_claims": [],
+      "failure_reason": null
+    },
+    {
+      "title": "How Rainbows Are Made | Center for Science Education",
+      "url": "https://scied.ucar.edu/kids/sky-wonders/rainbows",
+      "retrieval_date": "December 12, 2026",
+      "verified": true,
+      "content_extraction_success": true,
+      "http_status": 200,
+      "evidence_excerpt": ".cloud1Fill{fill:#ffffff;}.cloud2Fill{fill:#fff;} Second Clous .cloud2Fill{fill:#ffffff;} Third Cloud SciEdKids Navigation SkySci for Kids SciEd Home Stuff in the Sky Clouds and Raindrops Sunshine and Heat Sky Wonders Climate Change The Difference Be",
+      "cleaned_text": "How Rainbows Are Made | Center for Science Education .cloud1Fill{fill:#ffffff;}.cloud2Fill{fill:#fff;} Second Clous .cloud2Fill{fill:#ffffff;} Third Cloud SciEdKids Navigation SkySci for Kids SciEd Home Stuff in the Sky Clouds and Raindrops Sunshine and Heat Sky Wonders Climate Change The Difference Be # How Rainbows Are Made A rainbow can form when both sunshine and water droplets are in the sky. Sunlight is white light, which is a mixture of all visible colors. As sunlight passes through the water droplets, it is bent and split into seven colors: red, orange, yellow, green, blue, indigo, and violet. You might be able to see a faint second rainbow above the main rainbow. ![Double rainbow in a sky with clouds overhead and trees down below](https://scied.ucar.edu/sites/default/files/styles/extra_large/public/images/Sharon_rainbow.jpg.webp?itok=ujBQpvmm) Do you see a faint second rainbow above the bright one? This is called a double rainbow. The upper rainbow has the colors in reverse order, so red is on the bottom and violet is on the top. *UCAR/Sharon Clark* You can make your own small rainbow using a garden hose or water sprinkler to form water droplets in the air on a sunny day. Try keeping the Sun behind you and the water droplets in front of you. You can recall the rainbow colors and their order by remembering this: ROY G BIV. The letters stand for the first letter of each color. - R is for red. - O is for orange. - Y is for yellow. - G is for green. - B is for blue. - I is for indigo. - V is for violet.",
+      "verified_claims": [],
+      "unverified_claims": [],
+      "failure_reason": null
+    },
+    {
+      "title": "Rainbow Software Pricing, Alternatives & More 2026 | Capterra",
+      "url": "https://www.capterra.com/p/180324/Rainbow",
+      "retrieval_date": "December 12, 2026",
+      "verified": true,
+      "content_extraction_success": true,
+      "http_status": 403,
+      "evidence_excerpt": "25+ years offering objective, independent research and verified user reviews. We may earn a referral fee when you visit a vendor through our links.\n\nCameron from Austin, Texas\n\nHey there! How can I help?\n\n**Response Time: Immediate**\n\nThis chat is re",
+      "cleaned_text": "Rainbow Software Pricing, Alternatives & More 2026 | Capterra 25+ years offering objective, independent research and verified user reviews. We may earn a referral fee when you visit a vendor through our links. Cameron from Austin, Texas Hey there! How can I help? **Response Time: Immediate** This chat is recorded and subject to our privacy policy; use only if you consent. ![page author 1](https://www.capterra.com/assets-bx-capterra/_next/image?url=%2Fpublic-bx-capterra-v0%2Fauthorship-reviewer-1.jpg&w=48&q=75)![page author 2](https://www.capterra.com/assets-bx-capterra/_next/image?url=%2Fpublic-bx-capterra-v0%2Fauthorship-reviewer-2.jpg&w=48&q=75)Last updated on Rainbow Cloud-based solution designed for Enterprise communications to help users manage telephony, chat, visio conferencing, team discussions and much more. Overall rating Based on 6 user reviews Reviews sentiment Positive \\- Neutral Negative Free trial available Capterra selects software alternatives based on relevant features, verified user reviews and user interactions. Placement may be influenced by client status. Starting price $69.00 Per User, Per Month Pricing Options User Rating of reviewers rated it above 4 stars $4.00 $8.75 $7.00 Based on 21,934 Collaboration reviews Capterra reviewers highlight these as the features buyers value most when choosing collaboration software: Rainbow includes **Collaboration Tools**, but it does not offer **Secure Data Storage** or **Document Storage**. Instead, it provides other highly rated capabilities, including **Access Controls/Permissions** (**54%**), **Task Management** (**52%**), and **Screen Sharing** (**50%**). These features can still support coordinated teamwork by helping businesses manage user access, organize work, and enable real-time communication, allowing teams to collaborate more effectively across projects. 0.00% of 1 reviewers that rated this feature as important or highly important Provides a channel for team members to share AI models, media files, communicate, and work together Create, manage and track all task activities and progression 100.00% of 1 reviewers that rated this feature as important or highly important Digitally share screen view with others 100.00% of 3 reviewers that rated this feature as important or highly important Communicate using direct chat or messages within the system Access software remotely via mobile devices 100.00% of 2 reviewers that rated this feature as important or highly important Alerts or notifications of various types such as pop-up messages, sounds, banners, or badges Rainbow 34 features We can help you find the software with the features you need. Based on 6 reviews Get a personalized software list aligned to your business needs with guidance from our expert advisors. Our team has helped 1 million+ businesses like yours find options that fit their needs. Based on 5 reviews Filter by rating Counts reflect reviews available in this feed. Recent reviews first, then most helpful Ashley S.",
+      "verified_claims": [],
+      "unverified_claims": [],
+      "failure_reason": null
+    },
+    {
+      "title": "Brevo Pricing 2026: Plans, Hidden Add-Ons, and Real Cost",
+      "url": "https://saascrmreview.com/brevo-pricing/",
+      "retrieval_date": "December 12, 2026",
+      "verified": true,
+      "content_extraction_success": true,
+      "http_status": 200,
+      "evidence_excerpt": "Brevo has a free plan. Paid plans start at $9/month. Compare email limits, extra seats, branding removal and the add-ons that change your bill.",
+      "cleaned_text": "Brevo Pricing 2026: Plans, Hidden Add-Ons, and Real Cost Brevo has a free plan. Paid plans start at $9/month. Compare email limits, extra seats, branding removal and the add-ons that change your bill. [Brevo pricing starts at $0](https://www.brevo.com/pricing/) for the Free plan and $9/month for Starter, which is why so many buyers file it under \u201ccheap email tool.\u201d That number stops describing your bill the moment you remove branding, add a second marketing user, turn on SSO, or send past 300 emails a day. For most growing teams, the plan that actually matters is Standard at $18/month, because it adds automation, A/B testing, and logo removal without the $499/month jump to Professional. This guide breaks down every Brevo plan, the add-ons that change the real price, free-plan limits, team-size cost scenarios, billing terms, and how Brevo compares to other email marketing platforms in 2026. I write these buying guides for SaaS CRM Review as a software buying analyst, not as a Brevo affiliate cheerleader. If you want the wider category view, see our roundup of the [best email marketing platforms](https://saascrmreview.com/best-email-marketing/) after you finish here. **Editorial.**We review software independently. If you buy through our links we may earn a commission, which funds the site. See our [review methodology](https://saascrmreview.com/review-methodology/)and [affiliate disclosure](https://saascrmreview.com/affiliate-disclosure/). ### In This Article (18 sections) ## Quick Pricing Verdict | Question | Answer | |---|---| | Starting paid price | **$9/month** (Starter, from 5,000 emails/ | | Free plan | **Yes**, 300 emails/ | | Best plan for most teams | **Standard, $18/** (automation, A/B testing, no logo) | | Plan to avoid for brand-sensitive senders | **Starter**, once you add the $12/ | | Biggest hidden cost | **SAML SSO at $324/** on Professional | | Sharpest price cliff | **Standard $18 to Professional $499/** | | Best alternative if too expensive | Contact-based tools like Mailchimp or MailerLite for small lists | | Pricing verified | Official Brevo pricing and help pages | ![Brevo homepage, first screen](https://saascrmreview.com/wp-content/uploads/2026/11/brevo-pricing-brevo-home-hero.webp) **What this means:** Brevo is genuinely inexpensive at the entry tier, but the entry price is not the budget number. The real decision sits between Standard and Professional, and the add-on stack is where finance gets surprised. ### How I checked this pricing I built this guide from Brevo\u2019s official pricing page, the help-center pricing and add-on articles, the Free plan limits page, and the Brevo Terms. Every number here traces to an official Brevo source or a clearly labeled third-party pricing matrix. Brevo restructured its plans in October 2025. If another guide still shows a \u201cBusiness\u201d plan, it predates that change and is stale. ## The Advertised Price vs the Real Price Brevo\u2019s plan cards advertise clean starting prices. The real invoice depen",
+      "verified_claims": [],
+      "unverified_claims": [],
+      "failure_reason": null
+    },
+    {
+      "title": "What Causes a Rainbow? | NESDIS | National Environmental Satellite, Data, and Information Service",
+      "url": "https://www.nesdis.noaa.gov/about/k-12-education/optical-phenomena/what-causes-rainbow",
+      "retrieval_date": "December 12, 2026",
+      "verified": true,
+      "content_extraction_success": true,
+      "http_status": 200,
+      "evidence_excerpt": "A rainbow is caused by sunlight and atmospheric conditions. Light enters a water droplet, slowing down and bending as it goes from air to denser water. The light reflects off the inside of the droplet, separating into its component wavelengths--or co",
+      "cleaned_text": "What Causes a Rainbow? | NESDIS | National Environmental Satellite, Data, and Information Service A rainbow is caused by sunlight and atmospheric conditions. Light enters a water droplet, slowing down and bending as it goes from air to denser water. The light reflects off the inside of the droplet, separating into its component wavelengths--or colors. When light exits the droplet, it makes a rainbow. ## The Short Answer > A rainbow is caused by sunlight and atmospheric conditions. Light enters a water droplet, slowing down and bending as it goes from air to denser water. The light reflects off the inside of the droplet, separating into its component wavelengths--or colors. When light exits the droplet, it makes a rainbow. ![Image of a rainbow seen in the sky over land.](https://www.nesdis.noaa.gov/s3/styles/webp/s3/2025-09/rainbow-partial-16x9.png.webp?itok=b6L4Fv0Y) Rainbow at Suuroy, Faroese Islands. Photo by Erik Christensen, Creative Commons Attribution-Share Alike 3.0 . A rainbow isn\u2019t really a \u201cthing\u201d and it doesn\u2019t exist in a particular \u201cplace.\u201d It is an optical phenomenon that appears when sunlight and atmospheric conditions are just right\u2014and the viewer\u2019s position is just right to see it. ![Drawing of a person outside looking at a rainbow.](https://www.nesdis.noaa.gov/s3/styles/webp/s3/2025-09/rainbow-drawing.png.webp?itok=h0--CaLh) Credit: NOAA/JPL-Caltech A rainbow requires water droplets to be floating in the air. That\u2019s why we see them right after it rains. The Sun must be behind you and the clouds cleared away from the Sun for the rainbow to appear. ## Why Is a Rainbow a Bow\u2014or Arc? A full rainbow is actually a complete circle, but from the ground we see only part of it. From an airplane, in the right conditions, one can see an entire circular rainbow. ![A rainbow seen in the sky from a plane, it's completely circular.](https://www.nesdis.noaa.gov/s3/styles/webp/s3/2025-09/Circular-rainbow-plane-16x9.png.webp?itok=98EvYr-e) From a flying plane, you might see a full-circle rainbow. Credit: NOAA. ## What Happens in the Water Droplets? The sunlight shines on a water droplet. As the light passes into the droplet, the light bends, or refracts, a little, because light travels slower in water than in air (because water is denser). Then the light bounces off the back of the water droplet and goes back the way it came, bending again as it speeds up when it exits the water droplet. ![Drawing of a rain droplet with light passing through it creating a prism.](https://www.nesdis.noaa.gov/s3/styles/webp/s3/2025-09/water-drop-prism-16x9.png.webp?itok=iRMjVByG) Light enters a water droplet, bending as it slows down a bit going from air to denser water. The light reflects off the inside of the droplet, separating into its component wavelengths\u2014or colors. When it exits the droplet, it makes a rainbow. Credit: NOAA/JPL-Caltech ## Why the Colors? Sunlight is made up of many wavelengths\u2014or colors\u2014of light. Some of those wavelengths get bent more than ot",
+      "verified_claims": [],
+      "unverified_claims": [],
+      "failure_reason": null
+    },
+    {
+      "title": "Beacons vs Linktree (2026): Prices, Fees & Which to Pick | Liink",
+      "url": "https://liink.is/blog/beacons-vs-linktree",
+      "retrieval_date": "December 12, 2026",
+      "verified": true,
+      "content_extraction_success": true,
+      "http_status": 200,
+      "evidence_excerpt": "Beacons vs Linktree, checked December 10, 2026: every plan price, the 9% Beacons fee vs Linktree Pro, free-plan limits, ads, Instagram DMs and a verdict.",
+      "cleaned_text": "Beacons vs Linktree (2026): Prices, Fees & Which to Pick | Liink Beacons vs Linktree, checked December 10, 2026: every plan price, the 9% Beacons fee vs Linktree Pro, free-plan limits, ads, Instagram DMs and a verdict. [![Image 1: Liink](https://liink.is/assets/logos/liink_logo_black_full.svg)![Image 2: Liink](https://liink.is/assets/logos/liink-is_icon_logo_transparent.svg)](https://liink.is/) [Explore](https://liink.is/explore)[Features](https://liink.is/#features)[Pricing](https://liink.is/#pricing)[FAQ](https://liink.is/#faq)Log in Sign up ## Table of Contents * Beacons vs Linktree at a glance * What each product is designed to do * Free and paid tiers: compare the usable workflow * Selling and monetization fees * Email, analytics, and page maintenance * A safe migration checklist * Where Liink fits\u2014and where it does not * Frequently asked questions * Official sources checked * Compare one focused visual-profile option ### Share this article Table of Contents Liink Blog/Beacons vs Linktree: Which Link-in-Bio Tool Fits You? \u2190 Liink Blog # Beacons vs Linktree: Which Link-in-Bio Tool Fits You? ![Image 3: Beacons vs Linktree: Which Link-in-Bio Tool Fits You? \u2014 Liink guide](https://liink.is/blog/banners/beacons-vs-linktree.webp) Choose Linktree when you want [a familiar, dedicated link hub](https://liink.is/blog/best-link-in-bio-tools) with a broad publishing and creator-feature catalog. Choose Beacons when the link page must sit inside a wider creator-business workspace for email, media kits, selling, affiliate links, and automation. Neither is universally better: the right answer depends on the workflow you will actually maintain. This comparison is published by Liink and is not independent. Liink is unaffiliated with Beacons and Linktree. Product pages and help documentation were checked August 5, 2026; features, prices, fees, currencies, limits, and regional availability can change, so verify the current checkout before moving a revenue-producing page. * * * ## Beacons vs Linktree at a glance | Decision area | Linktree | Beacons | | --- | --- | --- | | Core product shape | Dedicated link hub plus publishing, audience, analytics, and commerce tools | Creator-business suite with link page, store, email, media kit, affiliates, and automation | | Free starting point | Free profile with unlimited links, embeds, essential analytics, and QR code | Free customizable link page, media kit, selling, limited email sends, and real-time analytics | | Audience workflow | Subscriber collection plus plan-specific audience integrations | Audience manager, link-page signup forms, email sends, and automations | | Digital-product fee baseline | Official help lists 12% on Free, 9% on Starter/Pro, and 0% on Premium, before processing | Official pricing lists 9% on Free/Creator and 0% on Creator Plus/Max, before processing | | Best evaluation method | Test the exact profile and creator features you need | List the suite modules you will really use and model total fee",
+      "verified_claims": [],
+      "unverified_claims": [],
+      "failure_reason": null
+    }
+  ],
+  "blogger": {
+    "post_id": "1104011894118768531",
+    "post_url": "https://digitaltoolkitguide.blogspot.com/",
+    "is_draft": true
+  },
+  "next_action": "Inspect generated Blogger draft in Blogger Dashboard before approving for live publication.",
+  "stages": [
+    {
+      "stage": "Validation",
+      "status": "SUCCESS",
+      "duration_seconds": 0.0,
+      "details": "Environment and configuration validated successfully."
+    },
+    {
+      "stage": "Topic Discovery",
+      "status": "SUCCESS",
+      "duration_seconds": 0.0,
+      "details": "Selected 'How Rainbows Form' from live search opportunities. Selected from the prepared evergreen topic queue. Autonomous discovery is deferred until the queue is exhausted."
+    },
+    {
+      "stage": "Topic Selection",
+      "status": "SUCCESS",
+      "duration_seconds": 0.0,
+      "details": "Selected topic 'How Rainbows Form' (Priority 1) [Repository state active]. Selected from the prepared evergreen topic queue. Autonomous discovery is deferred until the queue is exhausted."
+    },
+    {
+      "stage": "Research",
+      "status": "SUCCESS",
+      "duration_seconds": 5.15,
+      "details": "[LIVE HTTP VERIFICATION] Verified 7 sources."
+    },
+    {
+      "stage": "Article Generation",
+      "status": "SUCCESS",
+      "duration_seconds": 5.62,
+      "details": "Generated draft 'How Rainbows Form: The Science Behind Nature\u2019s Colorful Arcs' (1143 words, Live groq (openai/gpt-oss-120b))."
+    },
+    {
+      "stage": "Screenshot Capture",
+      "status": "SKIPPED",
+      "duration_seconds": 0.0,
+      "details": "No trusted screenshot target is configured; no synthetic interface image will be embedded."
+    },
+    {
+      "stage": "Quality Gate",
+      "status": "SUCCESS",
+      "duration_seconds": 0.01,
+      "details": "Passed all 10 quality criteria (Plain English & Safety verified)."
+    },
+    {
+      "stage": "Featured Image",
+      "status": "SUCCESS",
+      "duration_seconds": 3.25,
+      "details": "Generated and hosted: https://cdn.jsdelivr.net/gh/lubinda2003/Blogger@main/assets/covers/rainbow-formation-ea1543aa23.webp"
+    },
+    {
+      "stage": "Final HTML Validation",
+      "status": "SUCCESS",
+      "duration_seconds": 0.0,
+      "details": "Completed Blogger HTML passed structure, image, link, and safety checks."
+    },
+    {
+      "stage": "Blogger Publication",
+      "status": "SUCCESS",
+      "duration_seconds": 9.34,
+      "details": "Created Blogger Draft post (ID: 1104011894118768531)"
+    },
+    {
+      "stage": "State Persistence",
+      "status": "SUCCESS",
+      "duration_seconds": 0.0,
+      "details": "Topic 'rainbow-formation' recorded in data/processed_topics.json for repository persistence."
+    }
+  ]
+}
