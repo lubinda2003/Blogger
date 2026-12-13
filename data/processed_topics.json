@@ -718,25 +718,41 @@
         ],
         "word_count": 1106
       }
+    },
+    {
+      "topic_id": "ice-floating",
+      "topic_title": "Why Ice Floats on Water: The Molecular Trick Behind a Everyday Wonder",
+      "fingerprint": "2820d187fd51da52",
+      "post_id": "1531699998290782112",
+      "post_url": "https://digitaltoolkitguide.blogspot.com/",
+      "mode": "draft",
+      "status": "COMPLETED",
+      "timestamp": "2026-12-13T23:52:05.735887+00:00",
+      "metadata": {
+        "labels": [
+          "Everyday Science"
+        ],
+        "word_count": 887
+      }
     }
   ],
-  "last_updated": "2026-12-13T00:12:33.900266+00:00",
-  "total_runs": 43,
+  "last_updated": "2026-12-13T23:52:05.735909+00:00",
+  "total_runs": 44,
   "failed_attempts": {
-    "freelance-portfolio": 1,
-    "digital-study-notes": 3,
-    "10-ai-workflow-automation-tools-worth-evaluating-in-2026": 1,
-    "weekly-work-plan": 2,
-    "20-of-the-best-online-tools-for-freelancers-jimdo": 3,
-    "25-productivity-tools-for-freelancers-and-small-businesses": 1,
-    "10-best-payment-processing-solutions-for-small-business-2026": 2,
-    "evaluate-online-sources": 1,
-    "15-ai-tips-and-workflows-i-wish-i-knew-sooner-from-400-pms-and-founders": 1,
     "25-payment-tools-for-small-businesses-freelancers-and-startups": 4,
+    "claude-code-web-prototyping": 1,
+    "weekly-work-plan": 2,
     "organize-digital-files": 3,
-    "canva-brand-kit-design-walkthrough": 2,
-    "best-e-commerce-software-for-small-business-novo": 1,
     "best-free-invoicing-tools-freelancers": 2,
-    "claude-code-web-prototyping": 1
+    "20-of-the-best-online-tools-for-freelancers-jimdo": 3,
+    "best-e-commerce-software-for-small-business-novo": 1,
+    "10-best-payment-processing-solutions-for-small-business-2026": 2,
+    "freelance-portfolio": 1,
+    "10-ai-workflow-automation-tools-worth-evaluating-in-2026": 1,
+    "evaluate-online-sources": 1,
+    "25-productivity-tools-for-freelancers-and-small-businesses": 1,
+    "15-ai-tips-and-workflows-i-wish-i-knew-sooner-from-400-pms-and-founders": 1,
+    "digital-study-notes": 3,
+    "canva-brand-kit-design-walkthrough": 2
   }
 }
