@@ -734,25 +734,41 @@
         ],
         "word_count": 887
       }
+    },
+    {
+      "topic_id": "sound-echoes",
+      "topic_title": "Why You Hear an Echo—and How It Happens",
+      "fingerprint": "65c5603310c65c9a",
+      "post_id": "6106010340591896190",
+      "post_url": "https://digitaltoolkitguide.blogspot.com/",
+      "mode": "draft",
+      "status": "COMPLETED",
+      "timestamp": "2026-12-15T05:16:11.729837+00:00",
+      "metadata": {
+        "labels": [
+          "Everyday Science"
+        ],
+        "word_count": 1065
+      }
     }
   ],
-  "last_updated": "2026-12-13T23:52:05.735909+00:00",
-  "total_runs": 44,
+  "last_updated": "2026-12-15T05:16:11.729864+00:00",
+  "total_runs": 45,
   "failed_attempts": {
-    "25-payment-tools-for-small-businesses-freelancers-and-startups": 4,
-    "claude-code-web-prototyping": 1,
-    "weekly-work-plan": 2,
     "organize-digital-files": 3,
-    "best-free-invoicing-tools-freelancers": 2,
+    "weekly-work-plan": 2,
     "20-of-the-best-online-tools-for-freelancers-jimdo": 3,
+    "digital-study-notes": 3,
+    "10-ai-workflow-automation-tools-worth-evaluating-in-2026": 1,
     "best-e-commerce-software-for-small-business-novo": 1,
     "10-best-payment-processing-solutions-for-small-business-2026": 2,
-    "freelance-portfolio": 1,
-    "10-ai-workflow-automation-tools-worth-evaluating-in-2026": 1,
+    "25-payment-tools-for-small-businesses-freelancers-and-startups": 4,
+    "claude-code-web-prototyping": 1,
     "evaluate-online-sources": 1,
-    "25-productivity-tools-for-freelancers-and-small-businesses": 1,
     "15-ai-tips-and-workflows-i-wish-i-knew-sooner-from-400-pms-and-founders": 1,
-    "digital-study-notes": 3,
-    "canva-brand-kit-design-walkthrough": 2
+    "canva-brand-kit-design-walkthrough": 2,
+    "25-productivity-tools-for-freelancers-and-small-businesses": 1,
+    "freelance-portfolio": 1,
+    "best-free-invoicing-tools-freelancers": 2
   }
 }
