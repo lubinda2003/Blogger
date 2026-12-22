@@ -862,25 +862,41 @@
         ],
         "word_count": 903
       }
+    },
+    {
+      "topic_id": "mountain-formation",
+      "topic_title": "How Mountains Form: A Beginner’s Guide to Earth’s Rising Giants",
+      "fingerprint": "1c1b0910cc525336",
+      "post_id": "1188508550078395789",
+      "post_url": "https://digitaltoolkitguide.blogspot.com/",
+      "mode": "draft",
+      "status": "COMPLETED",
+      "timestamp": "2026-12-22T15:56:03.728589+00:00",
+      "metadata": {
+        "labels": [
+          "Earth And Our World"
+        ],
+        "word_count": 1077
+      }
     }
   ],
-  "last_updated": "2026-12-21T17:58:06.391861+00:00",
-  "total_runs": 52,
+  "last_updated": "2026-12-22T15:56:03.728619+00:00",
+  "total_runs": 53,
   "failed_attempts": {
-    "digital-study-notes": 3,
-    "15-ai-tips-and-workflows-i-wish-i-knew-sooner-from-400-pms-and-founders": 1,
-    "weekly-work-plan": 2,
-    "best-free-invoicing-tools-freelancers": 2,
-    "25-productivity-tools-for-freelancers-and-small-businesses": 1,
-    "best-e-commerce-software-for-small-business-novo": 1,
     "canva-brand-kit-design-walkthrough": 2,
-    "10-ai-workflow-automation-tools-worth-evaluating-in-2026": 1,
-    "freelance-portfolio": 1,
-    "evaluate-online-sources": 1,
-    "claude-code-web-prototyping": 1,
-    "10-best-payment-processing-solutions-for-small-business-2026": 2,
-    "25-payment-tools-for-small-businesses-freelancers-and-startups": 4,
+    "weekly-work-plan": 2,
+    "organize-digital-files": 3,
     "20-of-the-best-online-tools-for-freelancers-jimdo": 3,
-    "organize-digital-files": 3
+    "best-free-invoicing-tools-freelancers": 2,
+    "freelance-portfolio": 1,
+    "10-ai-workflow-automation-tools-worth-evaluating-in-2026": 1,
+    "digital-study-notes": 3,
+    "25-productivity-tools-for-freelancers-and-small-businesses": 1,
+    "10-best-payment-processing-solutions-for-small-business-2026": 2,
+    "15-ai-tips-and-workflows-i-wish-i-knew-sooner-from-400-pms-and-founders": 1,
+    "best-e-commerce-software-for-small-business-novo": 1,
+    "evaluate-online-sources": 1,
+    "25-payment-tools-for-small-businesses-freelancers-and-startups": 4,
+    "claude-code-web-prototyping": 1
   }
 }
