@@ -894,25 +894,42 @@
         ],
         "word_count": 970
       }
+    },
+    {
+      "topic_id": "thunder-lightning",
+      "topic_title": "Why We See Lightning Before Hearing Thunder: The Science Behind the Flash and the Boom",
+      "fingerprint": "cf5ccf79bfd891a4",
+      "post_id": "8209587799867962413",
+      "post_url": "https://digitaltoolkitguide.blogspot.com/",
+      "mode": "draft",
+      "status": "COMPLETED",
+      "timestamp": "2026-12-24T15:44:44.006723+00:00",
+      "metadata": {
+        "labels": [
+          "Earth And Our World",
+          "Weather"
+        ],
+        "word_count": 912
+      }
     }
   ],
-  "last_updated": "2026-12-23T15:50:38.796183+00:00",
-  "total_runs": 54,
+  "last_updated": "2026-12-24T15:44:44.006743+00:00",
+  "total_runs": 55,
   "failed_attempts": {
     "digital-study-notes": 3,
-    "weekly-work-plan": 2,
-    "15-ai-tips-and-workflows-i-wish-i-knew-sooner-from-400-pms-and-founders": 1,
-    "25-payment-tools-for-small-businesses-freelancers-and-startups": 4,
-    "freelance-portfolio": 1,
-    "20-of-the-best-online-tools-for-freelancers-jimdo": 3,
-    "best-free-invoicing-tools-freelancers": 2,
-    "canva-brand-kit-design-walkthrough": 2,
-    "10-ai-workflow-automation-tools-worth-evaluating-in-2026": 1,
     "organize-digital-files": 3,
     "10-best-payment-processing-solutions-for-small-business-2026": 2,
     "evaluate-online-sources": 1,
+    "weekly-work-plan": 2,
+    "10-ai-workflow-automation-tools-worth-evaluating-in-2026": 1,
+    "canva-brand-kit-design-walkthrough": 2,
     "25-productivity-tools-for-freelancers-and-small-businesses": 1,
+    "best-free-invoicing-tools-freelancers": 2,
+    "25-payment-tools-for-small-businesses-freelancers-and-startups": 4,
+    "15-ai-tips-and-workflows-i-wish-i-knew-sooner-from-400-pms-and-founders": 1,
+    "best-e-commerce-software-for-small-business-novo": 1,
     "claude-code-web-prototyping": 1,
-    "best-e-commerce-software-for-small-business-novo": 1
+    "20-of-the-best-online-tools-for-freelancers-jimdo": 3,
+    "freelance-portfolio": 1
   }
 }
