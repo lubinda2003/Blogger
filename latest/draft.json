@@ -1,0 +1,53 @@
+{
+  "topic_id": "moon-phases",
+  "title": "Why the Moon Appears to Change Shape: A Beginner’s Guide to Lunar Phases",
+  "meta_description": "Learn why the Moon seems to change shape each month, how lunar phases work, and what the Sun, Earth, and Moon’s orbit have to do with the familiar…",
+  "labels": [
+    "Space and the Universe"
+  ],
+  "html_content": "<h2>Quick answer</h2><div class=\"quick-answer\"><p>The Moon never actually changes its shape. Half of the Moon is always illuminated by the Sun; as the Moon orbits Earth, our viewing angle changes, so we see different fractions of that lit half. Those changing fractions are the lunar phases.</p></div>\n\n<h2>What we see in the night sky</h2>\n<p>When you look up over the course of a month you will notice the Moon turning from a thin sliver to a bright disc and back again. This pattern repeats roughly every 29.5 days and is called the <strong>synodic month</strong>. The visual change is not a physical reshaping of the Moon – it is a matter of geometry.</p>\n\n<h2>The Sun’s constant illumination</h2>\n<p>Like Earth, the Moon is a sphere that reflects sunlight. The Sun always lights exactly one half of the Moon, the side that faces the Sun. This half‑lit portion never moves relative to the Sun; it is the same “day side” of the Moon every night. The other half remains in shadow, just as we have night on Earth.</p>\n\n<h2>Orbit and viewing angle</h2>\n<p>The Moon travels around Earth in an almost circular orbit that takes about 27.3 days to complete (the <em>sidereal month</em>). Because Earth is also moving around the Sun, the Moon must travel a little farther to return to the same position relative to the Sun, giving the longer 29.5‑day <em>synodic month</em>. As the Moon moves, the angle between the Sun, Moon, and an observer on Earth changes. That angle determines how much of the Sun‑lit half is visible.</p>\n\n<h3>Elongation and the illuminated fraction</h3>\n<p>Astronomers call the Sun‑Moon‑Earth angle the <strong>elongation</strong> (ε). The fraction of the Moon’s disc that appears illuminated (f) can be expressed as:</p>\n<pre>f = (1 - cos ε) / 2</pre>\n<p>When ε is 0° (New Moon) the formula gives f = 0, meaning we see none of the lit side. At 90° (the quarter phases) f = 0.5, so half the disc is bright. At 180° (Full Moon) f = 1, and the entire lit half faces us.</p>\n\n<h2>The eight classic phases</h2>\n<p>Because the Moon’s orbit is regular, the illuminated fraction progresses through a predictable sequence. The most common way to describe the cycle is with eight named phases:</p>\n<ol class=\"steps\">\n  <li><strong>New Moon</strong>: The Moon sits between Earth and the Sun; the lit side faces away, so the Moon is invisible.</li>\n  <li><strong>Waxing Crescent</strong>: A thin sliver of the lit side becomes visible on the right side (for observers in the Northern Hemisphere).</li>\n  <li><strong>First Quarter</strong>: Exactly half the disc is illuminated; the right half shines.</li>\n  <li><strong>Waxing Gibbous</strong>: More than half is lit, growing toward full.</li>\n  <li><strong>Full Moon</strong>: Earth is between Sun and Moon; the entire lit half faces us.</li>\n  <li><strong>Waning Gibbous</strong>: The illuminated portion begins to shrink.</li>\n  <li><strong>Last (Third) Quarter</strong>: The left half is illuminated.</li>\n  <li><strong>Waning Crescent</strong>: Only a thin sliver remains before the cycle restarts.</li>\n</ol>\n<p>Each phase lasts about 3.7 days on average, though the exact timing varies because the Moon’s orbit is slightly elliptical.</p>\n\n<h2>Why Earth’s shadow is not the cause</h2>\n<p>A common misconception is that the Moon’s phases are caused by Earth’s shadow. In reality, Earth’s shadow only plays a role during a lunar eclipse, which occurs when the full Moon happens to pass through that shadow. Because the Moon’s orbital plane is tilted about 5° relative to Earth’s orbital plane, the shadow usually misses the Moon, so eclipses are rare.</p>\n\n<h2>Additional factors that add nuance</h2>\n<p>While the basic geometry explains the bulk of what we see, a few subtler effects can modify the appearance:</p>\n<ul>\n  <li><strong>Libration</strong>: The Moon wobbles slightly in its orbit, letting us peek a few degrees beyond the average edge over the course of a month.</li>\n  <li><strong>Distance variation</strong>: At perigee the Moon appears about 14% larger (a “supermoon”), while at apogee it looks smaller.</li>\n  <li><strong>Atmospheric scattering</strong>: When the Moon is low on the horizon, Earth’s atmosphere scatters shorter‑wavelength light, giving the Moon a reddish hue.</li>\n</ul>\n<p>These details do not change the fundamental fact: the Moon’s shape stays the same; only the visible portion of its sunlit half changes.</p>\n\n<h2>How to observe the cycle yourself</h2>\n<p>Tracking the Moon is a simple, rewarding experiment. Here’s a quick guide:</p>\n<ol class=\"steps\">\n  <li><strong>Pick a start night.</strong> On a clear evening, note the Moon’s appearance and the date.</li>\n  <li><strong>Record daily.</strong> Each night, look at the Moon at roughly the same time and sketch or photograph its shape.</li>\n  <li><strong>Mark the phase.</strong> Use the eight‑phase list above to label each observation.</li>\n  <li><strong>Notice the timing.</strong> After about 29–30 days you should see the same shape reappear, confirming the synodic month.</li>\n</ol>\n<p>Tip: A simple “Moon journal” can be a fun family activity and helps internalise the geometry.</p>\n\n<h2>Frequently asked questions</h2>\n<p><strong>Q: Does the Moon ever really change shape?</strong><br> A: No. The Moon is a solid sphere; its overall shape does not change on monthly timescales.</p>\n<p><strong>Q: Why do we only ever see one side of the Moon?</strong><br> A: The Moon rotates on its axis once per orbit (a 27.3‑day period), keeping the same face toward Earth – a phenomenon called tidal locking.</p>\n<p><strong>Q: Can the Moon’s phases affect tides?</strong><br> A: Yes. The alignment of the Sun, Earth, and Moon during new and full moons produces stronger tidal forces, known as spring tides.</p>\n\n<h2>Putting it all together</h2>\n<p>In short, the Moon’s “changing shape” is a visual illusion created by the interplay of three simple facts:</p>\n<ol>\n  <li>The Sun always lights exactly half of the Moon.</li>\n  <li>The Moon orbits Earth roughly once a month.</li>\n  <li>Our viewpoint on Earth changes as the Moon moves, revealing different portions of the lit half.</li>\n</ol>\n<p>Understanding this geometry turns a nightly curiosity into a clear, predictable pattern – and it reminds us that even the most familiar sky objects follow elegant, measurable rules.</p>\n\n<div class=\"article-sources\" style=\"margin-top:32px; padding:16px 20px; background:#f8fafc; border-top:2px solid #e2e8f0; border-radius:6px;\">\n  <h3 style=\"font-size:1.1rem; margin-top:0; margin-bottom:12px; color:#1e293b;\">Sources &amp; References</h3>\n  <ul style=\"margin-bottom:0; padding-left:20px;\">\n  <li><a href=\"https://comp4020-agentic-coding-studio.github.io/comp4020-ass1-leahylin/\" target=\"_blank\" rel=\"noopener noreferrer\">comp4020-agentic-coding-studio.github.io</a></li>\n  <li><a href=\"https://explainertools.com/originals/moon-phases/\" target=\"_blank\" rel=\"noopener noreferrer\">explainertools.com</a></li>\n  <li><a href=\"https://geographyworlds.com/blog/why-does-the-moon-change-shape\" target=\"_blank\" rel=\"noopener noreferrer\">geographyworlds.com</a></li>\n  </ul>\n</div>",
+  "summary": "Readers will learn that the Moon never changes shape; its phases are caused by geometry of Sun, Earth, and Moon. The guide explains the synodic month, the eight phases, common misconceptions, and how to observe the cycle.",
+  "sources_used": [
+    {
+      "title": "comp4020-agentic-coding-studio.github.io",
+      "url": "https://comp4020-agentic-coding-studio.github.io/comp4020-ass1-leahylin/"
+    },
+    {
+      "title": "explainertools.com",
+      "url": "https://explainertools.com/originals/moon-phases/"
+    },
+    {
+      "title": "geographyworlds.com",
+      "url": "https://geographyworlds.com/blog/why-does-the-moon-change-shape"
+    }
+  ],
+  "primary_intent": "Explanation",
+  "word_count": 981,
+  "last_checked_date": "2026-12-26",
+  "is_dry_run_fixture": false,
+  "affiliate_disclosure_required": false,
+  "screenshot_needed": false,
+  "screenshot_url": "",
+  "screenshot_caption": "",
+  "screenshot_alt_text": "",
+  "suggested_slug": "why-moon-appears-to-change-shape",
+  "featured_image_brief": {
+    "description": "An illustration showing the Earth at the center, the Sun on the left, and the Moon at four positions around Earth (new, first quarter, full, last quarter) with the illuminated half shaded, highlighting the changing visible fraction.",
+    "alt_text": "Diagram of Earth, Sun, and Moon positions illustrating lunar phases",
+    "aspect_ratio": "16:9",
+    "note": "Editorial design specification for the local branded featured-cover renderer; no image API is called."
+  },
+  "visual_plan": [
+    {
+      "prompt": "A clean, labeled diagram of the Earth‑Sun‑Moon system showing the four primary lunar phases (new, first quarter, full, last quarter) with arrows indicating the Moon's orbit and the illuminated half of the Moon shaded in yellow.",
+      "alt_text": "Diagram of lunar geometry for the four main phases",
+      "caption": "How the Moon’s position relative to Earth and the Sun creates the familiar phases.",
+      "section_heading": "The eight classic phases"
+    }
+  ],
+  "actual_provider": "groq",
+  "actual_model": "openai/gpt-oss-120b",
+  "category": "Space and the Universe",
+  "spreadsheet_examples": [],
+  "content_type": ""
+}

@@ -1,0 +1,222 @@
+{
+  "run_id": "run-20261226-145620-878d06",
+  "overall_status": "SUCCESS",
+  "timestamp": "2026-12-26T14:56:38.269128+00:00",
+  "total_duration_seconds": 17.61,
+  "dry_run": false,
+  "publish_mode": "draft",
+  "selected_topic_id": "moon-phases",
+  "selected_topic": "Why the Moon Appears to Change Shape",
+  "qa": {
+    "passed": true,
+    "failures": [],
+    "warnings": [
+      "SEO title advisory: title is 72 characters; aim for a concise, descriptive title around 30\u201365 characters."
+    ],
+    "metrics": {
+      "word_count": 981,
+      "sources_count": 3,
+      "labels_count": 1,
+      "seo_title_characters": 72,
+      "seo_description_characters": 147,
+      "screenshot_captured": false,
+      "has_public_screenshot": false,
+      "content_type": "unspecified",
+      "content_type_list_items": 0,
+      "content_type_table_rows": 0
+    }
+  },
+  "metrics": {
+    "source_count": 7,
+    "screenshot_captured": false,
+    "visual_assets": {
+      "genuine_screenshots": "0 captured/hosted; 0 attempted",
+      "mermaid_diagrams": "0 hosted; 0 rendered",
+      "supporting_illustrations": "1 hosted; 1 generated",
+      "featured_image": "hosted",
+      "responsive_previews": "captured"
+    }
+  },
+  "accessibility": {
+    "available": true,
+    "target": "article-body fragment in an isolated browser document; Blogger theme/page-shell checks are excluded",
+    "violations": [],
+    "passes": 22,
+    "incomplete": 0,
+    "error": null,
+    "excluded_rules": [
+      "document-title",
+      "html-has-lang",
+      "landmark-one-main",
+      "page-has-heading-one",
+      "region"
+    ]
+  },
+  "research_sources": [
+    {
+      "title": "Why does the Moon change shape?",
+      "url": "https://comp4020-agentic-coding-studio.github.io/comp4020-ass1-leahylin/",
+      "retrieval_date": "December 26, 2026",
+      "verified": true,
+      "content_extraction_success": true,
+      "http_status": 200,
+      "evidence_excerpt": "Why does the Moon change shape?",
+      "cleaned_text": "Why does the Moon change shape? Why does the Moon change shape? # Why does the Moon change shape? It doesn't. The Moon is a sphere, and exactly half of it is always lit by the Sun \u2014 the same as any ball sitting in sunlight. What actually changes is how much of that permanently-lit half happens to face Earth, and that depends only on where the Moon is in its orbit. Move the Moon below and watch both views change together. ## The truth: looking down on the orbit ## What you actually see from Earth ## The takeaway Here's the whole trick, now that you've dragged the slider through a full cycle: the Moon is a plain sphere, exactly half of it lit by the Sun at all times, and that half never moves relative to the Sun. The only thing that ever changes is the angle you're viewing it from as it orbits Earth \u2014 which is why \"New Moon\" is just the dark half facing you, and \"Full Moon\" is just the lit half facing you. Nothing about the Moon changed. You did.",
+      "verified_claims": [],
+      "unverified_claims": [],
+      "failure_reason": null
+    },
+    {
+      "title": "Why does the Moon change shape? | ExplainerTools",
+      "url": "https://explainertools.com/originals/moon-phases/",
+      "retrieval_date": "December 26, 2026",
+      "verified": true,
+      "content_extraction_success": true,
+      "http_status": 200,
+      "evidence_excerpt": "Move the Moon around Earth and watch sunlight reveal the phase, the lit fraction and a full 29.5-day cycle without invoking Earth's shadow.",
+      "cleaned_text": "Why does the Moon change shape? | ExplainerTools Move the Moon around Earth and watch sunlight reveal the phase, the lit fraction and a full 29.5-day cycle without invoking Earth's shadow. [Skip to the interactive](#tool) [ExplainerTools](/) [Watch the 35-second film](/videos/moon-phases/) Space \u00b7 interactive # Why does the Moon change shape? Model \u00b7 circular orbit, not to scale Sunlight always lights half the Moon. Move it around Earth to change how much of that half faces you. ## 1 See The Moon does not change shape. From Earth, we see a changing share of the half that sunlight always illuminates. ## 2 Change ## 3 Understand [Watch the 35-second film](/videos/moon-phases/) Model notes and sources **Phase model.** Elongation \u03b5 is the angle between the Sun and Moon as seen from Earth. The illuminated fraction visible from Earth is *f* = (1 \u2212 cos \u03b5) / 2: 0 at new Moon, 0.5 at either quarter and 1 at full Moon. The terminator is rendered from that geometry over a real lunar texture. **Time.** The phase cycle is the synodic month, 29.53 days from new Moon to new Moon. The tool maps one circular orbit to 29.5 days. The Moon's sidereal orbit is shorter, about 27.3 days, because Earth also moves around the Sun. **Earth's shadow.** The shadow cone is drawn pointing directly away from the Sun. Ordinary phases are not caused by that shadow. A lunar eclipse happens only when the full Moon also crosses the shadow; the Moon's orbit is tilted about 5\u00b0, so that does not happen every month. **Not modeled.** Elliptical orbits, libration, the 5\u00b0 orbital tilt except for the shadow note, changing distance and size, Earthshine, surface relief in the terminator and the Sun's finite angular size. The landscape and Earth are AI-generated illustrations; the Moon texture is derived from NASA LRO imagery and the phase shading and numbers come from the model. Sources: [NASA, Moon Phases](https://science.nasa.gov/moon/moon-phases/); [NASA, Eclipses and the Moon](https://science.nasa.gov/moon/eclipses/); [NASA Scientific Visualization Studio, Moon Phase and Libration](https://svs.gsfc.nasa.gov/4955/). An ExplainerTools Original. Lunar texture: NASA LRO. Learn more ## Learn more about the Moon Phases explain why the Moon is full. A full Moon also rises at dusk, low in the sky. There its light crosses the most air and can look orange. * Topic guide[Why can the Hunter\u2019s Moon look orange as it rises?](/topics/hunters-moon/)Why a rising full Moon can look orange, what the name means, and the dated 2026 full-phase time.Read the guide * ![](/previews/moon.png) Interactive article[Moon](/explainers/moon/)A long illustrated essay connecting phases, orbits, tides and eclipses.by [Bartosz Ciechanowski](/creators/bartosz-ciechanowski/) * ![](/media/shorts/2026-10-13/heroes/moon-phases.webp) Journal[Why does the Moon change shape?](/blog/why-does-the-moon-change-shape/)The Moon does not change shape. Sunlight always lights half of it; what changes is how much of that bright half faces Ea",
+      "verified_claims": [],
+      "unverified_claims": [],
+      "failure_reason": null
+    },
+    {
+      "title": "Why does the Moon appear to change shape during a month? | Britannica",
+      "url": "https://www.britannica.com/place/Why-does-the-Moon-appear-to-change-shape-during-a-month",
+      "retrieval_date": "December 26, 2026",
+      "verified": true,
+      "content_extraction_success": true,
+      "http_status": 403,
+      "evidence_excerpt": "Britannica Sources used in this answer\n\n# Why does the Moon appear to change shape during a month?\n\nCreated from Britannica articles\n\n[using AI](https://www.britannica.com/about-britannica-ai). AI can make mistakes, so verify using Britannica article",
+      "cleaned_text": "Why does the Moon appear to change shape during a month? | Britannica Britannica Sources used in this answer # Why does the Moon appear to change shape during a month? Created from Britannica articles [using AI](https://www.britannica.com/about-britannica-ai). AI can make mistakes, so verify using Britannica articles.![near and far sides of Earth's Moon](https://cdn.britannica.com/24/151224-050-E79BBF39/side-Earth-Moon-spacecraft-way-Jupiter-Galileo.jpg?w=400&h=300&c=crop) [Moon](https://cdn.britannica.com/24/151224-050-E79BBF39/side-Earth-Moon-spacecraft-way-Jupiter-Galileo.jpg)(Left) Near side of Earth's Moon, photographed by the Galileo spacecraft on its way to Jupiter. (Right) Far side of the Moon with some of the near side visible (upper right), photographed by the Apollo 16 spacecraft. The Moon does not actually change its physical shape; rather, it appears to change shape due to its [orbital geometry](https://www.britannica.com/science/phase-astronomy) in relation to [Earth](https://www.britannica.com/place/Earth) and the [Sun](https://www.britannica.com/science/Sun).1 As the Moon orbits Earth, the amount of its sunlit surface visible from our perspective changes, creating what are known as [lunar phases](https://www.britannica.com/science/lunar-phases/Introduction). These varying appearances occur because:23 - **New Moon:** The Moon is positioned between Earth and the Sun, causing the side in shadow to face Earth.23 - **Full Moon:** The Moon is on the opposite side of Earth from the Sun, allowing the fully illuminated side to face Earth.23 - **Quarter and Gibbous Phases:** These occur at intermediate positions where the Moon is at varying angles relative to the Sun, resulting in different portions of the lunar disk appearing illuminated to an observer on Earth.23 This cycle of illumination repeats over the course of a [synodic month](https://www.britannica.com/science/synodic-month), which lasts approximately 29.531 days.3",
+      "verified_claims": [],
+      "unverified_claims": [],
+      "failure_reason": null
+    },
+    {
+      "title": "Why Does the Moon Change Shape? Moon Phases Explained | Geography Worlds",
+      "url": "https://geographyworlds.com/blog/why-does-the-moon-change-shape",
+      "retrieval_date": "December 26, 2026",
+      "verified": true,
+      "content_extraction_success": true,
+      "http_status": 403,
+      "evidence_excerpt": "Watch the Moon over a month and you'll see something remarkable: it grows from nothing to a thin crescent, swells to a half, fills to a glowing circle, then shrinks back to nothing. Then the cycle starts again. It happens like clockwork every 29.5 da",
+      "cleaned_text": "Why Does the Moon Change Shape? Moon Phases Explained | Geography Worlds Watch the Moon over a month and you'll see something remarkable: it grows from nothing to a thin crescent, swells to a half, fills to a glowing circle, then shrinks back to nothing. Then the cycle starts again. It happens like clockwork every 29.5 days, has happened for billions of years, and has been a source of mystery, mythology, and calendars throughout human history. So why does the Moon change shape? ## The Short Answer **The Moon doesn't actually change shape \u2014 what changes is how much of its sunlit side faces Earth.** The Sun always illuminates exactly half of the Moon (the side facing the Sun). But as the Moon orbits Earth, our viewing angle changes, so we see different fractions of the illuminated half. The \"phases\" are simply geometric: which part of the lit half of the Moon is currently visible to us. ## The Moon's Orbit The Moon orbits Earth at an average distance of about 384,000 km. One complete orbit takes about 27.3 days (called a \"sidereal month\"). However, because Earth is also orbiting the Sun, it takes about 29.5 days for the Moon to return to the same phase relative to the Sun \u2014 this is the \"synodic month\" or lunar month. The Moon's orbit is slightly elliptical, with the Moon coming as close as 357,000 km (perigee) and as far as 406,000 km (apogee). This affects apparent size \u2014 a \"supermoon\" is just a full moon near perigee, appearing about 14% larger than at apogee. ## The Eight Phases The lunar cycle is traditionally divided into eight phases: 1. **New Moon:** Moon is between Sun and Earth. The far side is illuminated, but the side facing us is dark. The Moon is essentially invisible (or visible only during a solar eclipse). 2. **Waxing Crescent:** A thin crescent appears on the right side (Northern Hemisphere view). 3. **First Quarter:** Half the Moon is illuminated (the right half from Earth). Visible in the afternoon sky. 4. **Waxing Gibbous:** More than half illuminated, growing. 5. **Full Moon:** Earth is between Sun and Moon. The entire side facing us is illuminated. Visible all night. 6. **Waning Gibbous:** More than half illuminated, decreasing. 7. **Last Quarter (Third Quarter):** Half illuminated (the left half from Earth). Visible in the morning sky. 8. **Waning Crescent:** A thin crescent on the left side, decreasing. ## Waxing and Waning \"Waxing\" means growing (illuminated portion getting larger); \"waning\" means shrinking (illuminated portion getting smaller). The cycle goes: New Moon \u2192 Waxing \u2192 Full Moon \u2192 Waning \u2192 New Moon. Each phase lasts about 3.7 days on average. A simple memory trick: in the Northern Hemisphere, the Moon waxes from right to left (lights up the right side first) and wanes from right to left (loses the right side first). The pattern is reversed in the Southern Hemisphere. ## The Misconception About Earth's Shadow A very common misconception: many people think the Moon's phases are caused by Earth's shadow falling on ",
+      "verified_claims": [],
+      "unverified_claims": [],
+      "failure_reason": null
+    },
+    {
+      "title": "Why Does the Moon Change Shape?",
+      "url": "https://seriouslyscientific.com/puzzles/why-does-the-moon-change-shape/",
+      "retrieval_date": "December 26, 2026",
+      "verified": true,
+      "content_extraction_success": true,
+      "http_status": 200,
+      "evidence_excerpt": "Over a month the Moon seems to change shape: a thin crescent, then a half, then a full bright disc, then back down to nothing.",
+      "cleaned_text": "Why Does the Moon Change Shape? Over a month the Moon seems to change shape: a thin crescent, then a half, then a full bright disc, then back down to nothing. Science Puzzle # Why Does the Moon Change Shape? Over a month the Moon seems to change shape: a thin crescent, then a half, then a full bright disc, then back down to nothing. Something is clearly changing. What actually causes the phases of the Moon? ## The Answer The Sun always lights exactly one half of the Moon, the half facing it. That never changes. What changes is our viewing angle as the Moon travels round Earth once a month. When the Moon sits between us and the Sun, its lit half points away from us and we see a dark new moon. When Earth sits between the Sun and the Moon, the whole lit half faces us: full moon. In between, we catch the lit half side on and see a half or a crescent. The Moon is not changing shape at all; we are simply seeing its sunlit side from a different direction each night. The common wrong answer is Earth's shadow. That does happen, but only rarely, and we call it a lunar eclipse. It is not what makes the ordinary monthly phases. **The principle:** Lunar phases come from geometry, not shadow. Half the Moon is always lit; the phase is how much of that lit half we can see from Earth.",
+      "verified_claims": [],
+      "unverified_claims": [],
+      "failure_reason": null
+    },
+    {
+      "title": "Why Does the Moon Change Shape? (Spoiler: It Doesn't!)",
+      "url": "https://www.planetsforkids.org/planet/moon/why-does-the-moon-change-shape-for-kids.html",
+      "retrieval_date": "December 26, 2026",
+      "verified": true,
+      "content_extraction_success": true,
+      "http_status": 200,
+      "evidence_excerpt": "The Moon never actually changes shape \u2014 but it sure looks like it does. Here's why, in plain English for kids 7\u201311, with an easy Oreo activity to prove it.",
+      "cleaned_text": "Why Does the Moon Change Shape? (Spoiler: It Doesn't!) The Moon never actually changes shape \u2014 but it sure looks like it does. Here's why, in plain English for kids 7\u201311, with an easy Oreo activity to prove it. ![Three different Moon phases photographed on different nights \u2014 a crescent, a half, and a full Moon shown side by side](https://www.planetsforkids.org/wp-content/uploads/2026/05/spoke03-hero-three-moon-phases.jpg) Here's a question you've probably wondered about: why does the Moon look like a thin sliver one week, a half-circle the next, and a great big bright disc the week after that? The answer is going to surprise you. > The Moon never actually changes shape. It's always a ball. So why does it *look* like it does? Let's solve this mystery together. The Moon doesn't really change shape \u2014 it just *looks* different from Earth every night, because the Sun is lighting up different parts of it as the Moon travels around us. We see only the lit-up bits. ## The Big Secret \u2014 The Moon Never Changes Shape It sounds wild, but it's true: **the Moon is always a perfect round ball.** Whether you see a thin crescent, a half-circle, or a giant Full Moon, the Moon itself has the exact same shape every single night. It always has. So if the Moon doesn't change shape, what's actually happening? ## So Why Does It LOOK So Different? Two big things are going on at once, and once you understand them both, the whole mystery clicks. **Thing 1: The Sun is always lighting up half of the Moon.** Just like the Sun is always lighting up half of Earth (the daytime side), the Sun is always lighting up half of the Moon too. There's always a \"Moon day side\" and a \"Moon night side\". The Moon doesn't make its own light \u2014 it shines only because sunlight is bouncing off its dusty grey surface. **Thing 2: The Moon is orbiting Earth.** The Moon travels around Earth once every 29.5 days. As it travels, our angle of view onto the Moon's lit half keeps changing. The Moon also **spins** as it orbits \u2014 but it spins at exactly the same speed it goes around us, so we always see the same side. (More on that in our [far side of the Moon](https://www.planetsforkids.org/planet/moon/far-side-of-the-moon-for-kids.html) guide.) ![Phase-cause diagram](https://www.planetsforkids.org/wp-content/uploads/2026/05/spoke03-phase-cause-diagram.jpg) - When the Moon is **between us and the Sun**, the lit half faces *away* from us. We mostly see the Moon's night side. *(This is the New Moon \u2014 looks invisible.)* - When the **Earth is between the Sun and the Moon**, the lit half faces *towards* us. We see the whole bright disc. *(This is the Full Moon \u2014 at its brightest.)* - In between, we see a *slice* of the lit half \u2014 a thin crescent, a half, or a gibbous shape. Whatever part of the lit side happens to face us, that's what we see. Half of Earth is in daylight RIGHT NOW. The other half is in night. That's exactly what the Moon is doing too \u2014 except no one lives there to see the sun rise. ![Earth dayti",
+      "verified_claims": [],
+      "unverified_claims": [],
+      "failure_reason": null
+    },
+    {
+      "title": "Why Does the Moon Change Shape?",
+      "url": "https://www.sciencenewstoday.org/why-does-the-moon-change-shape",
+      "retrieval_date": "December 26, 2026",
+      "verified": true,
+      "content_extraction_success": true,
+      "http_status": 200,
+      "evidence_excerpt": "On some nights, the Moon appears as a thin silver crescent hanging low in the sky. A week later, it grows into a bright half Moon. Soon it becomes a ...",
+      "cleaned_text": "Why Does the Moon Change Shape? On some nights, the Moon appears as a thin silver crescent hanging low in the sky. A week later, it grows into a bright half Moon. Soon it becomes a ... On some nights, the Moon appears as a thin silver crescent hanging low in the sky. A week later, it grows into a bright half Moon. Soon it becomes a magnificent full Moon, lighting up the night with its pale glow. Then, almost as quietly as it grew, it begins to shrink again until it disappears from view, only to start the cycle all over. For thousands of years, people have watched this beautiful transformation with wonder. Ancient civilizations created myths and legends to explain why the Moon seemed to change its shape. Some believed the Moon was being eaten by mythical creatures, while others imagined it was a magical object that grew and faded with time. Today, science has revealed the true reason behind this familiar yet fascinating sight. Surprisingly, the Moon is not actually changing its shape at all. Instead, what changes is the amount of its sunlit surface that we can see from Earth. Understanding why the Moon appears to change shape takes us on an incredible journey through space, where sunlight, gravity, and orbital motion work together to create one of nature\u2019s most beautiful monthly spectacles. ## Does the Moon Really Change Shape? The first thing to know is that the Moon itself does not physically change shape. The Moon is a nearly spherical world about 3,474 kilometers (2,159 miles) in diameter. Whether it appears full, half, or crescent from Earth, its actual shape remains almost exactly the same. Imagine holding a white ball under a lamp in a dark room. The lamp lights up one half of the ball all the time. As you walk around the ball, you see different portions of the illuminated side. Sometimes you see almost all of it. Sometimes only half. Sometimes just a thin sliver. The Moon behaves in exactly the same way. The Sun always illuminates one half of the Moon. As the Moon moves around Earth, our viewing angle changes, making different amounts of the illuminated half visible. This changing view creates the familiar phases of the Moon. ## The Moon Does Not Produce Its Own Light Many people assume the Moon shines by itself, but it does not. The Moon is a giant rocky object with no internal light source. It glows because it reflects sunlight. Its surface is covered with fine dust and rocky material that bounce a portion of the Sun\u2019s light back into space. Although the Moon looks brilliantly bright against the dark night sky, it actually reflects only about 12 percent of the sunlight that reaches it. In other words, the Moon is much darker than many people imagine\u2014its reflectivity is surprisingly similar to worn asphalt. Yet because it is so close to Earth and illuminated by the incredibly powerful Sun, it appears bright enough to dominate the night. Without the Sun, the Moon would be almost completely invisible. ## The Moon Orbits Earth The key to und",
+      "verified_claims": [],
+      "unverified_claims": [],
+      "failure_reason": null
+    }
+  ],
+  "blogger": {
+    "post_id": "3348097158683700529",
+    "post_url": "https://digitaltoolkitguide.blogspot.com/",
+    "is_draft": true
+  },
+  "next_action": "Inspect generated Blogger draft in Blogger Dashboard before approving for live publication.",
+  "stages": [
+    {
+      "stage": "Validation",
+      "status": "SUCCESS",
+      "duration_seconds": 0.0,
+      "details": "Environment and configuration validated successfully."
+    },
+    {
+      "stage": "Topic Discovery",
+      "status": "SUCCESS",
+      "duration_seconds": 0.01,
+      "details": "Selected 'Why the Moon Appears to Change Shape' from live search opportunities. Selected from the prepared evergreen topic queue. Autonomous discovery is deferred until the queue is exhausted."
+    },
+    {
+      "stage": "Topic Selection",
+      "status": "SUCCESS",
+      "duration_seconds": 0.01,
+      "details": "Selected topic 'Why the Moon Appears to Change Shape' (Priority 1) [Repository state active]. Selected from the prepared evergreen topic queue. Autonomous discovery is deferred until the queue is exhausted."
+    },
+    {
+      "stage": "Research",
+      "status": "SUCCESS",
+      "duration_seconds": 3.28,
+      "details": "[LIVE HTTP VERIFICATION] Verified 7 sources."
+    },
+    {
+      "stage": "Article Generation",
+      "status": "SUCCESS",
+      "duration_seconds": 3.67,
+      "details": "Generated draft 'Why the Moon Appears to Change Shape: A Beginner\u2019s Guide to Lunar Phases' (981 words, Live groq (openai/gpt-oss-120b))."
+    },
+    {
+      "stage": "Screenshot Capture",
+      "status": "SKIPPED",
+      "duration_seconds": 0.0,
+      "details": "No trusted screenshot target is configured; no synthetic interface image will be embedded."
+    },
+    {
+      "stage": "Quality Gate",
+      "status": "SUCCESS",
+      "duration_seconds": 0.01,
+      "details": "Passed all 10 quality criteria (Plain English & Safety verified)."
+    },
+    {
+      "stage": "Featured Image",
+      "status": "SUCCESS",
+      "duration_seconds": 3.86,
+      "details": "Generated and hosted: https://cdn.jsdelivr.net/gh/lubinda2003/Blogger@main/assets/covers/moon-phases-893dace634.webp"
+    },
+    {
+      "stage": "Final HTML Validation",
+      "status": "SUCCESS",
+      "duration_seconds": 0.0,
+      "details": "Completed Blogger HTML passed structure, image, link, and safety checks."
+    },
+    {
+      "stage": "Blogger Publication",
+      "status": "SUCCESS",
+      "duration_seconds": 6.08,
+      "details": "Created Blogger Draft post (ID: 3348097158683700529)"
+    },
+    {
+      "stage": "State Persistence",
+      "status": "SUCCESS",
+      "duration_seconds": 0.0,
+      "details": "Topic 'moon-phases' recorded in data/processed_topics.json for repository persistence."
+    }
+  ]
+}

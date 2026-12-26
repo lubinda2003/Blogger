@@ -1,0 +1,45 @@
+14:56:20 [INFO] pipeline: =================================================================
+14:56:20 [INFO] pipeline: Starting Blogger Content Automation Pipeline
+14:56:20 [INFO] pipeline: Execution Mode: LIVE PRODUCTION
+14:56:20 [INFO] pipeline: Publish Target: DRAFT (Draft default enforced)
+14:56:20 [INFO] pipeline: =================================================================
+14:56:20 [INFO] src.report: [STAGE Validation] Status: SUCCESS (0.00s) - Environment and configuration validated successfully.
+14:56:20 [INFO] src.topic_discovery: Selected next eligible topic: moon-phases ('Why the Moon Appears to Change Shape') [Priority 1]
+14:56:20 [INFO] src.report: [STAGE Topic Discovery] Status: SUCCESS (0.01s) - Selected 'Why the Moon Appears to Change Shape' from live search opportunities. Selected from the prepared evergreen topic queue. Autonomous discovery is deferred until the queue is exhausted.
+14:56:20 [INFO] src.report: [STAGE Topic Selection] Status: SUCCESS (0.01s) - Selected topic 'Why the Moon Appears to Change Shape' (Priority 1) [Repository state active]. Selected from the prepared evergreen topic queue. Autonomous discovery is deferred until the queue is exhausted.
+14:56:20 [INFO] src.blogger_client: Refreshing OAuth2 access token for client ID 5406....com...
+14:56:20 [INFO] src.blogger_client: Successfully refreshed short-lived Blogger access token.
+14:56:21 [INFO] src.research: Executing Tavily web research discovery for query: '"Why the Moon Appears to Change Shape" official documentation reliable sources p...'
+14:56:22 [INFO] src.research: Tavily search discovered 8 candidate sources.
+14:56:22 [INFO] src.research: Research query returned 8 candidate sources.
+14:56:22 [INFO] src.research: URL 'https://www.youtube.com/watch?v=-fXnjQ3qUeE' blocked: domain 'youtube.com' matches blocklist entry 'youtube.com'.
+14:56:22 [INFO] src.research: Skipping Tavily candidate URL blocked by domain policy: https://www.youtube.com/watch?v=-fXnjQ3qUeE
+14:56:22 [INFO] src.research: Verifying live source: https://comp4020-agentic-coding-studio.github.io/comp4020-ass1-leahylin
+14:56:22 [INFO] src.research: Verifying live source: https://explainertools.com/originals/moon-phases
+14:56:23 [INFO] src.research: Verifying live source: https://www.britannica.com/place/Why-does-the-Moon-appear-to-change-shape-during-a-month
+14:56:23 [INFO] src.research: Verifying live source: https://geographyworlds.com/blog/why-does-the-moon-change-shape
+14:56:23 [INFO] src.research: Verifying live source: https://seriouslyscientific.com/puzzles/why-does-the-moon-change-shape
+14:56:23 [INFO] src.research: Verifying live source: https://www.planetsforkids.org/planet/moon/why-does-the-moon-change-shape-for-kids.html
+14:56:24 [INFO] src.research: Verifying live source: https://www.sciencenewstoday.org/why-does-the-moon-change-shape
+14:56:24 [INFO] src.report: [STAGE Research] Status: SUCCESS (3.28s) - [LIVE HTTP VERIFICATION] Verified 7 sources.
+14:56:24 [INFO] src.article_writer: Generating article via primary Groq provider (openai/gpt-oss-120b)...
+14:56:24 [WARNING] src.article_writer: Reducing Groq fallback prompt from 37803 to 32000 characters to respect provider token limits.
+14:56:24 [INFO] src.article_writer: Calling Groq API (openai/gpt-oss-120b), attempt 1/5 (tokens=6000)...
+14:56:28 [INFO] src.article_writer: Article produced by provider='groq', model='openai/gpt-oss-120b'.
+14:56:28 [WARNING] src.article_writer: Removed 1 citation(s) that research did not verify: ['https://www.britannica.com/science/lunar-phases/Introduction']
+14:56:28 [INFO] pipeline: Shortened SEO description from 170 to 147 characters to meet the editorial maximum.
+14:56:28 [INFO] src.report: [STAGE Article Generation] Status: SUCCESS (3.67s) - Generated draft 'Why the Moon Appears to Change Shape: A Beginner’s Guide to Lunar Phases' (981 words, Live groq (openai/gpt-oss-120b)).
+14:56:28 [INFO] src.report: [STAGE Screenshot Capture] Status: SKIPPED (0.00s) - No trusted screenshot target is configured; no synthetic interface image will be embedded.
+14:56:28 [INFO] src.report: [STAGE Quality Gate] Status: SUCCESS (0.01s) - Passed all 10 quality criteria (Plain English & Safety verified).
+14:56:32 [INFO] src.screenshot_capture: Screenshot committed to repository and served via CDN: https://cdn.jsdelivr.net/gh/lubinda2003/Blogger@main/assets/covers/moon-phases-893dace634.webp
+14:56:32 [INFO] src.report: [STAGE Featured Image] Status: SUCCESS (3.86s) - Generated and hosted: https://cdn.jsdelivr.net/gh/lubinda2003/Blogger@main/assets/covers/moon-phases-893dace634.webp
+14:56:33 [INFO] src.screenshot_capture: Screenshot committed to repository and served via CDN: https://cdn.jsdelivr.net/gh/lubinda2003/Blogger@main/assets/visuals/supporting-1-9f96c64902.svg
+14:56:34 [INFO] pipeline: Article accessibility scan: 0 violation(s), 22 passed rule(s).
+14:56:37 [INFO] pipeline: Saved responsive article previews: output/visual-previews/article-mobile.png, output/visual-previews/article-desktop.png
+14:56:37 [INFO] src.report: [STAGE Final HTML Validation] Status: SUCCESS (0.00s) - Completed Blogger HTML passed structure, image, link, and safety checks.
+14:56:37 [INFO] src.blogger_client: Submitting post to Blogger API (Blog ID: ***, isDraft=true)...
+14:56:38 [INFO] src.blogger_client: Blogger post successfully created! ID: 3348097158683700529, URL: https://digitaltoolkitguide.blogspot.com/
+14:56:38 [INFO] src.report: [STAGE Blogger Publication] Status: SUCCESS (6.08s) - Created Blogger Draft post (ID: 3348097158683700529)
+14:56:38 [INFO] src.state_store: Recorded completed topic 'moon-phases' in persistent state (data/processed_topics.json).
+14:56:38 [INFO] src.report: [STAGE State Persistence] Status: SUCCESS (0.00s) - Topic 'moon-phases' recorded in data/processed_topics.json for repository persistence.
+14:56:38 [INFO] pipeline: Pipeline completed successfully!
