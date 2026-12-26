@@ -927,25 +927,41 @@
         ],
         "word_count": 860
       }
+    },
+    {
+      "topic_id": "moon-phases",
+      "topic_title": "Why the Moon Appears to Change Shape: A Beginner’s Guide to Lunar Phases",
+      "fingerprint": "70b2bb07c4a9f88f",
+      "post_id": "3348097158683700529",
+      "post_url": "https://digitaltoolkitguide.blogspot.com/",
+      "mode": "draft",
+      "status": "COMPLETED",
+      "timestamp": "2026-12-26T14:56:38.267080+00:00",
+      "metadata": {
+        "labels": [
+          "Space And The Universe"
+        ],
+        "word_count": 981
+      }
     }
   ],
-  "last_updated": "2026-12-25T15:46:41.527586+00:00",
-  "total_runs": 56,
+  "last_updated": "2026-12-26T14:56:38.267102+00:00",
+  "total_runs": 57,
   "failed_attempts": {
-    "10-best-payment-processing-solutions-for-small-business-2026": 2,
-    "canva-brand-kit-design-walkthrough": 2,
     "15-ai-tips-and-workflows-i-wish-i-knew-sooner-from-400-pms-and-founders": 1,
+    "freelance-portfolio": 1,
+    "25-productivity-tools-for-freelancers-and-small-businesses": 1,
+    "weekly-work-plan": 2,
+    "claude-code-web-prototyping": 1,
+    "best-e-commerce-software-for-small-business-novo": 1,
+    "10-ai-workflow-automation-tools-worth-evaluating-in-2026": 1,
+    "10-best-payment-processing-solutions-for-small-business-2026": 2,
+    "20-of-the-best-online-tools-for-freelancers-jimdo": 3,
     "25-payment-tools-for-small-businesses-freelancers-and-startups": 4,
     "evaluate-online-sources": 1,
-    "10-ai-workflow-automation-tools-worth-evaluating-in-2026": 1,
-    "best-e-commerce-software-for-small-business-novo": 1,
-    "20-of-the-best-online-tools-for-freelancers-jimdo": 3,
-    "freelance-portfolio": 1,
-    "claude-code-web-prototyping": 1,
     "digital-study-notes": 3,
-    "weekly-work-plan": 2,
     "best-free-invoicing-tools-freelancers": 2,
-    "25-productivity-tools-for-freelancers-and-small-businesses": 1,
-    "organize-digital-files": 3
+    "organize-digital-files": 3,
+    "canva-brand-kit-design-walkthrough": 2
   }
 }
