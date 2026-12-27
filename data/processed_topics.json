@@ -943,25 +943,41 @@
         ],
         "word_count": 981
       }
+    },
+    {
+      "topic_id": "shooting-stars",
+      "topic_title": "What Shooting Stars Really Are: A Beginner’s Guide to Meteors and Meteor Showers",
+      "fingerprint": "2be38c2a756e4f81",
+      "post_id": "3793908970504140236",
+      "post_url": "https://digitaltoolkitguide.blogspot.com/",
+      "mode": "draft",
+      "status": "COMPLETED",
+      "timestamp": "2026-12-27T15:24:45.936188+00:00",
+      "metadata": {
+        "labels": [
+          "Space And The Universe"
+        ],
+        "word_count": 974
+      }
     }
   ],
-  "last_updated": "2026-12-26T14:56:38.267102+00:00",
-  "total_runs": 57,
+  "last_updated": "2026-12-27T15:24:45.936206+00:00",
+  "total_runs": 58,
   "failed_attempts": {
-    "15-ai-tips-and-workflows-i-wish-i-knew-sooner-from-400-pms-and-founders": 1,
-    "freelance-portfolio": 1,
-    "25-productivity-tools-for-freelancers-and-small-businesses": 1,
-    "weekly-work-plan": 2,
-    "claude-code-web-prototyping": 1,
-    "best-e-commerce-software-for-small-business-novo": 1,
-    "10-ai-workflow-automation-tools-worth-evaluating-in-2026": 1,
-    "10-best-payment-processing-solutions-for-small-business-2026": 2,
-    "20-of-the-best-online-tools-for-freelancers-jimdo": 3,
-    "25-payment-tools-for-small-businesses-freelancers-and-startups": 4,
-    "evaluate-online-sources": 1,
-    "digital-study-notes": 3,
-    "best-free-invoicing-tools-freelancers": 2,
     "organize-digital-files": 3,
-    "canva-brand-kit-design-walkthrough": 2
+    "10-best-payment-processing-solutions-for-small-business-2026": 2,
+    "weekly-work-plan": 2,
+    "evaluate-online-sources": 1,
+    "15-ai-tips-and-workflows-i-wish-i-knew-sooner-from-400-pms-and-founders": 1,
+    "digital-study-notes": 3,
+    "canva-brand-kit-design-walkthrough": 2,
+    "claude-code-web-prototyping": 1,
+    "20-of-the-best-online-tools-for-freelancers-jimdo": 3,
+    "freelance-portfolio": 1,
+    "best-e-commerce-software-for-small-business-novo": 1,
+    "25-payment-tools-for-small-businesses-freelancers-and-startups": 4,
+    "best-free-invoicing-tools-freelancers": 2,
+    "25-productivity-tools-for-freelancers-and-small-businesses": 1,
+    "10-ai-workflow-automation-tools-worth-evaluating-in-2026": 1
   }
 }
