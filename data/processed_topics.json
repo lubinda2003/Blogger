@@ -1039,25 +1039,41 @@
         ],
         "word_count": 927
       }
+    },
+    {
+      "topic_id": "qr-code-data",
+      "topic_title": "How QR Codes Store and Share Information: A Beginner’s Guide",
+      "fingerprint": "c1831844d2b9e444",
+      "post_id": "2769727973164509572",
+      "post_url": "https://digitaltoolkitguide.blogspot.com/",
+      "mode": "draft",
+      "status": "COMPLETED",
+      "timestamp": "2027-01-02T15:24:22.753711+00:00",
+      "metadata": {
+        "labels": [
+          "Technology Explained"
+        ],
+        "word_count": 1235
+      }
     }
   ],
-  "last_updated": "2027-01-01T16:45:43.819915+00:00",
-  "total_runs": 63,
+  "last_updated": "2027-01-02T15:24:22.753731+00:00",
+  "total_runs": 64,
   "failed_attempts": {
-    "25-payment-tools-for-small-businesses-freelancers-and-startups": 4,
-    "weekly-work-plan": 2,
-    "organize-digital-files": 3,
-    "evaluate-online-sources": 1,
-    "best-e-commerce-software-for-small-business-novo": 1,
-    "10-ai-workflow-automation-tools-worth-evaluating-in-2026": 1,
-    "canva-brand-kit-design-walkthrough": 2,
-    "freelance-portfolio": 1,
-    "10-best-payment-processing-solutions-for-small-business-2026": 2,
-    "25-productivity-tools-for-freelancers-and-small-businesses": 1,
     "best-free-invoicing-tools-freelancers": 2,
-    "digital-study-notes": 3,
-    "15-ai-tips-and-workflows-i-wish-i-knew-sooner-from-400-pms-and-founders": 1,
+    "weekly-work-plan": 2,
+    "25-payment-tools-for-small-businesses-freelancers-and-startups": 4,
+    "10-ai-workflow-automation-tools-worth-evaluating-in-2026": 1,
+    "organize-digital-files": 3,
     "claude-code-web-prototyping": 1,
-    "20-of-the-best-online-tools-for-freelancers-jimdo": 3
+    "10-best-payment-processing-solutions-for-small-business-2026": 2,
+    "15-ai-tips-and-workflows-i-wish-i-knew-sooner-from-400-pms-and-founders": 1,
+    "evaluate-online-sources": 1,
+    "digital-study-notes": 3,
+    "20-of-the-best-online-tools-for-freelancers-jimdo": 3,
+    "freelance-portfolio": 1,
+    "canva-brand-kit-design-walkthrough": 2,
+    "25-productivity-tools-for-freelancers-and-small-businesses": 1,
+    "best-e-commerce-software-for-small-business-novo": 1
   }
 }
