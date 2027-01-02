@@ -1,0 +1,42 @@
+15:24:00 [INFO] pipeline: =================================================================
+15:24:00 [INFO] pipeline: Starting Blogger Content Automation Pipeline
+15:24:00 [INFO] pipeline: Execution Mode: LIVE PRODUCTION
+15:24:00 [INFO] pipeline: Publish Target: DRAFT (Draft default enforced)
+15:24:00 [INFO] pipeline: =================================================================
+15:24:00 [INFO] src.report: [STAGE Validation] Status: SUCCESS (0.00s) - Environment and configuration validated successfully.
+15:24:00 [INFO] src.topic_discovery: Selected next eligible topic: qr-code-data ('How QR Codes Store and Share Information') [Priority 1]
+15:24:00 [INFO] src.report: [STAGE Topic Discovery] Status: SUCCESS (0.01s) - Selected 'How QR Codes Store and Share Information' from live search opportunities. Selected from the prepared evergreen topic queue. Autonomous discovery is deferred until the queue is exhausted.
+15:24:00 [INFO] src.report: [STAGE Topic Selection] Status: SUCCESS (0.01s) - Selected topic 'How QR Codes Store and Share Information' (Priority 1) [Repository state active]. Selected from the prepared evergreen topic queue. Autonomous discovery is deferred until the queue is exhausted.
+15:24:00 [INFO] src.blogger_client: Refreshing OAuth2 access token for client ID 5406....com...
+15:24:00 [INFO] src.blogger_client: Successfully refreshed short-lived Blogger access token.
+15:24:01 [INFO] src.research: Executing Tavily web research discovery for query: '"How QR Codes Store and Share Information" official documentation reliable sourc...'
+15:24:02 [INFO] src.research: Tavily search discovered 8 candidate sources.
+15:24:02 [INFO] src.research: Research query returned 8 candidate sources.
+15:24:02 [INFO] src.research: Verifying live source: https://docs.dailystory.com/article/nnj61bzclv-create-a-qr-code-using-the-code-builder.html
+15:24:03 [INFO] src.research: Verifying live source: https://qr1.com/pricing
+15:24:04 [INFO] src.research: Verifying live source: https://qrcodesunlimited.com/academy/qr-code-storage-system
+15:24:04 [INFO] src.research: Verifying live source: https://www.qrcode-tiger.com/qr-code-faq
+15:24:04 [INFO] src.research: Verifying live source: https://influencermarketinghub.com/how-do-qr-codes-work
+15:24:05 [INFO] src.research: Verifying live source: https://blog.matrixqr.cc/posts/can-you-recommend-a-qr-code-generator-that-allows-customization
+15:24:06 [INFO] src.research: Verifying live source: https://www.capterra.com/p/10304751/Permanent-QR-Codes
+15:24:06 [INFO] src.research: Verifying live source: https://qrstuff.com/features
+15:24:07 [INFO] src.report: [STAGE Research] Status: SUCCESS (5.72s) - [LIVE HTTP VERIFICATION] Verified 8 sources.
+15:24:07 [INFO] src.article_writer: Generating article via primary Groq provider (openai/gpt-oss-120b)...
+15:24:07 [WARNING] src.article_writer: Reducing Groq fallback prompt from 45808 to 32000 characters to respect provider token limits.
+15:24:07 [INFO] src.article_writer: Calling Groq API (openai/gpt-oss-120b), attempt 1/5 (tokens=6000)...
+15:24:11 [INFO] src.article_writer: Article produced by provider='groq', model='openai/gpt-oss-120b'.
+15:24:11 [INFO] src.report: [STAGE Article Generation] Status: SUCCESS (4.27s) - Generated draft 'How QR Codes Store and Share Information: A Beginner’s Guide' (1235 words, Live groq (openai/gpt-oss-120b)).
+15:24:11 [INFO] src.report: [STAGE Screenshot Capture] Status: SKIPPED (0.00s) - No trusted screenshot target is configured; no synthetic interface image will be embedded.
+15:24:11 [INFO] src.report: [STAGE Quality Gate] Status: SUCCESS (0.01s) - Passed all 10 quality criteria (Plain English & Safety verified).
+15:24:14 [INFO] src.screenshot_capture: Screenshot committed to repository and served via CDN: https://cdn.jsdelivr.net/gh/lubinda2003/Blogger@main/assets/covers/qr-code-data-9363f00bc3.webp
+15:24:14 [INFO] src.report: [STAGE Featured Image] Status: SUCCESS (3.18s) - Generated and hosted: https://cdn.jsdelivr.net/gh/lubinda2003/Blogger@main/assets/covers/qr-code-data-9363f00bc3.webp
+15:24:15 [INFO] src.screenshot_capture: Screenshot committed to repository and served via CDN: https://cdn.jsdelivr.net/gh/lubinda2003/Blogger@main/assets/visuals/supporting-1-6861ccc891.svg
+15:24:16 [INFO] pipeline: Article accessibility scan: 0 violation(s), 22 passed rule(s).
+15:24:21 [INFO] pipeline: Saved responsive article previews: output/visual-previews/article-mobile.png, output/visual-previews/article-desktop.png
+15:24:21 [INFO] src.report: [STAGE Final HTML Validation] Status: SUCCESS (0.00s) - Completed Blogger HTML passed structure, image, link, and safety checks.
+15:24:21 [INFO] src.blogger_client: Submitting post to Blogger API (Blog ID: ***, isDraft=true)...
+15:24:22 [INFO] src.blogger_client: Blogger post successfully created! ID: 2769727973164509572, URL: https://digitaltoolkitguide.blogspot.com/
+15:24:22 [INFO] src.report: [STAGE Blogger Publication] Status: SUCCESS (8.21s) - Created Blogger Draft post (ID: 2769727973164509572)
+15:24:22 [INFO] src.state_store: Recorded completed topic 'qr-code-data' in persistent state (data/processed_topics.json).
+15:24:22 [INFO] src.report: [STAGE State Persistence] Status: SUCCESS (0.00s) - Topic 'qr-code-data' recorded in data/processed_topics.json for repository persistence.
+15:24:22 [INFO] pipeline: Pipeline completed successfully!
